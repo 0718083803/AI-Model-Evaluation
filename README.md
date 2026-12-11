@@ -4,15 +4,26 @@ A local, offline-first platform for evaluating small language models for **Nexor
 
 Everything runs on your computer at `http://127.0.0.1:8765`. Internet is only used for optional model discovery/downloads and, if you enable it, an external AI judge.
 
+Repository: **https://github.com/0718083803/AI-Model-Evaluation**
+
+This is a local-first application. There is no hosted public instance: each tester runs it on their own computer. The repository does not contain model files, databases, your documents or experiment results; those stay in the ignored `data/` folder.
+
 ## Quick start (Windows)
 
+0. Clone the repository and enter it:
+   ```bat
+   git clone https://github.com/0718083803/AI-Model-Evaluation.git
+   cd AI-Model-Evaluation
+   ```
 1. Install **Python 3.11+** from python.org (tick *Add python.exe to PATH*).
 2. Double-click **`start.bat`**. The first run creates `backend\.venv` and installs dependencies (needs internet once). Your browser opens the app.
 3. Optional tools (configure their paths in **Settings**):
-   - **llama.cpp** `llama-server.exe` (from github.com/ggml-org/llama.cpp/releases): runs local GGUF models.
+   - **llama.cpp** `llama-server.exe` (from github.com/ggml-org/llama.cpp/releases): runs local GGUF models. A Windows x64 build is bundled in `tools\llama.cpp`; on other systems install your own and set the path.
    - **Tesseract OCR**: only for scanned PDFs (your current PDFs all have a text layer).
    - **Ollama**: an alternative local runtime.
    - **Android platform-tools (adb)**: device testing.
+
+Model files are not included. In **Model Laboratory**, import a local `.gguf` or download one; the smoke benchmark uses **Qwen2.5-0.5B-Instruct Q4_K_M**. On this 7.4 GB test computer it needs about 1.4 GB free RAM before the app will start it.
 
 The frontend is pre-built (`frontend/dist`), so Node.js is not needed to run the app. To change the UI: `cd frontend && npm install && npm run build`.
 
