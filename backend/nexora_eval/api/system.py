@@ -188,8 +188,13 @@ def providers(s: Session = Depends(get_session)) -> list[dict[str, Any]]:
 
 
 def _apply_provider(p: ProviderConfig, body: ProviderIn) -> None:
-    if body.kind not in ("openai_compat", "ollama", "mock"):
-        raise bad("kind must be openai_compat, ollama or mock")
+    if body.kind not in ("openai_compat", "anthropic", "ollama", "mock"):
+        raise bad("kind must be openai_compat, anthropic, ollama or mock")
+    if body.kind == "anthropic":
+        body.base_url = None
+        body.model_name = body.model_name or "claude-opus-5-5"
+        if str(body.extra.get("effort") or "medium") not in ("low", "medium", "high", "xhigh", "max"):
+            raise bad("effort must be low, medium, high, xhigh or max")
     if body.kind == "openai_compat" and not (body.base_url and body.model_name):
         raise bad("OpenAI-compatible providers need base_url and model_name")
     if body.base_url and not body.base_url.startswith(("http://", "https://")):
@@ -202,6 +207,8 @@ def _apply_provider(p: ProviderConfig, body: ProviderIn) -> None:
     host = (urlparse(body.base_url).hostname or "") if body.base_url else ""
     if body.kind == "mock":
         p.is_external = False
+    elif body.kind == "anthropic":
+        p.is_external = True  # always sends data to Anthropic
     elif body.base_url:
         p.is_external = host not in ("127.0.0.1", "localhost", "::1")
     else:

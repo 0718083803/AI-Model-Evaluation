@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 from ..config import get_settings
 from ..orm import ProviderConfig
 from ..secrets import get_secret
+from .anthropic_api import AnthropicProvider
 from .base import ChatProvider, ProviderError
 from .mock import MockProvider
 from .ollama import OllamaProvider
@@ -36,6 +37,9 @@ def build_provider(cfg: ProviderConfig) -> ChatProvider:
             is_external=cfg.is_external, send_llamacpp_extras=bool(cfg.extra.get("llamacpp_extras")),
             max_retries=cfg.max_retries,
         )
+    elif cfg.kind == "anthropic":
+        p = AnthropicProvider(cfg.name, cfg.model_name, get_secret(cfg.api_key_ref),
+                              effort=str(cfg.extra.get("effort") or "medium"), max_retries=cfg.max_retries)
     elif cfg.kind == "ollama":
         p = OllamaProvider(cfg.name, cfg.base_url or get_settings().ollama_url, cfg.model_name or "")
     elif cfg.kind == "mock":

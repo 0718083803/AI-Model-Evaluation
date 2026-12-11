@@ -94,3 +94,10 @@
 - **Verification level.** The isolated registry shows `metadata_ok` because the file was imported in
   place without a stored expected digest; the SHA-256 matches the verified production record and the
   live llama-server load is the runtime evidence.
+
+## Claude generation (2026-12-11)
+
+- No real Claude request has been made yet; only fake-SDK tests have run. The first real batch should be small (one document, low cap) so you can check quality and cost.
+- Cost estimates are rough: thinking length varies. The cap is enforced per batch after each request, so one batch can overshoot it by at most one request.
+- The topic map comes from chapter headings detected in the text. Documents without clear headings get page-range passages, and Claude assigns each question's topic.
+- All 32 documents were recorded as permitted on the owner's instruction. The app cannot verify that permission.

@@ -14,7 +14,8 @@ from ..db import get_session
 from ..documents.service import check_benchmark_use, current_classification
 from ..modellab import service as ms
 from ..modellab.resources import resource_snapshot
-from ..orm import Document, GenerationBatch, LLMModel, Question, QuestionVerification
+from ..orm import Document, GenerationBatch, LLMModel, ProviderConfig, Question, QuestionVerification
+from ..secrets import has_secret
 from ..providers.llamacpp import loaded_models
 from .common import bad, not_found, row
 
@@ -45,6 +46,12 @@ def models(n_ctx: int = 4096, s: Session = Depends(get_session)) -> dict[str, An
                     "sha256": mf.sha256 if mf else None, "is_dry_run": m.runtime == "mock",
                     "usable": m.verification_status in ("test_prompt_ok", "load_ok", "metadata_ok") or m.runtime != "llamacpp_server",
                     "resources": a})
+    for p in s.scalars(select(ProviderConfig).where(ProviderConfig.kind.in_(["anthropic", "openai_compat"]))):
+        out.append({"provider_config_id": p.id, "id": f"provider:{p.id}", "name": p.name, "runtime": p.kind,
+                    "model_name": p.model_name, "is_external": p.is_external, "effort": (p.extra or {}).get("effort"),
+                    "api_key_configured": has_secret(p.api_key_ref) if p.api_key_ref else False,
+                    "external_ai_enabled": get_settings().external_ai_enabled, "usable": True,
+                    "resources": {"allowed": True}, "is_dry_run": False})
     return {"models": out, "loaded": loaded_models.status()}
 
 
@@ -94,7 +101,12 @@ class TextbookIn(BaseModel):
 @router.post("/textbook/preview")
 def textbook_preview(body: TextbookIn, s: Session = Depends(get_session)) -> dict[str, Any]:
     try:
-        return gb.preview_textbook(s, body.model_dump())
+        out = gb.preview_textbook(s, body.model_dump())
+        st = gb.GenerationSettings.model_validate(body.settings or {})
+        if st.provider_config_id:
+            snap = gb._resolve_model(s, st)
+            out["cost_estimate"] = gb.cost_estimate(snap, "textbook", [p["chars"] for p in out["passages"]], st)
+        return out
     except (gb.BatchError, ValueError) as e:
         raise bad(str(e)) from e
 
@@ -108,7 +120,7 @@ def textbook(body: TextbookIn, s: Session = Depends(get_session)) -> dict[str, A
         raise bad(f"Blocked by document permissions: {e}") from e
     except (gb.BatchError, ValueError) as e:
         raise bad(str(e)) from e
-    return {"batch_id": b.id, "job_id": jid, "passages": len(b.chunks)}
+    return {"batch_id": b.id, "job_id": jid, "passages": len(b.chunks), "cost_estimate": gb.batch_estimate(s, b)}
 
 
 class AnswersIn(BaseModel):
@@ -126,7 +138,7 @@ def exam_answers(body: AnswersIn, s: Session = Depends(get_session)) -> dict[str
         jid = gb.start_batch(s, b.id) if body.start and runnable else None
     except (gb.BatchError, ValueError) as e:
         raise bad(str(e)) from e
-    return {"batch_id": b.id, "job_id": jid, "questions": len(b.chunks),
+    return {"batch_id": b.id, "job_id": jid, "questions": len(b.chunks), "cost_estimate": gb.batch_estimate(s, b),
             "blocked": [{"question_id": c.question_id, "reason": c.error} for c in b.chunks if c.status == "blocked"]}
 
 
@@ -134,6 +146,57 @@ class VerifyIn(BaseModel):
     question_ids: list[str]
     settings: dict[str, Any]
     start: bool = True
+
+
+class BulkIn(BaseModel):
+    workflow: str  # textbook | exam
+    document_ids: list[str] = []  # empty = every eligible document of that kind
+    settings: dict[str, Any]
+    language: str = "English"
+    start: bool = False  # default: create and estimate first; start after the user has seen the cost
+
+
+@router.post("/bulk")
+def bulk(body: BulkIn, s: Session = Depends(get_session)) -> dict[str, Any]:
+    """One batch per eligible document (textbooks -> new questions; exam papers -> proposed answers)."""
+    if body.workflow not in ("textbook", "exam"):
+        raise bad("workflow must be textbook or exam")
+    srcs = [d for d in sources(body.workflow, s) if d["eligible"] and (not body.document_ids or d["id"] in body.document_ids)]
+    if body.workflow == "exam":
+        srcs = [d for d in srcs if d["questions"]]
+    made, skipped = [], []
+    for d in srcs:
+        try:
+            if body.workflow == "textbook":
+                b = gb.create_textbook_batch(s, {"document_id": d["id"], "language": body.language, "settings": body.settings})
+            else:
+                b = gb.create_answer_batch(s, {"document_id": d["id"], "settings": body.settings})
+            s.flush()
+            made.append({"batch_id": b.id, "document": d["filename"], "items": len(b.chunks), "estimate": gb.batch_estimate(s, b)})
+        except (gb.BatchError, ValueError, PermissionError) as e:
+            skipped.append({"document": d["filename"], "reason": str(e)})
+    jobs = []
+    if body.start:
+        for m in made:
+            try:
+                jobs.append(gb.start_batch(s, m["batch_id"]))
+            except gb.BatchError as e:
+                skipped.append({"document": m["document"], "reason": str(e)})
+    ests = [m["estimate"] for m in made if m["estimate"]]
+    total = {"usd_low": round(sum(e["usd_low"] for e in ests), 2), "usd_high": round(sum(e["usd_high"] for e in ests), 2)} if ests else None
+    return {"batches": made, "skipped": skipped, "jobs": jobs, "total_estimate": total,
+            "started": bool(body.start), "items": sum(m["items"] for m in made)}
+
+
+@router.post("/batches/start-many")
+def start_many(body: dict[str, list[str]], s: Session = Depends(get_session)) -> dict[str, Any]:
+    out = []
+    for bid in body.get("batch_ids", []):
+        try:
+            out.append({"batch_id": bid, "job_id": gb.start_batch(s, bid)})
+        except gb.BatchError as e:
+            out.append({"batch_id": bid, "error": str(e)})
+    return {"started": out}
 
 
 @router.post("/verify")

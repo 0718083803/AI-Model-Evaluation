@@ -86,6 +86,8 @@ class GenerationSettings(BaseModel):
     timeout_s: float = Field(300, ge=10, le=3600)
     release_model_after_batch: bool = True
     allow_foreign_runtime: bool = False
+    #: stop (pause) the batch once the reported API cost reaches this many US dollars (external paid models)
+    max_cost_usd: float | None = Field(None, ge=0)
 
     @field_validator("difficulty_distribution")
     @classmethod
@@ -285,9 +287,11 @@ def _resolve_model(session: Session, s: GenerationSettings) -> dict[str, Any]:
         cfg = session.get(ProviderConfig, s.provider_config_id)
         if not cfg:
             raise BatchError("Provider configuration not found")
-        return {"kind": "provider", "id": cfg.id, "label": f"{cfg.kind}:{cfg.model_name or cfg.name}", "name": cfg.name,
-                "runtime": cfg.kind, "is_external": cfg.is_external, "context_length": None, "is_dry_run": cfg.kind == "mock"}
-    raise BatchError("Select a local model for generation")
+        label = f"Claude {cfg.model_name}" if cfg.kind == "anthropic" else f"{cfg.kind}:{cfg.model_name or cfg.name}"
+        return {"kind": "provider", "id": cfg.id, "label": label, "name": cfg.name, "runtime": cfg.kind,
+                "model_name": cfg.model_name, "is_external": cfg.is_external, "context_length": None,
+                "effort": (cfg.extra or {}).get("effort"), "is_dry_run": cfg.kind == "mock"}
+    raise BatchError("Select a model for generation")
 
 
 def _provider(session: Session, b: GenerationBatch, s: GenerationSettings, params: GenerationDefaults,
@@ -304,17 +308,19 @@ def _provider(session: Session, b: GenerationBatch, s: GenerationSettings, param
     if not cfg:
         raise BatchError("Provider configuration no longer exists")
     flags = []
+    override = PROVIDER_OVERRIDES.get(cfg.id)
     for d in doc_ids:
         doc = session.get(Document, d) if d else None
         flags.append(doc.provenance.external_processing_permitted if doc and doc.provenance else None)
-    registry.ensure_external_allowed(cfg, flags)
-    return registry.build_provider(cfg)
+    registry.ensure_external_allowed(cfg, flags)  # checked even for test overrides
+    return override or registry.build_provider(cfg)
 
 
 def _metrics(res: GenerationResult) -> dict[str, Any]:
     return {"latency_ms": res.latency_ms, "ttft_ms": res.ttft_ms, "prompt_tokens": res.prompt_tokens,
             "completion_tokens": res.completion_tokens, "tokens_per_s": res.tokens_per_s,
-            "token_count_method": res.token_count_method, "peak_rss_mb": res.peak_rss_mb, "finish_reason": res.finish_reason}
+            "token_count_method": res.token_count_method, "peak_rss_mb": res.peak_rss_mb, "finish_reason": res.finish_reason,
+            **({"cost_usd": res.raw["cost_usd"]} if (res.raw or {}).get("cost_usd") is not None else {})}
 
 
 # ------------------------------------------------------------------------------- batch creation
@@ -544,7 +550,45 @@ def _counts(b: GenerationBatch) -> dict[str, Any]:
     for c in b.chunks:
         st[c.status] = st.get(c.status, 0) + 1
     created = sum(len(c.created_question_ids or []) for c in b.chunks)
-    return {"chunks": len(b.chunks), **st, "questions_created": created}
+    cost = _batch_cost(b)
+    return {"chunks": len(b.chunks), **st, "questions_created": created, **({"cost_usd": cost} if cost else {})}
+
+
+def cost_estimate(snapshot: dict[str, Any], kind: str, chunk_chars: list[int], settings: "GenerationSettings") -> dict[str, Any] | None:
+    """Rough USD range for a batch on a paid API model, before anything is sent. Thinking tokens make
+    output length vary, so a low-high range is given; the actual cost is recorded per item from usage."""
+    if snapshot.get("runtime") != "anthropic":
+        return None
+    from ..providers.anthropic_api import estimate_cost
+
+    model = snapshot.get("model_name") or "claude-opus-5-5"
+    inp = sum(1300 + n / 3.5 for n in chunk_chars)
+    per_out = (900 + 700 * settings.questions_per_passage) if kind == "textbook" else 1600
+    out = per_out * len(chunk_chars)
+    lo, hi = estimate_cost(model, int(inp), int(out * 0.6)), estimate_cost(model, int(inp), int(out * 1.8))
+    if lo is None:
+        return None
+    return {"model": model, "items": len(chunk_chars), "input_tokens_est": int(inp), "output_tokens_est": int(out),
+            "usd_low": round(lo, 2), "usd_high": round(hi, 2),
+            "note": "Estimate only (list prices, effort setting changes thinking length). Actual cost is recorded per item."}
+
+
+def batch_estimate(session: Session, b: GenerationBatch) -> dict[str, Any] | None:
+    s = GenerationSettings.model_validate(b.config["settings"])
+    chars = []
+    for c in b.chunks:
+        if c.status != "pending":
+            continue
+        if c.text:
+            chars.append(len(c.text))
+        else:
+            q = session.get(Question, c.question_id) if c.question_id else None
+            chars.append(len((q.question_text or "") + (q.stem_context or "")) if q else 400)
+    return cost_estimate(b.model_snapshot or {}, b.kind, chars, s)
+
+
+def _batch_cost(b: GenerationBatch) -> float:
+    return round(sum(float((c.metrics or {}).get("cost_usd") or 0) for c in b.chunks), 4)
 
 
 @handler("dataset.batch_run")
@@ -575,6 +619,9 @@ def _job_batch_run(ctx: JobContext) -> dict[str, Any]:
             b.status, b.error = "blocked_resources", str(e)
             raise RuntimeError(f"Not started - resource safeguard: {e}") from e
         label = b.model_snapshot.get("label")
+        spent = _batch_cost(b)
+    cap = settings.max_cost_usd
+    cap_hit = False
     cancel = threading.Event()
     stop_watch = threading.Event()
 
@@ -594,6 +641,9 @@ def _job_batch_run(ctx: JobContext) -> dict[str, Any]:
     try:
         for i, cid in enumerate(todo):
             if done_now >= limit:
+                break
+            if cap is not None and spent >= cap:
+                cap_hit = True
                 break
             if cancel.is_set():
                 raise JobCancelled()
@@ -615,6 +665,7 @@ def _job_batch_run(ctx: JobContext) -> dict[str, Any]:
                         _run_verify_chunk(s, b, c, provider, params, settings, label, cancel)
                     if c.status == "running":
                         c.status = "done"
+                    spent += float((c.metrics or {}).get("cost_usd") or 0)
                 done_now += 1
             except (ProviderCancelled, JobCancelled):
                 with session_scope() as s:
@@ -630,6 +681,7 @@ def _job_batch_run(ctx: JobContext) -> dict[str, Any]:
                         c.raw_output = raw[:20000]
                     if getattr(e, "metrics", None):
                         c.metrics = e.metrics  # type: ignore[attr-defined]
+                        spent += float((c.metrics or {}).get("cost_usd") or 0)
                     if getattr(e, "issues", None):
                         c.structural_issues = e.issues  # type: ignore[attr-defined]
                 done_now += 1
@@ -660,7 +712,8 @@ def _job_batch_run(ctx: JobContext) -> dict[str, Any]:
     st_loaded = loaded_models.status()
     if settings.release_model_after_batch and not pending and st_loaded and st_loaded["model_id"] == model_id:
         loaded_models.unload()  # release model memory once the batch is finished
-    msg = {"paused": f"Paused after {done_now} item(s) (batch size {limit}); resume to continue",
+    msg = {"paused": (f"Paused: spending cap ${cap:.2f} reached (spent ${spent:.2f}); raise the cap and resume to continue"
+                      if cap_hit else f"Paused after {done_now} item(s) (batch size {limit}); resume to continue"),
            "completed": "Completed", "completed_with_failures": f"Completed; {failed} item(s) failed (retry failed only)"}[status]
     out = {"batch_id": bid, "status": status, **counts, "message": f"{msg}. {counts.get('questions_created', 0)} question(s) created."}
     if kind == "exam_answers":

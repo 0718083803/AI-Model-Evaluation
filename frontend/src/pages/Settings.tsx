@@ -111,18 +111,20 @@ function ProviderEditor({ value, onClose }: { value: any; onClose: () => void })
       <div className="grid2">
         <Field label="Name"><input value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} placeholder="GPT judge" /></Field>
         <Field label="Kind">
-          <select value={f.kind} onChange={(e) => setF({ ...f, kind: e.target.value })}>
-            <option value="openai_compat">OpenAI-compatible API</option><option value="ollama">Ollama (local)</option><option value="mock">Dry-run (testing only)</option>
+          <select value={f.kind} onChange={(e) => setF({ ...f, kind: e.target.value, ...(e.target.value === "anthropic" ? { model_name: f.model_name || "claude-opus-5-5", base_url: "", timeout_s: Math.max(f.timeout_s || 0, 600), extra: { effort: "medium", ...(f.extra || {}) } } : {}) })}>
+            <option value="anthropic">Claude (Anthropic API, paid)</option><option value="openai_compat">OpenAI-compatible API</option><option value="ollama">Ollama (local)</option><option value="mock">Dry-run (testing only)</option>
           </select>
         </Field>
-        <Field label="Base URL" hint={f.kind === "openai_compat" ? "e.g. https://api.openai.com/v1 or http://127.0.0.1:1234/v1" : "Blank = Ollama URL from settings"}><input value={f.base_url ?? ""} onChange={(e) => setF({ ...f, base_url: e.target.value })} /></Field>
+        {f.kind === "anthropic" && <Field label="Effort" hint="Thinking depth. Higher = more accurate and more expensive."><select value={f.extra?.effort || "medium"} onChange={(e) => setF({ ...f, extra: { ...(f.extra || {}), effort: e.target.value } })}><option>low</option><option>medium</option><option>high</option><option>xhigh</option></select></Field>}
+        {f.kind !== "anthropic" && <Field label="Base URL" hint={f.kind === "openai_compat" ? "e.g. https://api.openai.com/v1 or http://127.0.0.1:1234/v1" : "Blank = Ollama URL from settings"}><input value={f.base_url ?? ""} onChange={(e) => setF({ ...f, base_url: e.target.value })} /></Field>}
         <Field label="Model name"><input value={f.model_name ?? ""} onChange={(e) => setF({ ...f, model_name: e.target.value })} /></Field>
         <Field label="API key" hint={value.api_key_configured ? "A key is stored. Leave blank to keep it." : "Stored in the OS secret store; never shown again."}><input type="password" autoComplete="off" value={f.api_key} onChange={(e) => setF({ ...f, api_key: e.target.value })} /></Field>
         <Field label="Timeout (s)"><input type="number" value={f.timeout_s} onChange={(e) => setF({ ...f, timeout_s: Number(e.target.value) })} /></Field>
         <Field label="Max tokens"><input type="number" value={f.max_tokens} onChange={(e) => setF({ ...f, max_tokens: Number(e.target.value) })} /></Field>
-        <Field label="Temperature"><input type="number" step="0.1" value={f.temperature} onChange={(e) => setF({ ...f, temperature: Number(e.target.value) })} /></Field>
+        {f.kind !== "anthropic" && <Field label="Temperature"><input type="number" step="0.1" value={f.temperature} onChange={(e) => setF({ ...f, temperature: Number(e.target.value) })} /></Field>}
         <Field label="Retries"><input type="number" value={f.max_retries} onChange={(e) => setF({ ...f, max_retries: Number(e.target.value) })} /></Field>
       </div>
+      {f.kind === "anthropic" && <div className="note small">Claude is an external, paid service: every request sends the prompt (including document passages) to Anthropic and is billed per token. Get a key at console.anthropic.com → API keys. The key is stored in the Windows secret store. If you leave it blank, the ANTHROPIC_API_KEY environment variable is used.</div>}
       <div className="small muted">Whether a provider is external is decided from its URL: anything other than 127.0.0.1/localhost is treated as external.</div>
     </Modal>
   );

@@ -1,6 +1,6 @@
 # Dataset Studio guide
 
-Dataset Studio turns your documents into benchmark questions with free local models. Everything stays on this computer.
+Dataset Studio turns your documents into benchmark questions with free local models (everything stays on this computer) or with Claude Opus 5.5 (paid; passages are sent to Anthropic). See [CLAUDE_GENERATION.md](CLAUDE_GENERATION.md).
 
 ## Before you start
 
@@ -14,6 +14,7 @@ Dataset Studio turns your documents into benchmark questions with free local mod
 - **From examination papers**: deterministic extraction (no model).
 - **Exam answers (local model)**: proposes worked answers and marking guides for one paper's extracted questions. Questions with missing visuals or incomplete text are skipped and flagged.
 - **From textbooks (local model)**: choose pages, chapter or keyword. **Preview extraction** shows the passages and their text quality before any model runs. Then create the batch.
+- **All documents**: one batch per document across the library, with a cost estimate before anything starts.
 - **Batches**: progress, per-passage status, metrics and problems. *Resume* continues a paused or interrupted batch, *Retry failed only* reruns failures, *Pause* stops after the current item, *Cancel* stops immediately. Batches pause after "Items per run" items.
 - **Model comparison**: how well each model performed at dataset generation. This is not a tutor-quality ranking.
 

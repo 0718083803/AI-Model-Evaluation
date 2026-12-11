@@ -1,5 +1,5 @@
-// Dataset Studio panels for generation with free local models (llama.cpp / Ollama).
-// Everything here calls /api/generation. Nothing is sent to a cloud service.
+// Dataset Studio generation panels: free local models (llama.cpp / Ollama) or Claude via the Anthropic API.
+// Everything here calls /api/generation. Only a Claude/OpenAI provider sends anything off this computer.
 import { useEffect, useState } from "react";
 import { api } from "../api";
 import { Badge, Empty, Field, Loading, Panel, Progress, fmt, useAction, useLoad } from "../components/ui";
@@ -15,6 +15,24 @@ function parseDist(s: string): Record<string, number> {
   return out;
 }
 
+export const modelValue = (s: any) => s.model_id || (s.provider_config_id ? `provider:${s.provider_config_id}` : "");
+export const hasModel = (s: any) => Boolean(s.model_id || s.provider_config_id);
+
+/** Selecting a paid API model switches to settings that suit it (bigger passages, fewer requests, a spending cap). */
+export function pickModel(s: any, id: string): any {
+  if (id.startsWith("provider:")) {
+    return { ...s, model_id: null, provider_config_id: id.slice(9), passage_chars: Math.max(s.passage_chars, 8000),
+             questions_per_passage: Math.max(s.questions_per_passage, 4), batch_size: Math.max(s.batch_size, 500),
+             max_tokens: Math.max(s.max_tokens, 4096), timeout_s: Math.max(s.timeout_s, 900), max_cost_usd: s.max_cost_usd ?? 5 };
+  }
+  return { ...s, model_id: id || null, provider_config_id: null };
+}
+
+export function CostNote({ e }: { e: any }) {
+  if (!e) return null;
+  return <div className="note warn small">Estimated cost on {e.model}: <b>${e.usd_low.toFixed(2)}–${e.usd_high.toFixed(2)}</b> for {e.items} request(s) (~{Math.round(e.input_tokens_est / 1000)}k input tokens). {e.note}</div>;
+}
+
 /** Model picker with the conservative resource assessment shown next to it. */
 export function ModelPicker({ value, onChange, nCtx }: { value: string; onChange: (id: string) => void; nCtx: number }) {
   const { data, error, reload } = useLoad(() => api.get(`/api/generation/models?n_ctx=${nCtx}`), [nCtx]);
@@ -23,13 +41,13 @@ export function ModelPicker({ value, onChange, nCtx }: { value: string; onChange
   const r = m?.resources;
   return (
     <>
-      <Field label="Local model" hint="Only installed local models are listed. No paid or cloud APIs are used.">
+      <Field label="Model" hint="Local models run free on this computer. Claude (API) is paid and sends the passages to Anthropic.">
         <div className="row inline">
           <select value={value} onChange={(e) => onChange(e.target.value)}>
             <option value="">Select…</option>
             {models.map((x: any) => (
               <option key={x.id} value={x.id}>
-                {x.name}{x.quantization ? ` · ${x.quantization}` : ""}{x.size_bytes ? ` · ${fmt.mb(x.size_bytes)}` : ""}{x.is_dry_run ? " · dry run (mock)" : ""}
+                {x.provider_config_id ? `${x.name} · ${x.model_name} (API, paid)` : x.name}{x.quantization ? ` · ${x.quantization}` : ""}{x.size_bytes ? ` · ${fmt.mb(x.size_bytes)}` : ""}{x.is_dry_run ? " · dry run (mock)" : ""}
               </option>
             ))}
           </select>
@@ -37,7 +55,14 @@ export function ModelPicker({ value, onChange, nCtx }: { value: string; onChange
         </div>
       </Field>
       {!data && <Loading error={error} />}
-      {m && (
+      {m?.provider_config_id && (
+        <div className={`note small ${!m.external_ai_enabled ? "bad" : "warn"}`}>
+          External, paid service ({m.runtime}{m.effort ? `, effort ${m.effort}` : ""}). Passages from the selected documents are sent to it.
+          {!m.external_ai_enabled && <div><b>Blocked:</b> turn on “External AI” in Settings first.</div>}
+          {m.runtime === "anthropic" && !m.api_key_configured && <div>No key stored for this provider; the ANTHROPIC_API_KEY environment variable will be used if set.</div>}
+        </div>
+      )}
+      {m && !m.provider_config_id && (
         <div className={`note small ${r?.allowed === false ? "bad" : ""}`}>
           <div>Licence: {m.licence || "unknown"} · context {m.context_length ?? "?"} · status <Badge v={m.verification_status} /></div>
           {r?.estimated_ram_mb != null && (
@@ -59,6 +84,7 @@ function SettingsForm({ s, setS, kind }: { s: any; setS: (s: any) => void; kind:
     <details style={{ marginBottom: 10 }}>
       <summary className="small">Generation settings (stored with every generated record)</summary>
       <div className="grid3" style={{ marginTop: 8 }}>
+        <Field label="Spending cap (US$)" hint="batch pauses when reached (paid APIs only)"><input type="number" step="0.5" value={s.max_cost_usd ?? ""} onChange={num("max_cost_usd")} /></Field>
         <Field label="Temperature"><input type="number" step="0.05" value={s.temperature} onChange={num("temperature")} /></Field>
         <Field label="Top-p"><input type="number" step="0.05" value={s.top_p} onChange={num("top_p")} /></Field>
         <Field label="Top-k"><input type="number" value={s.top_k ?? ""} onChange={num("top_k")} /></Field>
@@ -128,7 +154,7 @@ export function TextbookBatchPanel({ onBatch }: { onBatch: (id: string) => void 
             </div>
           </div>
           <div>
-            <ModelPicker value={s.model_id || ""} onChange={(id) => setS({ ...s, model_id: id || null })} nCtx={s.n_ctx} />
+            <ModelPicker value={modelValue(s)} onChange={(id) => setS(pickModel(s, id))} nCtx={s.n_ctx} />
             <Field label="Difficulty distribution"><input value={diff} onChange={(e) => setDiff(e.target.value)} /></Field>
             <Field label="Question type distribution" hint={`types: ${QTYPES.join(", ")}`}><input value={types} onChange={(e) => setTypes(e.target.value)} /></Field>
             <SettingsForm s={s} setS={setS} kind="textbook" />
@@ -137,7 +163,9 @@ export function TextbookBatchPanel({ onBatch }: { onBatch: (id: string) => void 
       )}
       <div className="row">
         <button className="btn" disabled={!f.document_id || busy} onClick={() => run(async () => setPreview(await api.post("/api/generation/textbook/preview", body())))}>Preview extraction</button>
-        <button className="btn primary" disabled={!f.document_id || !s.model_id || busy || (src && !src.eligible)} onClick={() => run(async () => {
+        <button className="btn primary" disabled={!f.document_id || !hasModel(s) || busy || (src && !src.eligible)} onClick={() => run(async () => {
+          if (preview?.cost_estimate && !confirm(`This sends ${preview.passage_count} passage(s) to ${preview.cost_estimate.model}. Estimated cost $${preview.cost_estimate.usd_low.toFixed(2)}–$${preview.cost_estimate.usd_high.toFixed(2)} (cap $${s.max_cost_usd ?? "none"}). Start?`)) return;
+          if (!preview && s.provider_config_id && !confirm("Start without previewing the cost? Use Preview extraction to see an estimate first.")) return;
           const r = await api.post("/api/generation/textbook", body());
           onBatch(r.batch_id);
         }, "Batch created and queued")}>Create batch and start</button>
@@ -145,6 +173,7 @@ export function TextbookBatchPanel({ onBatch }: { onBatch: (id: string) => void 
       {preview && (
         <div style={{ marginTop: 10 }}>
           <PermissionNote p={preview.permission} />
+          <CostNote e={preview.cost_estimate} />
           <div className="small">{preview.passage_count} passage(s) · ~{preview.estimated_questions} question(s) · text: {preview.document.text_kind} · chapters found: {preview.chapters.length ? preview.chapters.slice(0, 8).join("; ") : "none"}</div>
           <div className="scroll" style={{ maxHeight: 340 }}>
             <table className="t">
@@ -185,14 +214,21 @@ export function ExamAnswerPanel({ onBatch }: { onBatch: (id: string) => void }) 
             {src && <PermissionNote p={{ ...src.permission, permission_status: src.permission_status }} />}
           </div>
           <div>
-            <ModelPicker value={s.model_id || ""} onChange={(id) => setS({ ...s, model_id: id || null })} nCtx={s.n_ctx} />
+            <ModelPicker value={modelValue(s)} onChange={(id) => setS(pickModel(s, id))} nCtx={s.n_ctx} />
             <SettingsForm s={s} setS={setS} kind="answers" />
           </div>
         </div>
       )}
-      <button className="btn primary" disabled={!doc || !s.model_id || busy || (src && !src.eligible)} onClick={() => run(async () => {
-        const r = await api.post("/api/generation/exam-answers", { document_id: doc, settings: s });
+      <button className="btn primary" disabled={!doc || !hasModel(s) || busy || (src && !src.eligible)} onClick={() => run(async () => {
+        const paid = Boolean(s.provider_config_id);
+        const r = await api.post("/api/generation/exam-answers", { document_id: doc, settings: s, start: !paid });
         setResult(r);
+        if (paid) {
+          const e = r.cost_estimate;
+          const ok = confirm(`Send ${r.questions - r.blocked.length} question(s) to ${e?.model ?? "the API"}? Estimated cost $${e ? e.usd_low.toFixed(2) : "?"}–$${e ? e.usd_high.toFixed(2) : "?"} (cap $${s.max_cost_usd ?? "none"}).`);
+          if (!ok) return;
+          await api.post(`/api/generation/batches/${r.batch_id}/resume`, {});
+        }
         onBatch(r.batch_id);
       })}>Create batch and start</button>
       {result && <div className="note small" style={{ marginTop: 8 }}>{result.questions} question(s) in batch; {result.blocked.length} blocked before generation{result.blocked.length ? `: ${result.blocked.slice(0, 5).map((b: any) => b.reason).join(" · ")}` : ""}.</div>}
@@ -306,3 +342,69 @@ export function ComparisonPanel() {
   );
 }
 
+
+/** One batch per document across the library: textbooks -> new questions, exam papers -> proposed answers. */
+export function BulkPanel({ onDone }: { onDone: () => void }) {
+  const [s, setS] = useDefaults();
+  const [workflow, setWorkflow] = useState("textbook");
+  const { data: sources } = useLoad(() => api.get(`/api/generation/sources?workflow=${workflow}`), [workflow]);
+  const [sel, setSel] = useState<Set<string>>(new Set());
+  const [plan, setPlan] = useState<any>(null);
+  const { busy, run } = useAction();
+  useEffect(() => { setSel(new Set()); setPlan(null); }, [workflow]);
+  if (!s) return <Loading />;
+  const eligible = (sources || []).filter((d: any) => d.eligible && (workflow === "textbook" || d.questions > 0));
+  return (
+    <Panel title="Generate across all documents">
+      <div className="note small">Creates one batch per document. Textbooks and notes get new original questions with answers and rubrics (labelled SYNTHETIC_BENCHMARK_QUESTION). Exam papers get proposed worked answers and marking guides for their extracted questions. First press <b>Plan &amp; estimate</b>: batches are created but not started, and you see the cost. Then start them. Each batch stops at the spending cap. Everything generated still needs a human to approve it before it can enter a benchmark.</div>
+      <div className="grid2">
+        <div>
+          <Field label="Workflow">
+            <select value={workflow} onChange={(e) => setWorkflow(e.target.value)}>
+              <option value="textbook">Textbooks &amp; notes → new questions + answers</option>
+              <option value="exam">Exam papers → answers for extracted questions</option>
+            </select>
+          </Field>
+          <div className="small muted">{eligible.length} eligible document(s). Tick some to limit the run; none ticked = all.</div>
+          <div className="scroll" style={{ maxHeight: 260 }}>
+            {eligible.map((d: any) => (
+              <label key={d.id} className="check small">
+                <input type="checkbox" checked={sel.has(d.id)} onChange={() => setSel((x) => { const n = new Set(x); n.has(d.id) ? n.delete(d.id) : n.add(d.id); return n; })} />
+                {d.filename} — {d.subject || "?"} {d.level || ""} · {d.page_count} p{workflow === "exam" ? ` · ${d.questions} q` : ""}
+              </label>
+            ))}
+          </div>
+        </div>
+        <div>
+          <ModelPicker value={modelValue(s)} onChange={(id) => setS(pickModel(s, id))} nCtx={s.n_ctx} />
+          <SettingsForm s={s} setS={setS} kind={workflow === "textbook" ? "textbook" : "answers"} />
+        </div>
+      </div>
+      <div className="row">
+        <button className="btn" disabled={!hasModel(s) || busy || !eligible.length} onClick={() => run(async () => {
+          setPlan(await api.post("/api/generation/bulk", { workflow, document_ids: [...sel], settings: s, start: false }));
+        })}>Plan &amp; estimate</button>
+        <button className="btn primary" disabled={!plan?.batches?.length || busy} onClick={() => run(async () => {
+          const t = plan.total_estimate;
+          if (t && !confirm(`Start ${plan.batches.length} batch(es), ${plan.items} request(s)? Estimated total $${t.usd_low.toFixed(2)}–$${t.usd_high.toFixed(2)}. Each batch is capped at $${s.max_cost_usd ?? "none"}.`)) return;
+          await api.post("/api/generation/batches/start-many", { batch_ids: plan.batches.map((b: any) => b.batch_id) });
+          setPlan(null);
+          onDone();
+        }, "Batches queued; they run one after another")}>Start all planned batches</button>
+      </div>
+      {plan && (
+        <div style={{ marginTop: 10 }}>
+          {plan.total_estimate && <div className="note warn small">Estimated total: <b>${plan.total_estimate.usd_low.toFixed(2)}–${plan.total_estimate.usd_high.toFixed(2)}</b> for {plan.items} request(s). Not started yet. Unstarted batches stay in the Batches tab, where you can cancel them.</div>}
+          <table className="t">
+            <thead><tr><th>Document</th><th className="num">Requests</th><th className="num">Estimate</th></tr></thead>
+            <tbody>{plan.batches.map((b: any) => (
+              <tr key={b.batch_id}><td className="small">{b.document}</td><td className="num">{b.items}</td>
+                <td className="num">{b.estimate ? `$${b.estimate.usd_low.toFixed(2)}–${b.estimate.usd_high.toFixed(2)}` : "free (local)"}</td></tr>
+            ))}</tbody>
+          </table>
+          {plan.skipped.length > 0 && <div className="note small">Skipped: {plan.skipped.map((x: any) => `${x.document} (${x.reason})`).join(" · ")}</div>}
+        </div>
+      )}
+    </Panel>
+  );
+}

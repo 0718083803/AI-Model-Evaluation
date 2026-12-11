@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { api, qs, waitForJob } from "../api";
-import { BatchesPanel, ComparisonPanel, ExamAnswerPanel, TextbookBatchPanel } from "./GenerationStudio";
+import { BatchesPanel, BulkPanel, ComparisonPanel, ExamAnswerPanel, TextbookBatchPanel } from "./GenerationStudio";
 import { Badge, Empty, Field, Loading, Modal, PageHead, Panel, Progress, Tabs, fmt, useAction, useLoad } from "../components/ui";
 
 const STATUS_FILTERS = ["PENDING_REVIEW,GENERATED,NEEDS_REVISION", "APPROVED", "DRAFT", "REJECTED", "RETIRED", ""];
@@ -12,11 +12,12 @@ export default function DatasetStudio() {
   return (
     <>
       <PageHead title="Dataset Studio" desc="Turn approved documents into benchmark questions. Generated answers and rubrics are drafts for teacher review, never official marking schemes. Only a human can approve a question." />
-      <Tabs tabs={[{ id: "questions", label: "Questions & review" }, { id: "exam", label: "From examination papers" }, { id: "answers", label: "Exam answers (local model)" }, { id: "textbook", label: "From textbooks (local model)" }, { id: "batches", label: "Batches" }, { id: "compare", label: "Model comparison" }, { id: "manual", label: "Write a question" }]} value={tab} onChange={setTab} />
+      <Tabs tabs={[{ id: "questions", label: "Questions & review" }, { id: "exam", label: "From examination papers" }, { id: "answers", label: "Exam answers" }, { id: "textbook", label: "From textbooks" }, { id: "bulk", label: "All documents" }, { id: "batches", label: "Batches" }, { id: "compare", label: "Model comparison" }, { id: "manual", label: "Write a question" }]} value={tab} onChange={setTab} />
       {tab === "questions" && <QuestionList />}
       {tab === "exam" && <ExamImport />}
       {tab === "answers" && <ExamAnswerPanel onBatch={openBatch} />}
       {tab === "textbook" && <TextbookBatchPanel onBatch={openBatch} />}
+      {tab === "bulk" && <BulkPanel onDone={() => setTab("batches")} />}
       {tab === "batches" && <BatchesPanel focus={batch} />}
       {tab === "compare" && <ComparisonPanel />}
       {tab === "manual" && <ManualQuestion onDone={() => setTab("questions")} />}
