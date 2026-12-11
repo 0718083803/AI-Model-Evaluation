@@ -1,0 +1,1797 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from geography-notes-form-2.pdf, pp. 2-93)",
+  "default_document": "geography-notes-form-2.pdf",
+  "note": "Original questions on internal land-forming processes (earth movements, plate tectonics, folding, faulting, vulcanicity, earthquakes), map work and statistics, climate, vegetation and forestry from Kenyan-curriculum Form 2 notes, with no map- or photo-dependent items; book errors flagged as uncertain include swapped definitions of intrusive and extrusive vulcanicity, the Mercalli scale given as I-XIII, the wettest month in the Thika table given as May (it is March), the Canary Islands, Cape Verde and Sao Tome placed in the Indian Ocean, and monsoon high pressure placed in summer instead of winter.",
+  "questions": [
+    {
+      "question_text": "What are endogenetic (internal land-forming) processes? Name three such processes.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Earth movements",
+      "source_pages": [
+        2
+      ],
+      "reference_answer": "Endogenetic processes are processes that operate from inside the earth, caused by earth movements, and produce landforms on the surface (1). Examples: folding (1), faulting (1), vulcanicity (1) (earthquakes also accepted).",
+      "rubric": [
+        {
+          "description": "Definition: processes originating in the earth's interior that form landforms",
+          "marks": 1
+        },
+        {
+          "description": "Folding",
+          "marks": 1
+        },
+        {
+          "description": "Faulting",
+          "marks": 1
+        },
+        {
+          "description": "Vulcanicity (or earthquakes)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between horizontal (orogenic) and vertical (epeirogenic) earth movements, naming one landform produced by each.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Earth movements",
+      "source_pages": [
+        2,
+        3
+      ],
+      "reference_answer": "Horizontal movements act along a horizontal plane in the crust, driven by tensional, compressional and shear forces (1); they produce e.g. fold mountains, faults, rift valleys or block mountains (1). Vertical movements act along the earth's radius, pushing crustal rocks up (uplift) or pulling them down (subsidence) or tilting them (1); they produce e.g. plateaus, raised cliffs, basins or tilt blocks (1).",
+      "rubric": [
+        {
+          "description": "Horizontal: acts along horizontal plane (tension/compression/shear)",
+          "marks": 1
+        },
+        {
+          "description": "Correct landform from horizontal movement",
+          "marks": 1
+        },
+        {
+          "description": "Vertical: uplift/subsidence along earth's radius",
+          "marks": 1
+        },
+        {
+          "description": "Correct landform from vertical movement",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Outline Alfred Wegener's continental drift theory, naming the original supercontinent and its two later parts, and give two pieces of evidence that support the theory.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Continental drift theory",
+      "source_pages": [
+        4,
+        5
+      ],
+      "reference_answer": "The earth once had one landmass, Pangaea, surrounded by an ocean, Panthalassa (1). Pangaea split into Laurasia in the north (1) and Gondwanaland in the south (1), separated by the Tethys Sea; these broke further into the present continents, which drifted to their positions (1). Evidence (any two, 1 each): the west coast of Africa and east coast of South America fit like a jigsaw; coal (from tropical vegetation) found in high latitudes; ancient glacial deposits in Africa, Madagascar and India which are now near the equator; similar east-west fold ranges in the Cape and Buenos Aires regions; large displacement along faults such as the Great Glen Fault; lateral displacement along the Red Sea shores.",
+      "rubric": [
+        {
+          "description": "Single landmass Pangaea (with Panthalassa)",
+          "marks": 1
+        },
+        {
+          "description": "Laurasia (north)",
+          "marks": 1
+        },
+        {
+          "description": "Gondwanaland (south)",
+          "marks": 1
+        },
+        {
+          "description": "Break-up and drift to present positions",
+          "marks": 1
+        },
+        {
+          "description": "First valid evidence",
+          "marks": 1
+        },
+        {
+          "description": "Second valid evidence",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "According to plate tectonic theory, on which layer do the earth's crustal plates float?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Plate tectonics",
+      "source_pages": [
+        5
+      ],
+      "options": {
+        "A": "The inner core",
+        "B": "The asthenosphere",
+        "C": "The troposphere",
+        "D": "The hydrosphere"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — the plates float on the asthenosphere, the partly molten upper part of the mantle.",
+      "rubric": []
+    },
+    {
+      "question_text": "Describe what happens when an oceanic plate converges with a continental plate, and name two landforms that result.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Plate tectonics",
+      "source_pages": [
+        6,
+        7
+      ],
+      "reference_answer": "The plates move towards each other at a destructive/compressional boundary (1). The denser oceanic plate is forced under the continental plate — subduction (1). The edge of the oceanic plate bends down into the mantle, forming a deep ocean trench (1). Sediments on the sea floor and the edge of the continent are compressed and folded into fold mountains (1). Landforms: ocean trench and fold mountains (volcanoes/earthquakes may also occur) (1).",
+      "rubric": [
+        {
+          "description": "Destructive/compressional boundary",
+          "marks": 1
+        },
+        {
+          "description": "Oceanic plate subducts beneath continental plate",
+          "marks": 1
+        },
+        {
+          "description": "Trench formed as plate bends into mantle",
+          "marks": 1
+        },
+        {
+          "description": "Sediments/continental edge compressed into fold mountains",
+          "marks": 1
+        },
+        {
+          "description": "Names two landforms (trench, fold mountains)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Define the following parts of a fold: anticline, syncline, crest and limb.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Folding",
+      "source_pages": [
+        8
+      ],
+      "reference_answer": "Anticline: an upfold, where rock layers bend upwards (1). Syncline: a downfold, where rock layers bend downwards (1). Crest: the highest part of an anticline (1). Limb: the sloping side of a fold on either side of the axis (1).",
+      "common_misconceptions": [
+        "The notes spell 'limb' as 'limp'"
+      ],
+      "rubric": [
+        {
+          "description": "Anticline",
+          "marks": 1
+        },
+        {
+          "description": "Syncline",
+          "marks": 1
+        },
+        {
+          "description": "Crest",
+          "marks": 1
+        },
+        {
+          "description": "Limb",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how the strength of compressional forces determines whether a simple symmetrical fold, an asymmetrical fold or a recumbent fold is formed.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Types of folds",
+      "source_pages": [
+        8,
+        9
+      ],
+      "reference_answer": "Symmetrical fold: two compressional forces of equal strength, so both limbs slope equally (1). Asymmetrical fold: forces of unequal strength, so one limb is steeper than the other (1). Recumbent fold: one force is very much stronger, pushing the fold over until it lies almost horizontally (1).",
+      "rubric": [
+        {
+          "description": "Symmetrical: equal forces",
+          "marks": 1
+        },
+        {
+          "description": "Asymmetrical: unequal forces, one limb steeper",
+          "marks": 1
+        },
+        {
+          "description": "Recumbent: one very strong force, fold lies horizontal",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A country has a large range of fold mountains. Explain two ways the mountains benefit the country and two ways they hinder development.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Significance of folding",
+      "source_pages": [
+        12,
+        13
+      ],
+      "reference_answer": "Benefits (any two): tourist attraction earning foreign exchange; water catchment areas and sources of rivers; may contain minerals such as coal/petroleum or bring minerals near the surface; cause heavy orographic rain on windward slopes; act as defensive barriers. Hindrances (any two): leeward slopes lie in a rain shadow and are dry; cold temperatures and rugged terrain discourage settlement; barriers to road and railway construction, passes blocked by snow; orographic fog reduces visibility for pilots; folding may bury minerals.",
+      "rubric": [
+        {
+          "description": "First benefit explained",
+          "marks": 1
+        },
+        {
+          "description": "Second benefit explained",
+          "marks": 1
+        },
+        {
+          "description": "First hindrance explained",
+          "marks": 1
+        },
+        {
+          "description": "Second hindrance explained",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In the study of faults, what does the term 'throw' refer to?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Faulting",
+      "source_pages": [
+        14
+      ],
+      "options": {
+        "A": "The horizontal displacement of rocks along a fault",
+        "B": "The angle between the fault plane and the vertical",
+        "C": "The vertical displacement of rocks along a fault",
+        "D": "The line where the fault meets the surface"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — throw is the vertical displacement; heave is horizontal displacement, hade is the inclination to the vertical, and the fault line is the surface trace.",
+      "rubric": []
+    },
+    {
+      "question_text": "Compare a normal fault with a reverse fault in terms of the forces that cause them and how the blocks of rock move.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Types of faults",
+      "source_pages": [
+        14,
+        15
+      ],
+      "reference_answer": "Normal fault: caused by tensional forces pulling rocks apart (1); one block slides down relative to the other along the fault plane (1). Reverse fault: caused by compressional forces squeezing rocks together (1); one block is pushed up and over the other (1).",
+      "rubric": [
+        {
+          "description": "Normal: tension",
+          "marks": 1
+        },
+        {
+          "description": "Normal: one block slides down",
+          "marks": 1
+        },
+        {
+          "description": "Reverse: compression",
+          "marks": 1
+        },
+        {
+          "description": "Reverse: one block pushed up/over the other",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how a rift valley may be formed according to (a) the tensional theory and (b) the compressional theory.",
+      "question_type": "structured",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Rift valley formation",
+      "source_pages": [
+        19,
+        20,
+        21
+      ],
+      "reference_answer": "(a) Tensional forces stretch the crust (1); two roughly parallel normal faults develop (1); the central block between them sinks, leaving a long narrow trough with steep sides — the rift valley (1). (b) Compressional forces squeeze the crust (1); two roughly parallel reverse faults develop and the side blocks are pushed up over the middle block, holding it down (1); the overhanging edges are later worn back by denudation, leaving steep escarpments either side of the valley (1).",
+      "rubric": [
+        {
+          "description": "(a) Tension stretches crust",
+          "marks": 1
+        },
+        {
+          "description": "(a) Parallel normal faults",
+          "marks": 1
+        },
+        {
+          "description": "(a) Central block subsides",
+          "marks": 1
+        },
+        {
+          "description": "(b) Compression",
+          "marks": 1
+        },
+        {
+          "description": "(b) Parallel reverse faults, side blocks over-ride middle block",
+          "marks": 1
+        },
+        {
+          "description": "(b) Overhangs eroded to form escarpments",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Most lakes on the floor of the Great Rift Valley, such as Nakuru and Bogoria, are salty. Give three reasons for this.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Rift valley lakes",
+      "source_pages": [
+        22
+      ],
+      "reference_answer": "Any three: they have no outlets to carry away dissolved salts; high evaporation rates concentrate the salts; little rainfall and few inflowing rivers to dilute the water; the water is in contact with rocks rich in mineral salts which dissolve; surface run-off washes mineral-rich soils into the lakes.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Reason 1",
+          "marks": 1
+        },
+        {
+          "description": "Reason 2",
+          "marks": 1
+        },
+        {
+          "description": "Reason 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between intrusive and extrusive vulcanicity, and state what the molten rock is called in each case.",
+      "question_type": "explanation",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Vulcanicity",
+      "source_pages": [
+        24
+      ],
+      "reference_answer": "Intrusive (plutonic) vulcanicity: molten material forces its way into the crustal rocks but cools and solidifies below the surface (1); the molten rock underground is called magma (1). Extrusive (volcanic) vulcanicity: material reaches the earth's surface through vents or fissures (1); molten rock on the surface is called lava (1).",
+      "uncertain": true,
+      "uncertainty_reason": "The notes swap the two labels, calling the underground type 'extrusive (volcanic)' and the surface type 'intrusive (plutonic)'. The answer follows the standard definitions.",
+      "rubric": [
+        {
+          "description": "Intrusive: solidifies within the crust",
+          "marks": 1
+        },
+        {
+          "description": "Magma",
+          "marks": 1
+        },
+        {
+          "description": "Extrusive: reaches the surface",
+          "marks": 1
+        },
+        {
+          "description": "Lava",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Contrast acidic and basic lava in terms of viscosity, how far each flows, and the shape of the volcano each tends to build.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Vulcanicity",
+      "source_pages": [
+        24,
+        26,
+        27
+      ],
+      "reference_answer": "Acidic lava is viscous (thick) and solidifies quickly (1), so it does not flow far but piles up around the vent, building a steep-sided acid lava dome with a narrow base (1). Basic lava is fluid (less viscous) and stays liquid longer (1), so it spreads over great distances, building a low, gently sloping shield volcano with a broad base (1).",
+      "rubric": [
+        {
+          "description": "Acidic: viscous, cools quickly",
+          "marks": 1
+        },
+        {
+          "description": "Acidic: steep dome / narrow base",
+          "marks": 1
+        },
+        {
+          "description": "Basic: fluid, cools slowly",
+          "marks": 1
+        },
+        {
+          "description": "Basic: gentle shield / broad base",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Magma cuts vertically across the layers of sedimentary rock and solidifies, forming a wall-like body. What is this intrusive feature called?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Intrusive features",
+      "source_pages": [
+        24,
+        25
+      ],
+      "options": {
+        "A": "Sill",
+        "B": "Dyke",
+        "C": "Laccolith",
+        "D": "Lopolith"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — a dyke cuts across bedding planes; a sill lies along them, a laccolith is dome/mushroom-shaped and a lopolith is saucer-shaped.",
+      "common_misconceptions": [
+        "Confusing a dyke (across bedding planes) with a sill (along bedding planes)"
+      ],
+      "rubric": []
+    },
+    {
+      "question_text": "Explain the difference between an active, a dormant and an extinct volcano, giving one East African example of each.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Volcanoes",
+      "source_pages": [
+        25,
+        26
+      ],
+      "reference_answer": "Active: has erupted in recent times, e.g. Ol Doinyo Lengai (Tanzania) (2). Dormant: has not erupted recently but shows signs of activity such as hot springs, geysers or fumaroles, e.g. Mt Kilimanjaro, Longonot or Menengai (2). Extinct: shows no sign of future eruption, e.g. Mt Kenya or Mt Elgon (2).",
+      "rubric": [
+        {
+          "description": "Active: definition",
+          "marks": 1
+        },
+        {
+          "description": "Active: example",
+          "marks": 1
+        },
+        {
+          "description": "Dormant: definition",
+          "marks": 1
+        },
+        {
+          "description": "Dormant: example",
+          "marks": 1
+        },
+        {
+          "description": "Extinct: definition",
+          "marks": 1
+        },
+        {
+          "description": "Extinct: example",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the sequence of events that builds a composite (stratified) volcano, and explain how its parasitic cones (conelets) develop.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Types of volcanoes",
+      "source_pages": [
+        28
+      ],
+      "reference_answer": "An explosive eruption throws out ash and other pyroclasts which settle around the vent (1). Viscous lava then flows out and solidifies over the pyroclasts (1). Solidified lava plugs the vent; pressure builds and a later eruption blasts the plug, adding a fresh layer of fragments, followed by more lava (1). Repetition builds a tall cone of alternating layers of lava and pyroclasts (1). When the main vent is blocked, magma escapes through side cracks and builds small cones on the flanks — conelets/parasitic cones (1). Examples: Mt Kilimanjaro, Mt Kenya, Longonot.",
+      "rubric": [
+        {
+          "description": "Pyroclasts ejected first",
+          "marks": 1
+        },
+        {
+          "description": "Lava layer solidifies over them",
+          "marks": 1
+        },
+        {
+          "description": "Vent plugged, later eruption repeats the cycle",
+          "marks": 1
+        },
+        {
+          "description": "Alternating layers build the cone upward",
+          "marks": 1
+        },
+        {
+          "description": "Conelets from magma escaping through side vents",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how a crater can be formed by (a) cooling and contraction of magma and (b) a gas explosion, and state how a crater lake develops.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Craters and calderas",
+      "source_pages": [
+        30
+      ],
+      "reference_answer": "(a) After an eruption builds a volcano, the magma left in the vent cools and contracts (1) and withdraws down the vent, leaving a funnel-shaped depression at the top (1). (b) Gases underground expand when heated by magma (1) and burst out through a weak point, blowing out rock and leaving a ring-shaped hole (1). Rainwater, melting snow or groundwater collecting in the depression forms a crater lake (an explosion crater lake is a maar) (1).",
+      "rubric": [
+        {
+          "description": "(a) Magma in vent cools and contracts",
+          "marks": 1
+        },
+        {
+          "description": "(a) Withdraws, leaving depression",
+          "marks": 1
+        },
+        {
+          "description": "(b) Heated gases expand",
+          "marks": 1
+        },
+        {
+          "description": "(b) Explosion blows out rock, leaving ring crater",
+          "marks": 1
+        },
+        {
+          "description": "Water collects to form crater lake",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how geysers are formed and give two differences between a geyser and a hot spring.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 5,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Hot springs and geysers",
+      "source_pages": [
+        31,
+        32
+      ],
+      "reference_answer": "Water percolating underground is heated by hot rocks or magma (1). It collects in underground chambers (sumps) where pressure builds and it becomes superheated (1). Steam forces its way up through cracks; the release of pressure makes the water boil and it bursts out violently as a jet of water and steam (1). Differences (any two): a geyser erupts violently while a hot spring emits water quietly; a geyser releases water and steam while a hot spring releases water only; geyser water is very hot while hot spring water may only be warm (2).",
+      "rubric": [
+        {
+          "description": "Percolating water heated by hot rocks/magma",
+          "marks": 1
+        },
+        {
+          "description": "Water trapped and superheated under pressure",
+          "marks": 1
+        },
+        {
+          "description": "Pressure release causes violent ejection of water and steam",
+          "marks": 1
+        },
+        {
+          "description": "First difference",
+          "marks": 1
+        },
+        {
+          "description": "Second difference",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain four ways in which volcanic activity can benefit people living in a region such as the Kenyan Rift Valley.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Significance of vulcanicity",
+      "source_pages": [
+        32,
+        33
+      ],
+      "reference_answer": "Any four: volcanic rocks such as basalt weather into fertile soils; geysers/steam provide geothermal power (e.g. Olkaria); volcanic features attract tourists; volcanic rocks are crushed for building and road construction; crater lakes provide fish, minerals (e.g. soda from Lake Magadi) and water; volcanic mountains are water catchments and wildlife habitats; pumice is used as a scrubbing stone; carbon dioxide is tapped for industry; hot spring water used for heating.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Benefit 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 3 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 4 explained",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain the difference between the focus and the epicentre of an earthquake.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Earthquakes",
+      "source_pages": [
+        34
+      ],
+      "reference_answer": "The focus (seismic origin) is the point within the earth's crust where the earthquake starts (1). The epicentre is the point on the surface directly above the focus, where the shock waves are first felt (1).",
+      "rubric": [
+        {
+          "description": "Focus: point of origin underground",
+          "marks": 1
+        },
+        {
+          "description": "Epicentre: surface point directly above focus",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which type of earthquake wave travels fastest and can pass through solids, liquids and gases?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Earthquakes",
+      "source_pages": [
+        33,
+        34
+      ],
+      "options": {
+        "A": "Primary (P) waves",
+        "B": "Secondary (S) waves",
+        "C": "Love waves",
+        "D": "Rayleigh waves"
+      },
+      "correct_option": "A",
+      "reference_answer": "A — primary waves are the fastest, vibrate particles in a push-pull manner and travel through solids, liquids and gases.",
+      "rubric": []
+    },
+    {
+      "question_text": "Give two natural causes and two human causes of earthquakes.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Causes of earthquakes",
+      "source_pages": [
+        34
+      ],
+      "reference_answer": "Natural (any two): movement of tectonic plates/faulting; vulcanicity (magma movement); rocks collapsing into an emptied magma chamber under gravity; isostatic adjustment; release of energy in the mantle. Human (any two): underground nuclear tests; blasting with explosives in mining and quarrying; filling large reservoirs whose weight reactivates faults; heavy vibrations e.g. from trains.",
+      "rubric": [
+        {
+          "description": "Natural cause 1",
+          "marks": 1
+        },
+        {
+          "description": "Natural cause 2",
+          "marks": 1
+        },
+        {
+          "description": "Human cause 1",
+          "marks": 1
+        },
+        {
+          "description": "Human cause 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between the intensity and the magnitude of an earthquake, naming the scale used to measure each.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Internal land-forming processes",
+      "subtopic": "Measurement of earthquakes",
+      "source_pages": [
+        34,
+        35
+      ],
+      "reference_answer": "Intensity measures how strongly the ground shakes at a place, judged from effects on people, buildings and structures, and decreases with distance from the epicentre (1); it is measured on the (Modified) Mercalli scale, which runs from I to XII (1). Magnitude measures the amount of energy released by the earthquake, one value per quake (1); it is measured on the Richter scale (an open-ended logarithmic scale; the largest recorded quakes are about 9) (1).",
+      "uncertain": true,
+      "uncertainty_reason": "The notes give the Mercalli scale as running from I to XIII and the Richter scale as 0-8.9; the Mercalli scale has twelve levels (I-XII) and the Richter scale has no fixed upper limit.",
+      "rubric": [
+        {
+          "description": "Intensity = strength of shaking/effects at a place",
+          "marks": 1
+        },
+        {
+          "description": "Mercalli scale",
+          "marks": 1
+        },
+        {
+          "description": "Magnitude = energy released",
+          "marks": 1
+        },
+        {
+          "description": "Richter scale",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Convert the statement scale '4 cm represents 1 km' into a representative fraction. Show your working.",
+      "question_type": "calculation",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Scale conversion",
+      "source_pages": [
+        37
+      ],
+      "working": "1 km = 100,000 cm. 4 cm represents 100,000 cm, so 1 cm represents 100,000 / 4 = 25,000 cm. RF = 1:25,000.",
+      "numeric_answer": 25000,
+      "unit": "RF denominator (1:25,000)",
+      "reference_answer": "1:25,000 (1/25,000), since 1 cm on the map represents 25,000 cm (0.25 km) on the ground.",
+      "rubric": [
+        {
+          "description": "Converts km to cm and divides by 4",
+          "marks": 1
+        },
+        {
+          "description": "Correct RF 1:25,000",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A straight road 150 km long is drawn as a line 30 cm long on a map. Calculate the scale of the map as a representative fraction.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Map scales",
+      "source_pages": [
+        37
+      ],
+      "working": "30 cm represents 150 km, so 1 cm represents 150 / 30 = 5 km. 5 km = 5 x 100,000 = 500,000 cm. RF = 1:500,000.",
+      "numeric_answer": 500000,
+      "unit": "RF denominator (1:500,000)",
+      "reference_answer": "1:500,000 (1 cm represents 5 km).",
+      "rubric": [
+        {
+          "description": "1 cm represents 5 km",
+          "marks": 1
+        },
+        {
+          "description": "Converts 5 km to 500,000 cm",
+          "marks": 1
+        },
+        {
+          "description": "RF 1:500,000",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "On a map with a scale of 1:50,000, a railway line measures 7.4 cm. What is its actual length on the ground in kilometres?",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Measuring distance",
+      "source_pages": [
+        37,
+        38
+      ],
+      "working": "7.4 cm x 50,000 = 370,000 cm. 370,000 / 100,000 = 3.7 km.",
+      "numeric_answer": 3.7,
+      "unit": "km",
+      "reference_answer": "3.7 km",
+      "rubric": [
+        {
+          "description": "Multiplies 7.4 by 50,000 (370,000 cm)",
+          "marks": 1
+        },
+        {
+          "description": "Converts to 3.7 km",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of these map scales is the largest, and would therefore show the most detail? 1:250,000; 1:100,000; '1 cm represents 0.2 km'; 1:50,000.",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Sizes of scales",
+      "source_pages": [
+        37,
+        38
+      ],
+      "options": {
+        "A": "1:250,000",
+        "B": "1:100,000",
+        "C": "1 cm represents 0.2 km",
+        "D": "1:50,000"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — 1 cm represents 0.2 km equals 1:20,000, the smallest denominator and therefore the largest scale.",
+      "common_misconceptions": [
+        "Thinking the scale with the biggest number (1:250,000) is the largest scale"
+      ],
+      "rubric": []
+    },
+    {
+      "question_text": "Name and briefly describe the three types of north used in map reading.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Direction and bearing",
+      "source_pages": [
+        40
+      ],
+      "reference_answer": "True north: the direction of the geographic North Pole, where all lines of longitude meet (1). Grid north: the direction in which the north-south grid lines (eastings) on a map point (1). Magnetic north: the direction in which a freely swinging compass needle points; its position changes slightly each year (1).",
+      "rubric": [
+        {
+          "description": "True north",
+          "marks": 1
+        },
+        {
+          "description": "Grid north",
+          "marks": 1
+        },
+        {
+          "description": "Magnetic north",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A borehole lies exactly south-east of a school. State the bearing of the borehole from the school and the bearing of the school from the borehole, each written in three-figure form.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Bearing",
+      "source_pages": [
+        39
+      ],
+      "working": "Bearings are measured clockwise from north. South-east is halfway between east (090°) and south (180°) = 135°. The reverse bearing differs by 180°: 135° + 180° = 315°.",
+      "numeric_answer": 135,
+      "unit": "degrees (back bearing 315°)",
+      "reference_answer": "Borehole from school: 135°; school from borehole: 315°.",
+      "rubric": [
+        {
+          "description": "135°",
+          "marks": 1
+        },
+        {
+          "description": "315°",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "When giving a six-figure grid reference, which value is stated first, and how are the third and sixth figures obtained?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Grid references",
+      "source_pages": [
+        41
+      ],
+      "reference_answer": "The easting (the value of the north-south line, numbered eastwards) is given first, then the northing (1). The third figure is estimated by dividing the space between the easting grid line and the next one into ten equal parts and counting how many tenths east the point lies (1); the sixth figure is estimated in the same way northwards from the northing line (1).",
+      "rubric": [
+        {
+          "description": "Easting first, then northing",
+          "marks": 1
+        },
+        {
+          "description": "Third figure = tenths east of the easting",
+          "marks": 1
+        },
+        {
+          "description": "Sixth figure = tenths north of the northing",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare contours and hachures as methods of showing relief on a map, giving one advantage of contours and one limitation of hachures.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Map work",
+      "subtopic": "Representing relief",
+      "source_pages": [
+        42,
+        43
+      ],
+      "reference_answer": "Contours are lines joining places of the same height above sea level, with values written on them (1). Hachures are short lines drawn in the direction of slope — thick and close on steep slopes, thin and far apart on gentle ones (1). Advantage of contours: they show actual heights and allow landforms to be identified (1). Limitation of hachures: they cannot be drawn on flat land and do not give heights (1).",
+      "rubric": [
+        {
+          "description": "Contour described",
+          "marks": 1
+        },
+        {
+          "description": "Hachure described",
+          "marks": 1
+        },
+        {
+          "description": "Valid advantage of contours",
+          "marks": 1
+        },
+        {
+          "description": "Valid limitation of hachures",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the two types of aerial photograph and state how the camera is positioned for each.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Photograph work",
+      "subtopic": "Types of photographs",
+      "source_pages": [
+        44
+      ],
+      "reference_answer": "Aerial oblique: taken from the air with the camera tilted at an angle towards the ground (1). Vertical aerial: taken from the air with the camera pointing straight down from directly above the scene (1).",
+      "rubric": [
+        {
+          "description": "Aerial oblique — camera tilted",
+          "marks": 1
+        },
+        {
+          "description": "Vertical aerial — camera directly above",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "The monthly rainfall (mm) for a highland station from January to December was: 109, 122, 130, 76, 52, 34, 28, 38, 70, 108, 121, 120. Its highest and lowest monthly mean temperatures were 24 °C and 17 °C. Calculate the total annual rainfall and the annual temperature range, and name the wettest month.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Statistical methods",
+      "subtopic": "Analysing climate data",
+      "source_pages": [
+        51
+      ],
+      "working": "Total = 109+122+130+76+52+34+28+38+70+108+121+120 = 1,008 mm. Range = 24 - 17 = 7 °C. Wettest month = March (130 mm).",
+      "numeric_answer": 1008,
+      "unit": "mm (range 7 °C; wettest month March)",
+      "reference_answer": "Annual rainfall = 1,008 mm; annual temperature range = 7 °C; wettest month = March (130 mm).",
+      "uncertain": true,
+      "uncertainty_reason": "These are the book's Thika figures; the book's interpretation names May as the wettest month, but its own data show March (130 mm) is the wettest and May has only 52 mm.",
+      "rubric": [
+        {
+          "description": "Correct addition method",
+          "marks": 1
+        },
+        {
+          "description": "1,008 mm",
+          "marks": 1
+        },
+        {
+          "description": "Range 7 °C",
+          "marks": 1
+        },
+        {
+          "description": "March",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Three tea factories processed 150, 250 and 100 thousand tonnes of leaf in a year. A divided rectangle 10 cm long is to show their shares. Calculate the percentage share and the length of the segment for each factory.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Statistical methods",
+      "subtopic": "Divided rectangles",
+      "source_pages": [
+        53,
+        54
+      ],
+      "working": "Total = 150 + 250 + 100 = 500. Shares: 150/500 = 30%, 250/500 = 50%, 100/500 = 20%. Segment lengths on a 10 cm bar: 30% of 10 = 3 cm, 50% of 10 = 5 cm, 20% of 10 = 2 cm.",
+      "numeric_answer": 500,
+      "unit": "thousand tonnes total (segments 3 cm, 5 cm, 2 cm)",
+      "reference_answer": "Total 500 thousand tonnes. Factory 1: 30%, 3 cm; Factory 2: 50%, 5 cm; Factory 3: 20%, 2 cm.",
+      "rubric": [
+        {
+          "description": "Total 500",
+          "marks": 1
+        },
+        {
+          "description": "Percentages 30%, 50%, 20%",
+          "marks": 1
+        },
+        {
+          "description": "Segment lengths 3 cm, 5 cm, 2 cm",
+          "marks": 1
+        },
+        {
+          "description": "Clear working",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Seven pupils scored the following marks in a geography test: 55, 70, 40, 70, 85, 60, 45. Calculate the mean, the median and the mode.",
+      "question_type": "calculation",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Statistical methods",
+      "subtopic": "Measures of central tendency",
+      "source_pages": [
+        55
+      ],
+      "working": "Sum = 55+70+40+70+85+60+45 = 425; mean = 425 / 7 = 60.7. Ordered: 40, 45, 55, 60, 70, 70, 85; median (4th value) = 60. Mode (most frequent) = 70.",
+      "numeric_answer": 60.7,
+      "unit": "marks (median 60, mode 70)",
+      "reference_answer": "Mean = 60.7 (to 1 d.p.); median = 60; mode = 70.",
+      "rubric": [
+        {
+          "description": "Mean 60.7",
+          "marks": 1
+        },
+        {
+          "description": "Median 60",
+          "marks": 1
+        },
+        {
+          "description": "Mode 70",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give two advantages of a simple bar graph and two disadvantages of a simple line graph for presenting statistical data.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Statistical methods",
+      "subtopic": "Graphs",
+      "source_pages": [
+        50,
+        51
+      ],
+      "reference_answer": "Bar graph advantages (any two): easy to construct; easy to read and interpret; gives a clear visual impression of quantities. Line graph disadvantages (any two): does not give a clear impression of quantity; may give a false impression where there was no production; poor choice of vertical scale can exaggerate fluctuations; reading exact intermediate values can be difficult.",
+      "rubric": [
+        {
+          "description": "Bar graph advantage 1",
+          "marks": 1
+        },
+        {
+          "description": "Bar graph advantage 2",
+          "marks": 1
+        },
+        {
+          "description": "Line graph disadvantage 1",
+          "marks": 1
+        },
+        {
+          "description": "Line graph disadvantage 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What is climate, and roughly how many years of records are normally used to describe it?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Definition",
+      "source_pages": [
+        56
+      ],
+      "reference_answer": "Climate is the average weather conditions of a place (1) over a long period, usually about 30-35 years (1).",
+      "acceptable_alternatives": [
+        "about 30 years"
+      ],
+      "rubric": [
+        {
+          "description": "Average weather conditions of a place",
+          "marks": 1
+        },
+        {
+          "description": "Over about 30-35 years",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Two towns lie on the same latitude in a temperate region; one is on the coast and the other is deep in the continental interior. Explain how their temperatures would differ in summer and in winter.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Factors influencing climate",
+      "source_pages": [
+        56,
+        57
+      ],
+      "reference_answer": "Water heats up and cools down more slowly than land (1). In summer, onshore winds from the cooler sea keep the coastal town cooler than the interior town (1). In winter the sea loses heat slowly, so winds from the sea keep the coastal town milder/warmer (1). The interior town lacks this marine influence, so it has hotter summers and much colder winters — a large annual temperature range (continentality) (1).",
+      "rubric": [
+        {
+          "description": "Land and water heat/cool at different rates",
+          "marks": 1
+        },
+        {
+          "description": "Coastal town cooler in summer",
+          "marks": 1
+        },
+        {
+          "description": "Coastal town milder in winter",
+          "marks": 1
+        },
+        {
+          "description": "Interior: extreme temperatures / large range",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "The Namib Desert lies along a coast in south-western Africa. Explain how a cold ocean current contributes to the dry conditions found there.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Ocean currents and aridity",
+      "source_pages": [
+        57,
+        69
+      ],
+      "reference_answer": "The coast is washed by the cold Benguela Current (1). Moist onshore winds blowing over the cold water are cooled, so their moisture condenses and falls as rain or forms fog over the sea (1). When the winds reach the land they are dry, and as they move over the warmer land they are warmed, which increases their capacity to hold moisture so they give little or no rain (1). The result is a western-margin coastal desert (1).",
+      "rubric": [
+        {
+          "description": "Names cold (Benguela) current",
+          "marks": 1
+        },
+        {
+          "description": "Winds cooled, moisture lost over the sea",
+          "marks": 1
+        },
+        {
+          "description": "Winds dry/warmed over land, so no rain",
+          "marks": 1
+        },
+        {
+          "description": "Concludes coastal desert forms",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe four characteristics of the climate experienced in the Lake Victoria basin of Kenya.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Climatic regions of Kenya",
+      "source_pages": [
+        59
+      ],
+      "reference_answer": "Any four: temperatures somewhat lower than truly equatorial (about 22-26 °C) because of the lake's modifying influence; heavy rainfall; no real dry months; double maxima (two rainy seasons); convectional rain falling mainly in the afternoons; high relative humidity because of high temperatures and the nearby lake.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Characteristic 1",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 2",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 3",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of the following is a typical feature of the equatorial climate found in the Amazon and Congo basins?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "World climatic regions",
+      "source_pages": [
+        61,
+        62
+      ],
+      "options": {
+        "A": "A long dry season of six months",
+        "B": "Large annual temperature range with cold winters",
+        "C": "Heavy rain throughout the year with a double maxima and high humidity",
+        "D": "Rainfall mainly in winter from westerly winds"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — equatorial climate has heavy rainfall all year (about 2000 mm), two rainfall peaks and relative humidity above 80%.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain how the seasonal reversal of winds produces wet and dry seasons in the tropical monsoon climate of South Asia.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Tropical monsoon climate",
+      "source_pages": [
+        62
+      ],
+      "reference_answer": "In summer the land heats up strongly and a low-pressure area forms over it (1), so moist winds blow onshore from the ocean, bringing heavy rainfall and cloudy skies (1). In winter the land cools and high pressure develops over it (1), so winds blow offshore from the land; they are dry, giving clear skies and a dry season (1).",
+      "uncertain": true,
+      "uncertainty_reason": "The notes state that high pressure occurs 'in summer' when winds blow offshore; in the monsoon system high pressure over the land occurs in winter.",
+      "rubric": [
+        {
+          "description": "Summer: low pressure over heated land",
+          "marks": 1
+        },
+        {
+          "description": "Summer: onshore moist winds bring heavy rain",
+          "marks": 1
+        },
+        {
+          "description": "Winter: high pressure over cool land",
+          "marks": 1
+        },
+        {
+          "description": "Winter: offshore dry winds, dry season",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In which season does the Mediterranean (warm temperate western margin) climate receive most of its rain, and why are its summers dry?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Warm temperate climates",
+      "source_pages": [
+        64
+      ],
+      "reference_answer": "Most rain falls in winter (1), brought as cyclonic rain by onshore westerly winds (1). Summers are dry because the region then comes under the trade winds, which blow offshore (and high pressure dominates) (1).",
+      "rubric": [
+        {
+          "description": "Winter",
+          "marks": 1
+        },
+        {
+          "description": "Onshore westerlies / cyclonic rain",
+          "marks": 1
+        },
+        {
+          "description": "Summer: offshore trade winds",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain three ways in which human activities contribute to desertification and suggest three measures that can reduce it.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Aridity and desertification",
+      "source_pages": [
+        69,
+        70
+      ],
+      "reference_answer": "Causes (any three): clearing forests, so run-off exceeds infiltration and the water cycle is disrupted; overstocking beyond the carrying capacity, leading to overgrazing and soil erosion; poor farming such as over-cultivation, monoculture and slash-and-burn; poor irrigation causing salt build-up in soils; draining wetlands, lowering the water table; industrial greenhouse gas emissions raising temperatures. Measures (any three): afforestation and re-afforestation; soil conservation (terracing, contour ploughing, cover crops); keeping livestock within carrying capacity; irrigation of dry lands; energy-saving stoves and alternative energy to reduce wood-fuel use; drought-resistant crops; laws controlling pollution.",
+      "rubric": [
+        {
+          "description": "Human cause 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Human cause 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Human cause 3 explained",
+          "marks": 1
+        },
+        {
+          "description": "Measure 1",
+          "marks": 1
+        },
+        {
+          "description": "Measure 2",
+          "marks": 1
+        },
+        {
+          "description": "Measure 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how a large volcanic eruption can lower temperatures at the earth's surface for a short period.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Climate",
+      "subtopic": "Causes of climate change",
+      "source_pages": [
+        71
+      ],
+      "reference_answer": "Large quantities of volcanic ash and dust are thrown into the atmosphere and block some incoming solar radiation (1). Sulphur dioxide released reacts with water vapour to form a bright layer of droplets (aerosols) in the stratosphere (1), which reflects sunlight back to space, so less solar energy reaches the surface and temperatures fall temporarily (1).",
+      "rubric": [
+        {
+          "description": "Ash/dust block sunlight",
+          "marks": 1
+        },
+        {
+          "description": "Sulphur dioxide forms reflective layer in stratosphere",
+          "marks": 1
+        },
+        {
+          "description": "Less insolation reaches surface, cooling",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between natural, derived (semi-natural) and planted vegetation.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Types of vegetation",
+      "source_pages": [
+        73
+      ],
+      "reference_answer": "Natural vegetation grows from natural seed dispersal without human interference (1). Derived/semi-natural vegetation is natural vegetation recovering after human interference (1). Planted vegetation is deliberately planted by people, e.g. exotic forests, agroforestry trees, hedges (1).",
+      "rubric": [
+        {
+          "description": "Natural",
+          "marks": 1
+        },
+        {
+          "description": "Derived/semi-natural",
+          "marks": 1
+        },
+        {
+          "description": "Planted",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain four ways in which plants in semi-desert areas of northern Kenya are adapted to survive the dry conditions.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Vegetation in Kenya",
+      "source_pages": [
+        76,
+        77
+      ],
+      "reference_answer": "Any four: thick/fleshy leaves or stems store water; long tap roots reach deep groundwater; needle-like or thin leaves with hard cuticles reduce transpiration; shedding leaves in the dry season conserves water; large trunks (e.g. baobab) store water; spines/thorns reduce water loss.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Adaptation 1 with its purpose",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 2 with its purpose",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 3 with its purpose",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 4 with its purpose",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe four characteristics of tropical rainforest vegetation and explain why the forest floor has little undergrowth.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Tropical rainforests",
+      "source_pages": [
+        77,
+        78
+      ],
+      "reference_answer": "Characteristics (any four): trees grow close together in about three layers/canopies; tall trees with straight, smooth trunks; buttress roots; broad leaves; many different species in a small area; mostly evergreen; very hard, heavy hardwoods (e.g. mahogany, ebony, iroko) that take 70-100 years to mature; climbers/creepers and parasites. Little undergrowth because the dense canopies block sunlight from reaching the forest floor (1).",
+      "rubric": [
+        {
+          "description": "Characteristic 1",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 2",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 3",
+          "marks": 1
+        },
+        {
+          "description": "Characteristic 4",
+          "marks": 1
+        },
+        {
+          "description": "Canopies block sunlight from the floor",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give three uses of mangrove forests found along the East African coast.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Mangrove forests",
+      "source_pages": [
+        78
+      ],
+      "reference_answer": "Any three: tannin from the bark for tanning leather; strong poles for building and construction; firewood; habitat for marine life/breeding grounds for fish, attracting tourists.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Use 1",
+          "marks": 1
+        },
+        {
+          "description": "Use 2",
+          "marks": 1
+        },
+        {
+          "description": "Use 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain four ways in which trees of the coniferous (taiga) forests are adapted to long, cold, snowy winters.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Coniferous forests",
+      "source_pages": [
+        81
+      ],
+      "reference_answer": "Any four: needle-shaped leaves reduce water loss when soil water is frozen; thick waxy leaf skins protect against cold; conical, flexible crowns let snow slide off so branches do not break; evergreen leaves allow photosynthesis to start as soon as the short summer begins; flexible trunks sway without breaking in strong winds; shallow, widely spread roots use water in the topsoil above frozen subsoil.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Adaptation 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 3 explained",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 4 explained",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What name is given to the temperate grasslands of Argentina?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Temperate grasslands",
+      "source_pages": [
+        83
+      ],
+      "options": {
+        "A": "Prairies",
+        "B": "Steppes",
+        "C": "Pampas",
+        "D": "Veldt"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — the Pampas (Prairies: North America; Steppes: Eurasia; Veldt: South Africa).",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain three ways in which trees in tropical savanna grasslands are adapted to a long dry season.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Vegetation",
+      "subtopic": "Tropical grasslands",
+      "source_pages": [
+        82
+      ],
+      "reference_answer": "Any three: umbrella-shaped crowns shade the ground around the roots, reducing evaporation; most are deciduous and shed leaves in the dry season to cut transpiration; small leaves and thick bark reduce water loss; long tap roots reach deep water.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Adaptation 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 3 explained",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What is the difference between an indigenous forest and an exotic forest?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Forestry",
+      "subtopic": "Types of forests",
+      "source_pages": [
+        87
+      ],
+      "reference_answer": "An indigenous forest is made up of trees native to the region, which have grown there naturally from the beginning (1); an exotic forest consists of tree species introduced from other countries (e.g. pine, cypress, eucalyptus in Kenya) (1).",
+      "rubric": [
+        {
+          "description": "Indigenous = native trees",
+          "marks": 1
+        },
+        {
+          "description": "Exotic = introduced from elsewhere",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain four ways in which forests are important to the economy and environment of Kenya.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Forestry",
+      "subtopic": "Importance of forests",
+      "source_pages": [
+        88
+      ],
+      "reference_answer": "Any four: water catchment areas supporting rivers, agriculture and HEP; wood fuel (firewood, charcoal); roots bind soil, reducing erosion, floods and dam siltation; habitats for wildlife that attract tourists and foreign exchange; absorb carbon dioxide and release oxygen, reducing global warming; humus from leaf fall improves soil fertility; increase rainfall and lower temperatures locally; timber for construction and furniture; medicine; employment; encourage road building.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Importance 1",
+          "marks": 1
+        },
+        {
+          "description": "Importance 2",
+          "marks": 1
+        },
+        {
+          "description": "Importance 3",
+          "marks": 1
+        },
+        {
+          "description": "Importance 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A county forest officer reports that the local forest is shrinking quickly. Identify three likely problems facing the forest and propose a management or conservation measure for each.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Forestry",
+      "subtopic": "Problems and conservation",
+      "source_pages": [
+        88,
+        89,
+        90
+      ],
+      "reference_answer": "Any three problem-measure pairs, e.g.: encroachment for farming and settlement — gazette forest reserves, guard posts, buffer zones such as tea zones; illegal logging/over-exploitation — selective felling, replanting more than is cut, enforcement; forest fires from poachers and honey gatherers — fire patrols, firebreaks, public awareness; pests and diseases (e.g. aphids on cypress, 1980s) — research and pest control; damage by wild animals such as elephants — wildlife management/fencing; heavy demand for wood fuel — energy-saving stoves and alternative energy (solar, wind, biogas); excision of forest land — stronger laws; general — afforestation, agroforestry and media campaigns.",
+      "rubric": [
+        {
+          "description": "Problem 1",
+          "marks": 1
+        },
+        {
+          "description": "Matching measure for problem 1",
+          "marks": 1
+        },
+        {
+          "description": "Problem 2",
+          "marks": 1
+        },
+        {
+          "description": "Matching measure for problem 2",
+          "marks": 1
+        },
+        {
+          "description": "Problem 3",
+          "marks": 1
+        },
+        {
+          "description": "Matching measure for problem 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare softwood forestry in Kenya and Canada by explaining three differences between them.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Geography",
+      "form": "Form 2",
+      "topic": "Forestry",
+      "subtopic": "Softwood forests in Kenya and Canada",
+      "source_pages": [
+        91,
+        92,
+        93
+      ],
+      "reference_answer": "Any three, each explained: Kenya's softwoods are mostly planted (in rows, same age) while Canada's are mainly natural, growing in large pure stands; Kenyan trees mature in about 12-35 years, Canadian ones take about 50-60 years because of severe winters; Kenya's softwoods grow in the cool highlands while Canada's cover huge lowland areas; Canada's forests are far more extensive; logging continues all year in Kenya (no winter) while northern Canadian forests are inaccessible in winter; logs are moved by lorries and tractors in Kenya but widely floated on rivers in Canada; Canadian workers live in forest camps while Kenyan workers are transported daily; species differ (e.g. Kenya: cypress, pine, cedar, podo; Canada: Douglas fir, spruce, white pine); Kenya regenerates by replanting, Canada largely by natural seeding.",
+      "rubric": [
+        {
+          "description": "First difference explained for both countries",
+          "marks": 2
+        },
+        {
+          "description": "Second difference explained for both countries",
+          "marks": 2
+        },
+        {
+          "description": "Third difference explained for both countries",
+          "marks": 2
+        }
+      ]
+    }
+  ]
+}

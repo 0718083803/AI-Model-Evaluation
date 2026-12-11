@@ -1,0 +1,2498 @@
+{
+ "generated_by": "Claude Opus 5.5 (written in a Claude Code session from STUDENT-COMPANION-1.pdf, pp. 12-176)",
+ "default_document": "STUDENT-COMPANION-1.pdf",
+ "note": "History questions drawn from the history-relevant parts of a general-knowledge/English student companion (government and military vocabulary, expressions with historical origins, abbreviations of international organisations, African countries, famous people, inventors, explorers, reformers, chronology and civics); the book is not a History textbook and contains outdated or wrong items (e.g. Amundsen at the South Pole in 1912, James Watt as inventor of the steam engine, Roger Bacon as inventor of gunpowder, Sebastian rather than John Cabot in 1497, UNCTAD expanded as a 'Commission', Dessalines as 'the Black Napoleon', and pre-1980s country names such as Zaire and Central Africa Empire), which are flagged uncertain.",
+ "questions": [
+  {
+   "question_text": "In the nineteenth century Europeans often called West Africa 'the white man's grave'. What was the main reason for this name?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European penetration of Africa",
+   "subtopic": "Obstacles to European penetration",
+   "source_pages": [
+    146
+   ],
+   "options": {
+    "A": "Frequent wars between European trading companies on the coast",
+    "B": "Tropical diseases such as malaria and yellow fever killed very many European visitors",
+    "C": "The extreme heat of the Sahara Desert along the coast",
+    "D": "Large numbers of shipwrecks on the rocky West African shore"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Diseases such as malaria and yellow fever killed a very high proportion of Europeans who went to West Africa before effective prevention (e.g. quinine) was available.",
+   "rubric": []
+  },
+  {
+   "question_text": "During the nineteenth century the Ottoman (Turkish) Empire was described as 'the sick man of Europe'. Give two reasons why this description was used.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Nineteenth-century Europe",
+   "subtopic": "Decline of the Ottoman Empire",
+   "source_pages": [
+    147
+   ],
+   "reference_answer": "Any two: the empire was weak and declining militarily and economically; it was steadily losing territory (e.g. Greece, Serbia and other Balkan lands gained independence or autonomy); nationalist revolts among subject peoples in the Balkans; corrupt and inefficient government; the great powers (Russia, Britain, Austria, France) expected it to collapse and competed over its lands (the Eastern Question).",
+   "rubric": [
+    {
+     "description": "First valid reason (e.g. military/economic weakness or loss of territory)",
+     "marks": 1
+    },
+    {
+     "description": "Second valid reason (e.g. nationalist revolts, poor government, great powers expecting collapse)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname; the reasons come from standard history beyond the book."
+  },
+  {
+   "question_text": "Belgium has been nicknamed 'the battlefield of Europe'. Explain why this small country has so often been the scene of major wars.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "European wars",
+   "subtopic": "Strategic position of Belgium",
+   "source_pages": [
+    146
+   ],
+   "reference_answer": "Any three: Belgium lies between powerful rivals (France, Germany/Prussia, Britain across the Channel and the Netherlands); its flat, open lowland offers an easy invasion route with few natural barriers; its Channel ports are strategically valuable, so Britain wanted it neutral and others wanted to control it; examples of battles fought there include Waterloo (1815), the German invasion of 1914 and the battles of Ypres in the First World War, and the German invasion of 1940 and the Battle of the Bulge (1944-45) in the Second World War.",
+   "rubric": [
+    {
+     "description": "Position between rival great powers",
+     "marks": 1
+    },
+    {
+     "description": "Flat open land / easy invasion route",
+     "marks": 1
+    },
+    {
+     "description": "Strategic ports or a correct example of a battle fought there",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname; the explanation and examples go beyond the book."
+  },
+  {
+   "question_text": "Johannesburg became known as 'the Golden City' and Kimberley as 'the Diamond City'.\n(a) Name the mineral discovered at or near each town. (2)\n(b) State the approximate period in which each discovery was made. (2)\n(c) Explain one way these discoveries affected the history of the land that later became Zimbabwe. (2)",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Mineral revolution in southern Africa",
+   "subtopic": "Diamonds and gold",
+   "source_pages": [
+    148
+   ],
+   "reference_answer": "(a) Kimberley: diamonds; Johannesburg: gold (Witwatersrand). (b) Diamonds were found in the Kimberley area in the late 1860s to 1871; gold on the Witwatersrand in 1886. (c) Any one, explained: wealth from Kimberley diamonds (De Beers) gave Cecil Rhodes the money to form the British South Africa Company and send the Pioneer Column into Mashonaland in 1890; Rhodes and others hoped to find a 'second Rand' of gold north of the Limpopo, which drove the occupation; demand for labour on the mines drew migrant workers from the region.",
+   "rubric": [
+    {
+     "description": "(a) Kimberley — diamonds",
+     "marks": 1
+    },
+    {
+     "description": "(a) Johannesburg — gold",
+     "marks": 1
+    },
+    {
+     "description": "(b) Diamonds dated late 1860s/about 1870-71",
+     "marks": 1
+    },
+    {
+     "description": "(b) Gold dated 1886 (mid-1880s)",
+     "marks": 1
+    },
+    {
+     "description": "(c) Valid effect identified (e.g. Rhodes's wealth/BSAC, search for a second Rand)",
+     "marks": 1
+    },
+    {
+     "description": "(c) Effect explained/linked to the occupation of Zimbabwe",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the nicknames; dates and effects are from standard history beyond the book."
+  },
+  {
+   "question_text": "An old reference book lists 'Zaire' with its capital Kinshasa among the countries of Africa. By what name is this country known today?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Independent Africa",
+   "subtopic": "Changes of country names",
+   "source_pages": [
+    120
+   ],
+   "options": {
+    "A": "Republic of the Congo",
+    "B": "Democratic Republic of the Congo",
+    "C": "Central African Republic",
+    "D": "Gabon"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Mobutu renamed the country Zaire in 1971; after Laurent Kabila overthrew Mobutu in 1997 it became the Democratic Republic of the Congo again.",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The book uses the outdated name Zaire; the answer goes beyond the book."
+  },
+  {
+   "question_text": "A table of African countries in an older book lists 'Central Africa Empire' with its capital at Bangui. Explain why this name is out of date.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Independent Africa",
+   "subtopic": "Military rule and dictatorship",
+   "source_pages": [
+    119
+   ],
+   "reference_answer": "The Central African Republic was renamed the Central African Empire when its ruler Jean-Bedel Bokassa proclaimed himself emperor (1976; crowned 1977). Bokassa was overthrown in 1979 and the country became the Central African Republic again.",
+   "rubric": [
+    {
+     "description": "Bokassa made himself emperor and renamed the country (1976-77)",
+     "marks": 1
+    },
+    {
+     "description": "He was overthrown in 1979 and the republic (Central African Republic) was restored",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book's country name is outdated; the explanation goes beyond the book."
+  },
+  {
+   "question_text": "Harare is the capital of Zimbabwe. What was the city called during the colonial period, and in which year was it given its present name?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Zimbabwe after independence",
+   "subtopic": "Renaming of places",
+   "source_pages": [
+    120
+   ],
+   "reference_answer": "It was called Salisbury (Fort Salisbury, founded by the Pioneer Column in 1890). It was renamed Harare in 1982 (18 April 1982).",
+   "rubric": [
+    {
+     "description": "Salisbury",
+     "marks": 1
+    },
+    {
+     "description": "1982",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the present capital; the former name and date of renaming go beyond the book."
+  },
+  {
+   "question_text": "Namibia, with its capital at Windhoek, became independent in 1990. From which country did it gain its independence, and which liberation movement led the struggle?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Liberation struggles in southern Africa",
+   "subtopic": "Namibia",
+   "source_pages": [
+    119
+   ],
+   "reference_answer": "Namibia gained independence from South Africa (which had ruled it as South West Africa). The struggle was led by SWAPO (South West Africa People's Organisation), led by Sam Nujoma.",
+   "rubric": [
+    {
+     "description": "South Africa",
+     "marks": 1
+    },
+    {
+     "description": "SWAPO",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists Namibia and its capital; the answer goes beyond the book."
+  },
+  {
+   "question_text": "Zimbabwe became independent in 1980. A plaque commemorating independence is to be written using Roman numerals. Write 1980 in Roman numerals, showing how you built the number.",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Roman numerals and dates",
+   "source_pages": [
+    165,
+    166
+   ],
+   "working": "1980 = 1000 + 900 + 80. 1000 = M; 900 = CM (100 before 1000 means 1000 - 100); 80 = LXXX (50 + 10 + 10 + 10). So 1980 = M + CM + LXXX = MCMLXXX.",
+   "numeric_answer": 1980,
+   "unit": "year",
+   "reference_answer": "MCMLXXX (M = 1000, CM = 900, LXXX = 80).",
+   "rubric": [
+    {
+     "description": "Correct breakdown into 1000 + 900 + 80 with the right numerals (M, CM, LXXX)",
+     "marks": 1
+    },
+    {
+     "description": "Correct final answer MCMLXXX",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "An old monument in Harare bears the date MDCCCXC, the year the Pioneer Column raised its flag there. Convert this date into ordinary (Arabic) numerals, showing your working.",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Roman numerals and dates",
+   "source_pages": [
+    166
+   ],
+   "working": "M = 1000; DCCC = 500 + 100 + 100 + 100 = 800; XC = 100 - 10 = 90 (a smaller numeral before a larger one is subtracted). Total = 1000 + 800 + 90 = 1890.",
+   "numeric_answer": 1890,
+   "unit": "year",
+   "reference_answer": "1890 (M = 1000, DCCC = 800, XC = 90).",
+   "rubric": [
+    {
+     "description": "Correct values for the parts, including XC = 90 by subtraction",
+     "marks": 1
+    },
+    {
+     "description": "Correct total 1890",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Historians sometimes count time in generations of about thirty years. Using this measure, estimate how many generations passed between the occupation of Mashonaland in 1890 and the year 2010. Show your working.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Measuring time",
+   "source_pages": [
+    163
+   ],
+   "working": "Years between 1890 and 2010 = 2010 - 1890 = 120 years. Number of generations = 120 / 30 = 4.",
+   "numeric_answer": 4,
+   "unit": "generations",
+   "reference_answer": "About 4 generations (120 years divided by 30 years per generation).",
+   "rubric": [
+    {
+     "description": "Finds the interval of 120 years",
+     "marks": 1
+    },
+    {
+     "description": "Divides by 30 to get 4 generations",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Julius Caesar was assassinated in Rome in 44 BC. How many years separate it from the year AD 1980? Remember that there was no year 0 between 1 BC and AD 1. Show your working.",
+   "question_type": "calculation",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "BC and AD dating",
+   "source_pages": [
+    94
+   ],
+   "working": "Years from 44 BC to 1 BC = 43; from 1 BC to AD 1 = 1 (no year 0); from AD 1 to AD 1980 = 1979. Total = 43 + 1 + 1979 = 2023. Short method: 44 + 1980 - 1 = 2023.",
+   "numeric_answer": 2023,
+   "unit": "years",
+   "reference_answer": "2023 years: add the BC and AD figures (44 + 1980 = 2024) and subtract 1 because there is no year 0.",
+   "rubric": [
+    {
+     "description": "Recognises that BC and AD figures must be added",
+     "marks": 1
+    },
+    {
+     "description": "Subtracts 1 because there is no year 0",
+     "marks": 1
+    },
+    {
+     "description": "Correct answer 2023",
+     "marks": 1
+    }
+   ],
+   "common_misconceptions": [
+    "Answering 2024 by forgetting there is no year 0",
+    "Subtracting 44 from 1980 (1936) as if both dates were AD"
+   ]
+  },
+  {
+   "question_text": "The First Chimurenga broke out in 1896, and the Second Chimurenga was at its height in the 1970s. In which century did each of these struggles take place?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Centuries",
+   "source_pages": [
+    163
+   ],
+   "reference_answer": "The First Chimurenga (1896) took place in the nineteenth century (1801-1900); the Second Chimurenga (1970s) took place in the twentieth century (1901-2000).",
+   "rubric": [
+    {
+     "description": "1896 — nineteenth century",
+     "marks": 1
+    },
+    {
+     "description": "1970s — twentieth century",
+     "marks": 1
+    }
+   ],
+   "common_misconceptions": [
+    "Saying 1896 is in the eighteenth century because the year begins with 18"
+   ]
+  },
+  {
+   "question_text": "In which year did the Portuguese navigator Vasco da Gama complete the first voyage by sea from Europe, around southern Africa, to India?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration",
+   "subtopic": "Portuguese voyages",
+   "source_pages": [
+    154
+   ],
+   "options": {
+    "A": "1488",
+    "B": "1492",
+    "C": "1498",
+    "D": "1519"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — Vasco da Gama reached Calicut in India in 1498. (1488 is Dias rounding the Cape; 1492 is Columbus reaching the Caribbean; 1519 is the start of Magellan's voyage.)",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain four ways in which the opening of the sea route to India by the Portuguese affected the East African coast and the Mutapa state in the sixteenth and seventeenth centuries.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Portuguese in East and Central Africa",
+   "subtopic": "Effects of Portuguese arrival",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "Any four: the Portuguese attacked and sacked Swahili city-states such as Kilwa and Mombasa (from 1505) and built forts (Sofala, Mozambique Island, Fort Jesus at Mombasa); they tried to control Indian Ocean trade by taxing and licensing ships, which ruined the prosperity of the Swahili/Arab traders; coastal gold trade declined as trade routes were disrupted; they pushed inland up the Zambezi to Sena and Tete and set up trading fairs in the Mutapa state; missionaries (e.g. Gonçalo da Silveira, killed in 1561) tried to convert the Mutapa court; the Portuguese sent military expeditions (e.g. Barreto in the 1570s) and later interfered in Mutapa succession disputes, making Mutapa a vassal (1629 treaty); prazo estates were established in the Zambezi valley.",
+   "rubric": [
+    {
+     "description": "Valid effect 1 (e.g. attacks on/decline of Swahili city-states)",
+     "marks": 1
+    },
+    {
+     "description": "Valid effect 2 (e.g. control/disruption of Indian Ocean trade)",
+     "marks": 1
+    },
+    {
+     "description": "Valid effect 3 (e.g. penetration of the Zambezi valley and trading fairs)",
+     "marks": 1
+    },
+    {
+     "description": "Valid effect 4 (e.g. missionary activity, military expeditions, interference in Mutapa politics, prazos)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only names da Gama and the 1498 voyage; the effects are from standard history beyond the book."
+  },
+  {
+   "question_text": "Which Scottish explorer travelled along the River Niger in the 1790s and early 1800s and died on that river in 1806?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration of Africa",
+   "subtopic": "West African explorers",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "Mungo Park.",
+   "rubric": [
+    {
+     "description": "Mungo Park",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "(a) Name the missionary-explorer whose journeys across Central Africa lasted from about 1849 until his death in 1873. (1)\n(b) Name the journalist who found him at Ujiji in 1871. (1)\n(c) Explain three ways in which the work of such explorers prepared the way for the colonisation of Africa. (3)",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration of Africa",
+   "subtopic": "Explorers and colonisation",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "(a) David Livingstone. (b) Henry Morton Stanley. (c) Any three: they mapped rivers, lakes and routes into the interior, making later travel easier; they reported on minerals, fertile land and healthy highlands, attracting traders, settlers and companies; they publicised the slave trade and called for 'Christianity, commerce and civilisation', giving Europeans a justification to intervene; they encouraged missionaries to follow them, who later supported colonial rule; some made treaties with African rulers on behalf of European powers (e.g. Stanley for King Leopold II in the Congo).",
+   "rubric": [
+    {
+     "description": "(a) David Livingstone",
+     "marks": 1
+    },
+    {
+     "description": "(b) Henry Morton Stanley",
+     "marks": 1
+    },
+    {
+     "description": "(c) First valid way explained",
+     "marks": 1
+    },
+    {
+     "description": "(c) Second valid way explained",
+     "marks": 1
+    },
+    {
+     "description": "(c) Third valid way explained",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "Part (c) and the Ujiji meeting go beyond the book, which only gives the explorers' names and dates."
+  },
+  {
+   "question_text": "Which British explorer, travelling with his wife Florence, reached Lake Albert in the Nile basin in 1864?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration of Africa",
+   "subtopic": "Search for the source of the Nile",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "Sir Samuel White Baker.",
+   "rubric": [
+    {
+     "description": "Samuel Baker",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Who was the first European to cross equatorial Africa from the east coast to the west coast, completing the journey in 1875?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration of Africa",
+   "subtopic": "Crossing the continent",
+   "source_pages": [
+    157
+   ],
+   "reference_answer": "Verney Lovett Cameron (travelled from near Zanzibar/Bagamoyo to the Angolan coast, 1873-1875).",
+   "rubric": [
+    {
+     "description": "Verney Lovett Cameron",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Roald Amundsen's Norwegian party was the first to reach the South Pole. When did they arrive there?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Exploration",
+   "subtopic": "Polar exploration",
+   "source_pages": [
+    155
+   ],
+   "options": {
+    "A": "January 1912",
+    "B": "December 1911",
+    "C": "April 1909",
+    "D": "November 1929"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Amundsen reached the South Pole on 14 December 1911, about five weeks before Scott (17 January 1912).",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The book wrongly states that Amundsen reached the South Pole in 1912; the correct date is 14 December 1911."
+  },
+  {
+   "question_text": "Why is Captain Robert Scott's British expedition to the South Pole remembered as a tragedy?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Exploration",
+   "subtopic": "Polar exploration",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "When Scott's party reached the Pole (17 January 1912) they found that Amundsen had already been there about five weeks earlier; on the return journey all five men of the polar party died from cold, hunger and exhaustion (March 1912).",
+   "rubric": [
+    {
+     "description": "They arrived to find Amundsen had beaten them",
+     "marks": 1
+    },
+    {
+     "description": "The whole polar party died on the return journey",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives 18 January 1912 for Scott's arrival; most sources give 17 January 1912. The deaths on the return journey are beyond the book."
+  },
+  {
+   "question_text": "Which navigator, sailing from Bristol in the service of King Henry VII of England, reached the coast of North America (Newfoundland/Labrador area) in 1497?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration",
+   "subtopic": "Voyages to North America",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "John Cabot (Giovanni Caboto). His son Sebastian Cabot may have sailed with him and later made his own voyages.",
+   "acceptable_alternatives": [
+    "John Cabot",
+    "Giovanni Caboto"
+   ],
+   "rubric": [
+    {
+     "description": "John Cabot",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book credits Sebastian Cabot with discovering Labrador in 1497; standard history credits the 1497 voyage to his father John Cabot. A teacher may decide whether to accept Sebastian."
+  },
+  {
+   "question_text": "Ferdinand Magellan is said to have been the first person to attempt a voyage around the world, rather than the first to complete one. Explain why.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration",
+   "subtopic": "Circumnavigation",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "Magellan was killed in the Philippines (at Mactan) in 1521 before the voyage was finished; the surviving ship, the Victoria, completed the circumnavigation under Juan Sebastián Elcano, returning to Spain in 1522.",
+   "rubric": [
+    {
+     "description": "Magellan was killed in the Philippines (1521) during the voyage",
+     "marks": 1
+    },
+    {
+     "description": "The voyage was completed by others (Elcano / the Victoria) in 1522",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book states only that Magellan attempted the voyage; the details go beyond the book."
+  },
+  {
+   "question_text": "Who led the first English voyage around the world, and between which years did it take place?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "European exploration",
+   "subtopic": "Circumnavigation",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "Sir Francis Drake, 1577-1580 (in the Golden Hind).",
+   "rubric": [
+    {
+     "description": "Francis Drake",
+     "marks": 1
+    },
+    {
+     "description": "1577-1580",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe the main achievements of European navigators and explorers between the late fifteenth and the late nineteenth centuries, and explain how their journeys affected Africa.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 12,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "European exploration",
+   "subtopic": "Achievements and effects on Africa",
+   "source_pages": [
+    154,
+    155,
+    157
+   ],
+   "reference_answer": "Achievements (up to 6): Dias rounded the Cape of Good Hope (1488); da Gama opened the sea route to India (1498); Columbus crossed the Atlantic to the Americas (1492); Magellan's expedition (completed by Elcano, 1522) and Drake (1577-80) sailed around the world; Prince Henry of Portugal sponsored voyages down the West African coast and to Madeira/Azores; in the nineteenth century Mungo Park explored the Niger, Livingstone (1849-73) crossed Central Africa and reached the Victoria Falls, Baker reached Lake Albert (1864), Stanley explored the Congo (1870s-80s) and Cameron crossed Africa east to west (1873-75). Effects on Africa (up to 6): the Atlantic slave trade grew as Europeans reached West Africa and the Americas; the Portuguese seized Swahili coastal towns and disrupted Indian Ocean trade; Portuguese penetration of the Zambezi valley and the Mutapa state; European trading forts were built along the coasts; nineteenth-century explorers mapped the interior and reported on resources, attracting traders, missionaries and settlers; their reports on the slave trade gave a humanitarian justification for intervention; treaties signed by some explorers (e.g. Stanley for Leopold II) helped European claims at the Berlin Conference and the Scramble for Africa.",
+   "rubric": [
+    {
+     "description": "Achievement 1 accurately described (e.g. Dias/da Gama sea route)",
+     "marks": 1
+    },
+    {
+     "description": "Achievement 2 (e.g. Columbus/Atlantic crossing)",
+     "marks": 1
+    },
+    {
+     "description": "Achievement 3 (e.g. circumnavigation by Magellan-Elcano or Drake)",
+     "marks": 1
+    },
+    {
+     "description": "Achievement 4 (e.g. Prince Henry's sponsorship)",
+     "marks": 1
+    },
+    {
+     "description": "Achievement 5 (e.g. a nineteenth-century African explorer: Park, Livingstone, Baker, Stanley, Cameron)",
+     "marks": 1
+    },
+    {
+     "description": "Achievement 6 (another correctly dated explorer/achievement)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 1 explained (e.g. growth of the Atlantic slave trade)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 2 explained (e.g. Portuguese attacks on the Swahili coast)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 3 explained (e.g. penetration of the Mutapa state)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 4 explained (e.g. mapping of the interior and reports of resources)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 5 explained (e.g. justification for intervention / missionaries followed)",
+     "marks": 1
+    },
+    {
+     "description": "Effect 6 explained (e.g. treaties used in the Scramble for Africa)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists explorers and a few dates; most of the essay content comes from standard history beyond the book."
+  },
+  {
+   "question_text": "Which inventor is credited with the spinning jenny, a machine that allowed one worker to spin several threads at once?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Textile inventions",
+   "source_pages": [
+    154
+   ],
+   "options": {
+    "A": "Richard Arkwright",
+    "B": "Samuel Crompton",
+    "C": "James Hargreaves",
+    "D": "Edmund Cartwright"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — James Hargreaves (spinning jenny, c. 1764).",
+   "rubric": []
+  },
+  {
+   "question_text": "Match each of these textile machines of the British Industrial Revolution to its inventor: (i) the power loom, (ii) the spinning mule, (iii) the spinning (water) frame, (iv) the spinning jenny.",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Textile inventions",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "(i) Power loom — Edmund Cartwright; (ii) spinning mule — Samuel Crompton; (iii) spinning/water frame — Richard Arkwright; (iv) spinning jenny — James Hargreaves.",
+   "rubric": [
+    {
+     "description": "Power loom — Cartwright",
+     "marks": 1
+    },
+    {
+     "description": "Spinning mule — Crompton",
+     "marks": 1
+    },
+    {
+     "description": "Spinning frame — Arkwright",
+     "marks": 1
+    },
+    {
+     "description": "Spinning jenny — Hargreaves",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain how new textile machines such as the spinning frame and the power loom helped to bring about the factory system in Britain.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Rise of the factory system",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "Any four: the machines were too large and expensive for workers to keep at home, so they were housed in mills owned by capitalists; they needed a power source (water wheels, later steam engines), so production was concentrated where power was available; one machine did the work of many hand workers, so output rose and cloth became cheaper; workers had to come to the factory and work set hours under supervision; the domestic (cottage) system of hand spinning and weaving declined; towns grew around the mills as workers moved from the countryside.",
+   "rubric": [
+    {
+     "description": "Machines too big/costly for homes, so placed in mills",
+     "marks": 1
+    },
+    {
+     "description": "Need for water or steam power concentrated production",
+     "marks": 1
+    },
+    {
+     "description": "Greatly increased output / cheaper goods",
+     "marks": 1
+    },
+    {
+     "description": "Decline of the domestic system / workers moved to factories and towns",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists the inventors; the explanation goes beyond the book."
+  },
+  {
+   "question_text": "An old reference book states that James Watt invented the steam engine. Is this statement accurate? Explain your answer.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Steam power",
+   "source_pages": [
+    153
+   ],
+   "reference_answer": "Not fully accurate. Steam engines existed before Watt: Thomas Savery (1698) and Thomas Newcomen (1712) built engines used to pump water from mines. Watt greatly improved the engine by adding a separate condenser (patented 1769), making it far more efficient, and later (with Matthew Boulton) adapted it to produce rotary motion so it could drive factory machinery.",
+   "rubric": [
+    {
+     "description": "States that the claim is inaccurate / Watt improved rather than invented",
+     "marks": 1
+    },
+    {
+     "description": "Names an earlier engine builder (Newcomen or Savery)",
+     "marks": 1
+    },
+    {
+     "description": "Describes Watt's improvement (separate condenser / rotary motion)",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book credits Watt with inventing the steam engine; he improved an existing invention."
+  },
+  {
+   "question_text": "George Stephenson is often called the inventor of the railway locomotive. Explain why historians consider this description incomplete, and state his real contribution.",
+   "question_type": "short_answer",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Railways",
+   "source_pages": [
+    153
+   ],
+   "reference_answer": "Richard Trevithick had already built a working steam locomotive in 1804 (Penydarren, Wales). Stephenson's contribution was to develop practical, reliable locomotives and railways: he engineered the Stockton and Darlington Railway (1825, Locomotion No. 1) and the Liverpool and Manchester Railway (1830); the Rocket, built by him and his son Robert, won the Rainhill Trials in 1829.",
+   "rubric": [
+    {
+     "description": "Trevithick (or another earlier builder) made an earlier locomotive",
+     "marks": 1
+    },
+    {
+     "description": "Stephenson's Stockton & Darlington (1825) or Liverpool & Manchester (1830) railway",
+     "marks": 1
+    },
+    {
+     "description": "Rocket / Rainhill Trials 1829 or development of practical locomotives",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book credits Stephenson simply with 'the locomotive'; the fuller account goes beyond the book."
+  },
+  {
+   "question_text": "Henry Bessemer developed a new process in the 1850s. What did the process produce, and why was it important for industry and transport?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Iron and steel",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "The Bessemer process (1856) turned molten cast (pig) iron into steel by blowing air through it to burn out carbon and impurities. Importance (any two): steel could be made cheaply and in large quantities; stronger and longer-lasting steel rails for railways; steel ships, bridges and buildings; machinery, tools and weapons.",
+   "rubric": [
+    {
+     "description": "Converted cast/pig iron into steel",
+     "marks": 1
+    },
+    {
+     "description": "First valid importance (e.g. cheap mass-produced steel)",
+     "marks": 1
+    },
+    {
+     "description": "Second valid importance (e.g. rails, ships, bridges, machinery)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the purpose of the process; its importance goes beyond the book."
+  },
+  {
+   "question_text": "State what Henry Cort and John McAdam (Macadam) each contributed to the British Industrial Revolution.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Iron and roads",
+   "source_pages": [
+    154
+   ],
+   "reference_answer": "Henry Cort: the puddling (and rolling) process for turning pig iron into malleable (wrought) iron (1780s). John McAdam: a method of building hard, well-drained roads from layers of small broken stones ('macadamised' roads).",
+   "rubric": [
+    {
+     "description": "Cort — puddling process to make malleable/wrought iron",
+     "marks": 1
+    },
+    {
+     "description": "McAdam — improved road surfaces of crushed stone",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "'Technological inventions were the driving force of the Industrial Revolution in Britain between about 1750 and 1870.' Discuss this statement, referring to inventions in textiles, power, iron and steel, and transport.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 15,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Industrial Revolution",
+   "subtopic": "Role of inventions",
+   "source_pages": [
+    153,
+    154
+   ],
+   "reference_answer": "Textiles: Hargreaves' spinning jenny, Arkwright's water frame (1769), Crompton's mule (1779) and Cartwright's power loom (1785) multiplied output and created the factory system. Power: Newcomen's engine and Watt's improvements (separate condenser 1769, rotary motion) freed factories from rivers and powered mines and mills. Iron and steel: Cort's puddling (1784) gave cheap wrought iron; Bessemer's process (1856) made cheap steel for rails, ships and machines. Transport: McAdam's roads, canals, Stephenson's railways (1825, 1830) and steamships cut transport costs and widened markets. Communication: Morse's electric telegraph. Other factors (for balance): plentiful coal and iron ore; capital from trade and the empire (including profits linked to the slave trade); colonies supplying raw materials and markets; agricultural improvements feeding a growing population and releasing labour; a large labour force; banking and stable government; entrepreneurs willing to invest. Conclusion: inventions were essential but depended on these other conditions.",
+   "rubric": [
+    {
+     "description": "Textile inventions named and their effect explained",
+     "marks": 1
+    },
+    {
+     "description": "Second textile point (factory system / increased output)",
+     "marks": 1
+    },
+    {
+     "description": "Steam power: Newcomen/Watt explained",
+     "marks": 1
+    },
+    {
+     "description": "Effect of steam power on location and scale of industry",
+     "marks": 1
+    },
+    {
+     "description": "Iron: Cort's puddling or earlier smelting improvements",
+     "marks": 1
+    },
+    {
+     "description": "Steel: Bessemer process and its uses",
+     "marks": 1
+    },
+    {
+     "description": "Roads/canals (e.g. McAdam) explained",
+     "marks": 1
+    },
+    {
+     "description": "Railways (Stephenson) explained",
+     "marks": 1
+    },
+    {
+     "description": "Communication (telegraph) or steamships",
+     "marks": 1
+    },
+    {
+     "description": "Other factor: coal and iron resources",
+     "marks": 1
+    },
+    {
+     "description": "Other factor: capital from trade/empire",
+     "marks": 1
+    },
+    {
+     "description": "Other factor: colonies as sources of raw materials/markets",
+     "marks": 1
+    },
+    {
+     "description": "Other factor: agricultural change/population growth/labour supply",
+     "marks": 1
+    },
+    {
+     "description": "Other factor: banking, stable government or entrepreneurs",
+     "marks": 1
+    },
+    {
+     "description": "Balanced, reasoned conclusion",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists inventors and their inventions; dates and analysis come from standard history beyond the book."
+  },
+  {
+   "question_text": "Hiram Maxim invented an automatic machine gun in 1884. Explain how weapons of this kind helped European powers conquer African societies in the late nineteenth century.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Colonisation of Africa",
+   "subtopic": "Reasons for African defeat",
+   "source_pages": [
+    153
+   ],
+   "reference_answer": "Any four: the Maxim gun fired hundreds of rounds a minute, so a small force could mow down large attacking armies; African armies relying on spears, shields and old muskets in massed charges suffered huge losses; examples: the Ndebele were defeated at the Shangani and Bembesi battles in 1893 by BSAC forces using Maxim guns; at Omdurman (1898) British forces killed thousands of Sudanese with few losses of their own; the technological gap meant small colonial columns could defeat states with far larger populations; the fear it caused discouraged further open resistance and pushed Africans towards guerrilla tactics.",
+   "rubric": [
+    {
+     "description": "Rapid rate of fire allowed small forces to defeat large armies",
+     "marks": 1
+    },
+    {
+     "description": "African weapons/massed-charge tactics were no match",
+     "marks": 1
+    },
+    {
+     "description": "Correct example (e.g. Shangani/Bembesi 1893 or Omdurman 1898)",
+     "marks": 1
+    },
+    {
+     "description": "Further valid point (e.g. technological gap, psychological effect, shift in resistance tactics)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only names Maxim and his gun; the date and the African examples go beyond the book."
+  },
+  {
+   "question_text": "Which Swedish chemist invented dynamite and later left his fortune to fund international prizes, including one for peace?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Science and technology in modern history",
+   "subtopic": "Inventors",
+   "source_pages": [
+    153
+   ],
+   "options": {
+    "A": "Alfred Nobel",
+    "B": "Michael Faraday",
+    "C": "Alfred Krupp",
+    "D": "Henry Bessemer"
+   },
+   "correct_option": "A",
+   "reference_answer": "A — Alfred Nobel invented dynamite (1867); his will set up the Nobel Prizes.",
+   "rubric": []
+  },
+  {
+   "question_text": "Some older books state that the English friar Roger Bacon invented gunpowder. Why do historians reject this claim?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Science and technology in modern history",
+   "subtopic": "Gunpowder",
+   "source_pages": [
+    153
+   ],
+   "reference_answer": "Gunpowder was developed in China centuries earlier (by about the ninth century) and was used in Chinese weapons long before Bacon's time; Bacon (13th century) only wrote one of the earliest European descriptions of a gunpowder recipe.",
+   "rubric": [
+    {
+     "description": "Gunpowder originated in China much earlier",
+     "marks": 1
+    },
+    {
+     "description": "Bacon only described it in Europe in the 13th century",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book credits Roger Bacon with inventing gunpowder, which is incorrect."
+  },
+  {
+   "question_text": "Which invention did most to help Martin Luther's ideas spread quickly across Europe after 1517?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Reformation",
+   "subtopic": "Spread of Protestant ideas",
+   "source_pages": [
+    154,
+    158
+   ],
+   "options": {
+    "A": "The electric telegraph",
+    "B": "Gutenberg's printing press with movable type",
+    "C": "The telephone",
+    "D": "Lithography"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Gutenberg's movable-type printing press (c. 1440s-1450s) allowed Luther's pamphlets and his German Bible to be printed cheaply in large numbers.",
+   "rubric": []
+  },
+  {
+   "question_text": "Samuel Morse developed a code and electric telegraph system, and Guglielmo Marconi developed wireless telegraphy. Explain three ways such inventions helped European powers to run their overseas empires.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Imperialism",
+   "subtopic": "Technology and empire",
+   "source_pages": [
+    153,
+    154
+   ],
+   "reference_answer": "Any three: governments in Europe could send orders to colonial officials quickly instead of waiting weeks for ships; news of revolts could be reported fast and troops sent to suppress them; military campaigns could be coordinated; traders and companies could follow prices and markets and arrange shipments; ships at sea could be contacted by wireless; it strengthened central control over distant territories.",
+   "rubric": [
+    {
+     "description": "Faster communication of orders between Europe and colonies",
+     "marks": 1
+    },
+    {
+     "description": "Rapid reporting/suppression of resistance or coordination of troops",
+     "marks": 1
+    },
+    {
+     "description": "Commercial or shipping benefit / stronger central control",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists the inventors; the explanation goes beyond the book."
+  },
+  {
+   "question_text": "What did Edward Jenner discover in 1796, and which deadly disease did his work help to control?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Developments in medicine",
+   "subtopic": "Vaccination",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "Jenner discovered vaccination: infecting people with cowpox protected them against smallpox. His work helped control smallpox, which the World Health Organisation declared eradicated in 1980.",
+   "rubric": [
+    {
+     "description": "Vaccination (using cowpox)",
+     "marks": 1
+    },
+    {
+     "description": "Smallpox",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain how advances in understanding and treating malaria during the nineteenth century made it easier for Europeans to penetrate and colonise tropical Africa.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "European penetration of Africa",
+   "subtopic": "Medicine and colonisation",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "Any four: before about 1850 malaria killed so many Europeans that West Africa was called the white man's grave and they rarely went inland; regular doses of quinine (from cinchona bark) as a preventive were shown to work on Niger expeditions in the 1850s, so death rates fell sharply; explorers, missionaries, traders and soldiers could now survive long journeys into the interior; in 1897 Ronald Ross showed that the malaria parasite is carried by mosquitoes (Patrick Manson had suggested this), which led to measures such as draining swamps and using mosquito nets; healthier conditions encouraged European officials and settlers to stay, making permanent colonial rule possible.",
+   "rubric": [
+    {
+     "description": "Malaria had previously killed many Europeans/kept them on the coast",
+     "marks": 1
+    },
+    {
+     "description": "Quinine as a preventive reduced deaths",
+     "marks": 1
+    },
+    {
+     "description": "Ross (and Manson) showed mosquitoes transmit malaria, leading to prevention measures",
+     "marks": 1
+    },
+    {
+     "description": "Effect: explorers/missionaries/soldiers/settlers could move inland and stay",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book credits Ross with 'the cause of malaria' and Manson with showing the anopheles mosquito transmits it; usually Laveran is credited with finding the parasite (1880), Manson with the mosquito hypothesis and Ross with proving mosquito transmission (1897). Quinine is not in the book."
+  },
+  {
+   "question_text": "Explain how the work of James Young Simpson and Joseph Lister changed surgery in the nineteenth century.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Developments in medicine",
+   "subtopic": "Anaesthetics and antiseptics",
+   "source_pages": [
+    155
+   ],
+   "reference_answer": "Simpson introduced chloroform as an anaesthetic (1847), so patients were unconscious and felt no pain; surgeons could therefore operate more slowly and carefully and attempt longer operations. Lister introduced antiseptic surgery (carbolic acid, 1860s) to kill germs on wounds, instruments and dressings; this greatly reduced deaths from infection (sepsis) after operations.",
+   "rubric": [
+    {
+     "description": "Simpson — chloroform as anaesthetic",
+     "marks": 1
+    },
+    {
+     "description": "Effect: painless, longer and more careful operations",
+     "marks": 1
+    },
+    {
+     "description": "Lister — antiseptic methods (carbolic acid)",
+     "marks": 1
+    },
+    {
+     "description": "Effect: fewer deaths from infection after surgery",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which scientist's discovery of penicillin in 1928 led to the first widely used antibiotic?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Developments in medicine",
+   "subtopic": "Antibiotics",
+   "source_pages": [
+    156
+   ],
+   "options": {
+    "A": "Louis Pasteur",
+    "B": "Robert Koch",
+    "C": "Alexander Fleming",
+    "D": "Joseph Lister"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — Alexander Fleming discovered penicillin in 1928.",
+   "rubric": []
+  },
+  {
+   "question_text": "Florence Nightingale became known as 'the Lady with the Lamp'. In which war did she earn this name, and what was her main contribution?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Developments in medicine",
+   "subtopic": "Nursing reform",
+   "source_pages": [
+    150
+   ],
+   "reference_answer": "The Crimean War (1854-1856). She led a team of nurses at the military hospital at Scutari, improved cleanliness, sanitation, food and care, which helped reduce the death rate among wounded soldiers; afterwards she founded a training school for nurses (1860) and made nursing a respected profession.",
+   "rubric": [
+    {
+     "description": "Crimean War",
+     "marks": 1
+    },
+    {
+     "description": "Improved hygiene/care in military hospitals, reducing deaths",
+     "marks": 1
+    },
+    {
+     "description": "Founded nurse training / established nursing as a profession",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname; the war and her work go beyond the book."
+  },
+  {
+   "question_text": "John Wycliffe has been called 'the Morning Star of the Reformation'. What does this title suggest about him?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Reformation",
+   "subtopic": "Forerunners of the Reformation",
+   "source_pages": [
+    149
+   ],
+   "options": {
+    "A": "He was the Pope who began reforming the Catholic Church in the sixteenth century",
+    "B": "He criticised the Church and promoted an English Bible in the fourteenth century, long before Luther",
+    "C": "He was the last Protestant reformer, who completed the Reformation in England",
+    "D": "He discovered a new star that astronomers used to date the Reformation"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Wycliffe (14th-century Oxford scholar) attacked Church wealth and papal authority and inspired an English translation of the Bible; like the morning star appearing before sunrise, he came before the main Reformation of the 1500s.",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname; the explanation goes beyond the book."
+  },
+  {
+   "question_text": "Name four religious reformers of the fifteenth to eighteenth centuries and, for each, state the country or region in which he mainly worked.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Reformation",
+   "subtopic": "Reformers",
+   "source_pages": [
+    158
+   ],
+   "reference_answer": "Any four (name and place together): Martin Luther — Germany (Wittenberg); John Calvin — Geneva, Switzerland (French-born); Ulrich (Huldrych) Zwingli — Zurich, Switzerland; Jan (John) Hus — Bohemia (Prague); Hugh Latimer — England; John Wesley — England (Methodism); John Knox — Scotland.",
+   "rubric": [
+    {
+     "description": "First reformer with correct country/region",
+     "marks": 1
+    },
+    {
+     "description": "Second reformer with correct country/region",
+     "marks": 1
+    },
+    {
+     "description": "Third reformer with correct country/region",
+     "marks": 1
+    },
+    {
+     "description": "Fourth reformer with correct country/region",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book lists the reformers' names only; their countries come from outside the book."
+  },
+  {
+   "question_text": "Explain the causes of the Protestant Reformation in sixteenth-century Europe.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 12,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Reformation",
+   "subtopic": "Causes",
+   "source_pages": [
+    149,
+    158
+   ],
+   "reference_answer": "Religious causes: the sale of indulgences (e.g. by Tetzel), which Luther attacked in his 95 Theses (1517); corruption, wealth and worldliness of many clergy and popes; simony, pluralism and absenteeism; poorly educated parish priests; earlier critics such as Wycliffe and Hus had spread ideas that authority lay in the Bible, not the Pope. Intellectual causes: the Renaissance and humanism (e.g. Erasmus) encouraged people to question and to study the Bible in its original languages; the printing press spread reformers' writings and vernacular Bibles quickly. Political causes: rulers resented papal power and taxes going to Rome and wanted control of the Church in their lands; German princes protected Luther (e.g. Frederick of Saxony); Henry VIII broke with Rome over his divorce. Economic causes: rulers and nobles wanted Church lands and wealth; resentment of Church taxes such as tithes and Peter's Pence. Social causes: growing national feeling and anticlericalism among townspeople and peasants.",
+   "rubric": [
+    {
+     "description": "Sale of indulgences / Luther's 95 Theses (1517)",
+     "marks": 1
+    },
+    {
+     "description": "Corruption and worldliness of clergy and popes",
+     "marks": 1
+    },
+    {
+     "description": "Abuses such as simony, pluralism, absenteeism or ignorant clergy",
+     "marks": 1
+    },
+    {
+     "description": "Influence of earlier reformers (Wycliffe, Hus)",
+     "marks": 1
+    },
+    {
+     "description": "Renaissance/humanism and questioning of authority",
+     "marks": 1
+    },
+    {
+     "description": "Printing press spreading ideas and Bibles",
+     "marks": 1
+    },
+    {
+     "description": "Rulers' resentment of papal power and wish to control the Church",
+     "marks": 1
+    },
+    {
+     "description": "Protection of reformers by princes / Henry VIII's break with Rome",
+     "marks": 1
+    },
+    {
+     "description": "Desire for Church land and wealth",
+     "marks": 1
+    },
+    {
+     "description": "Resentment of Church taxes",
+     "marks": 1
+    },
+    {
+     "description": "Nationalism / anticlericalism",
+     "marks": 1
+    },
+    {
+     "description": "Clear explanation linking causes to the outbreak of the Reformation",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only names reformers; the causes come from standard history beyond the book."
+  },
+  {
+   "question_text": "Jan Hus and Martin Luther both challenged the Roman Catholic Church. State what happened to Hus in 1415 and what Luther did in 1517.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Reformation",
+   "subtopic": "Reformers",
+   "source_pages": [
+    158
+   ],
+   "reference_answer": "Hus was condemned as a heretic at the Council of Constance and burned at the stake in 1415. In 1517 Luther wrote/posted his Ninety-Five Theses at Wittenberg attacking the sale of indulgences.",
+   "rubric": [
+    {
+     "description": "Hus burned at the stake as a heretic (Council of Constance)",
+     "marks": 1
+    },
+    {
+     "description": "Luther's Ninety-Five Theses against indulgences",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only lists their names; the events go beyond the book."
+  },
+  {
+   "question_text": "The German statesman known as 'the Iron Chancellor' hosted an international conference in 1884-1885 that set rules for European claims to African territory. Which conference was this?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Scramble for Africa",
+   "subtopic": "The Berlin Conference",
+   "source_pages": [
+    149
+   ],
+   "options": {
+    "A": "The Congress of Vienna",
+    "B": "The Berlin Conference",
+    "C": "The Paris Peace Conference",
+    "D": "The Brussels Conference"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Otto von Bismarck hosted the Berlin Conference (November 1884 - February 1885).",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives Bismarck's nickname only; the conference goes beyond the book."
+  },
+  {
+   "question_text": "At the Battle of Waterloo in 1815 a British commander nicknamed 'the Iron Duke' defeated a French emperor nicknamed 'the Little Corporal'. Give the names of these two men.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "The Napoleonic era",
+   "subtopic": "Waterloo",
+   "source_pages": [
+    149
+   ],
+   "reference_answer": "The Iron Duke: Arthur Wellesley, Duke of Wellington. The Little Corporal: Napoleon Bonaparte.",
+   "rubric": [
+    {
+     "description": "Duke of Wellington",
+     "marks": 1
+    },
+    {
+     "description": "Napoleon Bonaparte",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Joan of Arc is remembered as 'the Maid of Orleans'. State three facts about her role in French history.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Medieval Europe",
+   "subtopic": "The Hundred Years' War",
+   "source_pages": [
+    150
+   ],
+   "reference_answer": "Any three: she was a French peasant girl who said she heard voices telling her to save France during the Hundred Years' War against England; she helped lift the English siege of Orleans in 1429; she helped Charles VII to be crowned at Reims; she was captured (1430), handed to the English, tried for heresy and burned at Rouen in 1431; she was later declared innocent and made a saint (1920).",
+   "rubric": [
+    {
+     "description": "First correct fact (e.g. Hundred Years' War against England)",
+     "marks": 1
+    },
+    {
+     "description": "Second correct fact (e.g. relief of Orleans 1429 / coronation of Charles VII)",
+     "marks": 1
+    },
+    {
+     "description": "Third correct fact (e.g. burned in 1431 / later made a saint)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname; the facts go beyond the book."
+  },
+  {
+   "question_text": "Which former slave declared the independence of Haiti on 1 January 1804 and became its first ruler, and which earlier leader of the Haitian Revolution is more often given the nickname 'the Black Napoleon'?",
+   "question_type": "short_answer",
+   "difficulty": "hard",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Slavery and resistance",
+   "subtopic": "The Haitian Revolution",
+   "source_pages": [
+    149
+   ],
+   "reference_answer": "Jean-Jacques Dessalines declared independence in 1804 and became governor-general, then emperor. Toussaint Louverture, who led the revolution until he was captured by the French in 1802, is more commonly called 'the Black Napoleon'.",
+   "rubric": [
+    {
+     "description": "Jean-Jacques Dessalines",
+     "marks": 1
+    },
+    {
+     "description": "Toussaint Louverture",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives 'the Black Napoleon' as Dessalines; the nickname is more usually applied to Toussaint Louverture."
+  },
+  {
+   "question_text": "In which year did William, Duke of Normandy, conquer England, and in which battle did he defeat the English king Harold?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Medieval Europe",
+   "subtopic": "The Norman Conquest",
+   "source_pages": [
+    149
+   ],
+   "reference_answer": "1066, at the Battle of Hastings.",
+   "rubric": [
+    {
+     "description": "1066",
+     "marks": 1
+    },
+    {
+     "description": "Battle of Hastings",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives the nickname 'William the Conqueror'; the date and battle go beyond the book."
+  },
+  {
+   "question_text": "The Greek writer Herodotus, who described the wars between the Greeks and the Persians, is traditionally given which title?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Origins of history writing",
+   "source_pages": [
+    150
+   ],
+   "options": {
+    "A": "The Father of Medicine",
+    "B": "The Father of History",
+    "C": "The Father of Biography",
+    "D": "The Father of Poets"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Herodotus (5th century BC) is called the Father of History.",
+   "rubric": []
+  },
+  {
+   "question_text": "Sun Yat-sen is described as the founder of the Chinese Republic. State how China's government changed as a result of the revolution he inspired, and when.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Twentieth-century Asia",
+   "subtopic": "The Chinese Revolution of 1911",
+   "source_pages": [
+    156
+   ],
+   "reference_answer": "The 1911 revolution overthrew the Qing (Manchu) dynasty, ending thousands of years of rule by emperors, and a republic was proclaimed in 1912 with Sun Yat-sen as provisional president (he founded the Kuomintang/Nationalist Party).",
+   "rubric": [
+    {
+     "description": "Imperial Qing/Manchu rule overthrown and a republic set up",
+     "marks": 1
+    },
+    {
+     "description": "Correct date (1911-1912)",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book only states that Sun Yat-sen founded the Chinese Republic; the details go beyond the book."
+  },
+  {
+   "question_text": "Who were the first climbers confirmed to have reached the summit of Mount Everest, in 1953?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Twentieth-century achievements",
+   "subtopic": "Exploration and pioneers",
+   "source_pages": [
+    157
+   ],
+   "options": {
+    "A": "Roald Amundsen and Richard Byrd",
+    "B": "Edmund Hillary and Tenzing Norgay",
+    "C": "John Alcock and Arthur Whitten Brown",
+    "D": "Neil Armstrong and Yuri Gagarin"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — Edmund Hillary and Sherpa Tenzing Norgay reached the summit on 29 May 1953.",
+   "rubric": []
+  },
+  {
+   "question_text": "Yuri Gagarin became the first person in space in April 1961, and Neil Armstrong the first person to walk on the Moon in July 1969. Explain how these achievements were connected to the Cold War.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Cold War",
+   "subtopic": "The Space Race",
+   "source_pages": [
+    157
+   ],
+   "reference_answer": "Any three: the USSR and USA were rivals in the Cold War and competed for prestige in a 'Space Race'; Gagarin's flight (like Sputnik in 1957) was a Soviet propaganda victory that seemed to show communism was technologically superior; the USA responded by expanding NASA and President Kennedy set the goal of landing a man on the Moon; Armstrong's landing (Apollo 11) was a US triumph that restored American prestige; rocket technology was linked to the development of long-range nuclear missiles (ICBMs).",
+   "rubric": [
+    {
+     "description": "USA-USSR rivalry/competition for prestige (Space Race)",
+     "marks": 1
+    },
+    {
+     "description": "Gagarin as a Soviet success/propaganda victory",
+     "marks": 1
+    },
+    {
+     "description": "Moon landing as US response/triumph or link to missile technology",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the pioneers and dates; the Cold War context goes beyond the book."
+  },
+  {
+   "question_text": "The abbreviation O.A.U. stood for an organisation founded in Addis Ababa in 1963. What was its full name?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "International organisations",
+   "subtopic": "Organisation of African Unity",
+   "source_pages": [
+    98
+   ],
+   "options": {
+    "A": "Organisation of African Unity",
+    "B": "Organisation of African Union",
+    "C": "Organisation for African Understanding",
+    "D": "Office of African Unification"
+   },
+   "correct_option": "A",
+   "reference_answer": "A — the Organisation of African Unity (replaced by the African Union in 2002).",
+   "rubric": []
+  },
+  {
+   "question_text": "(a) What do the abbreviations NATO and USSR stand for? (2)\n(b) Explain how the formation of NATO in 1949 was connected to the rivalry between the West and the USSR during the Cold War. (4)",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Cold War",
+   "subtopic": "Military alliances",
+   "source_pages": [
+    98,
+    99
+   ],
+   "reference_answer": "(a) NATO: North Atlantic Treaty Organisation. USSR: Union of Soviet Socialist Republics. (b) Any four: after 1945 Western countries feared Soviet expansion as communist governments were set up in Eastern Europe; events such as the Berlin Blockade (1948-49) increased this fear; the USA, Canada and Western European states formed NATO in 1949 as a collective defence alliance — an attack on one would be treated as an attack on all; it reflected the US policy of containment; the USSR saw NATO as a threat and responded by forming the Warsaw Pact (1955), dividing Europe into two armed camps and fuelling the arms race.",
+   "rubric": [
+    {
+     "description": "NATO correctly expanded",
+     "marks": 1
+    },
+    {
+     "description": "USSR correctly expanded",
+     "marks": 1
+    },
+    {
+     "description": "Western fear of Soviet expansion in Eastern Europe",
+     "marks": 1
+    },
+    {
+     "description": "Trigger event (e.g. Berlin Blockade) or containment policy",
+     "marks": 1
+    },
+    {
+     "description": "NATO as collective defence (attack on one = attack on all)",
+     "marks": 1
+    },
+    {
+     "description": "Soviet response: Warsaw Pact (1955) / arms race / divided Europe",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the abbreviations; part (b) goes beyond the book."
+  },
+  {
+   "question_text": "State the main purpose of each of these United Nations bodies: (i) WHO, (ii) UNESCO, (iii) UNICEF.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "International organisations",
+   "subtopic": "United Nations agencies",
+   "source_pages": [
+    100
+   ],
+   "reference_answer": "(i) WHO (World Health Organisation): improving health worldwide, e.g. fighting diseases such as smallpox and malaria, vaccination campaigns. (ii) UNESCO (United Nations Educational, Scientific and Cultural Organisation): promoting education, literacy, science and protecting cultural heritage (e.g. World Heritage Sites such as Great Zimbabwe). (iii) UNICEF (United Nations Children's Fund, originally International Children's Emergency Fund): the welfare of children — health, nutrition, education and emergency relief.",
+   "rubric": [
+    {
+     "description": "WHO — world health/fighting disease",
+     "marks": 1
+    },
+    {
+     "description": "UNESCO — education, science and culture",
+     "marks": 1
+    },
+    {
+     "description": "UNICEF — children's welfare",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What does ECOWAS stand for, and what is its main aim?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "International organisations",
+   "subtopic": "Regional economic groupings",
+   "source_pages": [
+    96
+   ],
+   "reference_answer": "Economic Community of West African States (founded 1975). Its main aim is economic co-operation and integration among West African countries — e.g. promoting trade, free movement of people and goods, and economic development (it has also undertaken peacekeeping).",
+   "rubric": [
+    {
+     "description": "Correct full name",
+     "marks": 1
+    },
+    {
+     "description": "Aim: economic co-operation/integration in West Africa",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the full name; the aim goes beyond the book."
+  },
+  {
+   "question_text": "UNCTAD is a United Nations body set up in 1964 to deal with trade and development. What does the 'C' in UNCTAD stand for?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "International organisations",
+   "subtopic": "United Nations bodies",
+   "source_pages": [
+    100
+   ],
+   "options": {
+    "A": "Commission",
+    "B": "Conference",
+    "C": "Council",
+    "D": "Committee"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — United Nations Conference on Trade and Development.",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The book wrongly expands Unctad as 'United Nations Commission for Trade and Development'."
+  },
+  {
+   "question_text": "Describe the main aims of the Organisation of African Unity (1963-2002) and assess how far it succeeded in achieving them.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 10,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "International organisations",
+   "subtopic": "Organisation of African Unity",
+   "source_pages": [
+    98
+   ],
+   "reference_answer": "Aims: promote unity and solidarity among African states; defend their sovereignty, territorial integrity and independence; eradicate all forms of colonialism and white-minority rule; co-ordinate co-operation in economic, health, education and other fields; promote international co-operation in line with the UN Charter. Successes: its Liberation Committee (based in Dar es Salaam) gave money, training and diplomatic support to liberation movements, contributing to independence in Portuguese colonies, Zimbabwe (1980), Namibia (1990) and the end of apartheid (1994); it gave Africa a common voice at the UN; it encouraged sanctions against Rhodesia and South Africa; it mediated some border disputes. Failures: the principle of non-interference meant it did little about dictators and abuses (e.g. Idi Amin) or civil wars (Biafra, Rwanda genocide 1994); it had no standing army; members often failed to pay contributions; ideological divisions (Casablanca vs Monrovia groups, Cold War alignments); limited economic integration. Conclusion: successful in decolonisation, weaker on unity, peace and development, which led to its replacement by the African Union in 2002.",
+   "rubric": [
+    {
+     "description": "Aim: unity and solidarity of African states",
+     "marks": 1
+    },
+    {
+     "description": "Aim: defend sovereignty and independence",
+     "marks": 1
+    },
+    {
+     "description": "Aim: end colonialism and minority rule",
+     "marks": 1
+    },
+    {
+     "description": "Aim: economic/social co-operation or international co-operation",
+     "marks": 1
+    },
+    {
+     "description": "Success: support for liberation movements (Liberation Committee)",
+     "marks": 1
+    },
+    {
+     "description": "Success: correct example of liberation achieved / sanctions / common voice at UN",
+     "marks": 1
+    },
+    {
+     "description": "Failure: non-interference allowed abuses/civil wars (with example)",
+     "marks": 1
+    },
+    {
+     "description": "Failure: lack of army/funds",
+     "marks": 1
+    },
+    {
+     "description": "Failure: divisions among members or weak economic integration",
+     "marks": 1
+    },
+    {
+     "description": "Balanced conclusion (e.g. replacement by AU in 2002)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the abbreviation; the essay content comes from standard history beyond the book."
+  },
+  {
+   "question_text": "In a certain state, real power is held by a small group of powerful families who were never elected by the people. Which term best describes this form of government?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Systems of government",
+   "subtopic": "Types of government",
+   "source_pages": [
+    12
+   ],
+   "options": {
+    "A": "Democracy",
+    "B": "Theocracy",
+    "C": "Oligarchy",
+    "D": "Bureaucracy"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — oligarchy (rule by a few).",
+   "rubric": []
+  },
+  {
+   "question_text": "In March 2013 Zimbabwean voters were asked to accept or reject a proposed new constitution by voting on it directly. What is this kind of vote called?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Systems of government",
+   "subtopic": "Direct democracy",
+   "source_pages": [
+    12
+   ],
+   "reference_answer": "A referendum.",
+   "rubric": [
+    {
+     "description": "Referendum",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "When a monarch inherits the throne as a young child, another person often governs on the child's behalf until he or she is old enough. What is that person called?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Systems of government",
+   "subtopic": "Monarchy",
+   "source_pages": [
+    12
+   ],
+   "reference_answer": "A regent.",
+   "rubric": [
+    {
+     "description": "Regent",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Fighting on the Western Front in the First World War ended at 11 a.m. on 11 November 1918 under an agreement to stop fighting. What is such an agreement called, and how does it differ from a peace treaty?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "The First World War",
+   "subtopic": "End of the war",
+   "source_pages": [
+    23
+   ],
+   "reference_answer": "An armistice. An armistice only stops the fighting (a ceasefire); a peace treaty is the later formal settlement that officially ends the war and sets terms such as borders and reparations (e.g. the Treaty of Versailles, 1919).",
+   "rubric": [
+    {
+     "description": "Armistice",
+     "marks": 1
+    },
+    {
+     "description": "Correct difference: armistice stops fighting; treaty formally settles terms/ends war",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain what is meant by guerrilla warfare and give three reasons why Zimbabwe's liberation movements (ZANLA and ZIPRA) relied on it during the Second Chimurenga.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "The Second Chimurenga",
+   "subtopic": "Guerrilla tactics",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Meaning: irregular warfare by small, mobile groups that use hit-and-run raids, ambushes and sabotage rather than fighting large open battles. Reasons (any three): the Rhodesian forces had more modern weapons, aircraft and armoured vehicles, so open battle (e.g. Chinhoyi, 1966) was very costly; small units could hide among the rural population and in difficult terrain; support from peasants (food, shelter, information) through the mass mobilisation approach; it stretched and exhausted the Rhodesian army and economy over a long war; rear bases in Mozambique and Zambia allowed fighters to strike and withdraw; training and ideas from China, Tanzania and others favoured protracted people's war.",
+   "rubric": [
+    {
+     "description": "Correct meaning of guerrilla warfare",
+     "marks": 1
+    },
+    {
+     "description": "Reason 1 (e.g. enemy's superior weapons made open battle costly)",
+     "marks": 1
+    },
+    {
+     "description": "Reason 2 (e.g. support/cover from rural population or terrain)",
+     "marks": 1
+    },
+    {
+     "description": "Reason 3 (e.g. to wear down the enemy, rear bases, external training)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only defines guerrilla war; the Zimbabwean application goes beyond the book."
+  },
+  {
+   "question_text": "After Rhodesia's Unilateral Declaration of Independence (UDI) in 1965, Britain and the United Nations imposed restrictions on trade, including oil. Define the term 'embargo' and explain why such measures had limited success against the Smith regime.",
+   "question_type": "short_answer",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "UDI and sanctions",
+   "subtopic": "Sanctions against Rhodesia",
+   "source_pages": [
+    23
+   ],
+   "reference_answer": "An embargo is an official ban on trade with a country (originally an order forbidding ships to leave or enter ports), especially in particular goods such as oil or arms. Limited success (any two): South Africa and Portuguese-ruled Mozambique continued to trade with Rhodesia and supplied oil; some companies and countries broke sanctions secretly; Rhodesia developed local industries to replace imports (import substitution); Britain refused to use force.",
+   "rubric": [
+    {
+     "description": "Correct definition of embargo",
+     "marks": 1
+    },
+    {
+     "description": "First reason for limited success",
+     "marks": 1
+    },
+    {
+     "description": "Second reason for limited success",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only defines embargo; the Rhodesian sanctions material goes beyond the book."
+  },
+  {
+   "question_text": "During both World Wars many countries filled their armies by conscription. Explain the difference between a conscript and a volunteer soldier.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Twentieth-century wars",
+   "subtopic": "Raising armies",
+   "source_pages": [
+    10,
+    22
+   ],
+   "reference_answer": "A conscript is required by law to serve in the armed forces (compulsory enrolment); a volunteer chooses to join of his or her own free will.",
+   "rubric": [
+    {
+     "description": "Conscript: compelled by law to serve",
+     "marks": 1
+    },
+    {
+     "description": "Volunteer: joins by own choice",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "At the end of a civil war a new government may both demobilise fighters and declare an amnesty. Explain what each of these terms means and give one reason why a government might declare an amnesty.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Ending conflicts",
+   "subtopic": "Post-war reconstruction",
+   "source_pages": [
+    23,
+    24
+   ],
+   "reference_answer": "Demobilise: to release soldiers/fighters from military service and send them back to civilian life. Amnesty: a general pardon for offences (often political or war-related) so people are not prosecuted. Reason (any one): to encourage reconciliation and national unity; to persuade fighters to lay down their arms; to avoid endless trials and revenge; to build peace and stability.",
+   "rubric": [
+    {
+     "description": "Correct meaning of demobilise",
+     "marks": 1
+    },
+    {
+     "description": "Correct meaning of amnesty",
+     "marks": 1
+    },
+    {
+     "description": "Valid reason for an amnesty",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A historian researching a famous general has three sources: the general's own life story written by himself, his memoirs of the war, and a life story written by a historian fifty years later. Name the type of each source and explain one strength and one weakness of the general's own account.",
+   "question_type": "short_answer",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Historical skills",
+   "subtopic": "Types of sources",
+   "source_pages": [
+    24,
+    25
+   ],
+   "reference_answer": "Types: the general's own life story is an autobiography; the memoirs are a written record of his own memorable experiences; the historian's work is a biography. Strength of the general's account: it is a primary source with first-hand, eyewitness detail and insight into his thinking. Weakness: it may be biased or self-justifying, exaggerating his successes and hiding failures, or affected by faulty memory written long after the events.",
+   "rubric": [
+    {
+     "description": "Autobiography identified",
+     "marks": 1
+    },
+    {
+     "description": "Biography identified (memoirs also correctly identified)",
+     "marks": 1
+    },
+    {
+     "description": "Valid strength (first-hand/primary evidence)",
+     "marks": 1
+    },
+    {
+     "description": "Valid weakness (bias, self-justification, faulty memory)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The word 'boycott' comes from the name of a nineteenth-century Irish land agent. Explain what happened to Captain Boycott and give one example of a boycott used as a weapon in a later political struggle.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Methods of protest",
+   "subtopic": "Boycotts",
+   "source_pages": [
+    36
+   ],
+   "reference_answer": "In 1880 Captain Charles Boycott, a land agent in Ireland, carried out unpopular evictions of tenants; the Irish Land League organised local people to refuse to work for him, trade with him or speak to him, so he was isolated (ostracised). Later examples (any one): the Montgomery bus boycott in the USA (1955-56); the international boycott of South African goods and sport against apartheid; Gandhi's boycott of British cloth in India; African boycotts of colonial beer halls or shops.",
+   "rubric": [
+    {
+     "description": "Boycott carried out unpopular evictions",
+     "marks": 1
+    },
+    {
+     "description": "Land League organised people to shun/refuse dealings with him",
+     "marks": 1
+    },
+    {
+     "description": "Valid later example of a boycott",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The later examples go beyond the book; the 1880 date is from outside the book."
+  },
+  {
+   "question_text": "During the Second Punic War the Roman commander Quintus Fabius Maximus refused to fight Hannibal in open battle. Describe these 'Fabian tactics' and explain why they suited Rome at that time.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Ancient Rome",
+   "subtopic": "The Punic Wars",
+   "source_pages": [
+    44
+   ],
+   "reference_answer": "Fabian tactics: avoiding a decisive pitched battle, shadowing the enemy, harassing his foraging parties and supply lines and using delay to wear him down. Why they suited Rome (any two): Hannibal had crushed Roman armies in open battle (Trebia, Lake Trasimene), so another battle risked disaster; Hannibal was far from home with limited supplies and reinforcements, so time worked against him; Rome had greater manpower and resources to outlast him.",
+   "rubric": [
+    {
+     "description": "Description: avoiding open battle while harassing/wearing down the enemy",
+     "marks": 1
+    },
+    {
+     "description": "First valid reason",
+     "marks": 1
+    },
+    {
+     "description": "Second valid reason",
+     "marks": 1
+    }
+   ],
+   "acceptable_alternatives": [
+    "Fabius held the office of dictator in 217 BC (the book calls him a consul; he was consul at other times)"
+   ]
+  },
+  {
+   "question_text": "The expression 'to cross the Rubicon' means to take a step from which there is no going back. Explain the historical event from which the phrase comes.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Ancient Rome",
+   "subtopic": "Fall of the Roman Republic",
+   "source_pages": [
+    57
+   ],
+   "reference_answer": "In 49 BC Julius Caesar led his army across the River Rubicon, the boundary between his province of Gaul and Italy. Roman law forbade a general to bring his army into Italy, so the crossing was an act of rebellion that started a civil war against Pompey and the Senate.",
+   "rubric": [
+    {
+     "description": "Julius Caesar crossed the Rubicon with his army (49 BC)",
+     "marks": 1
+    },
+    {
+     "description": "It was illegal / began civil war, so there was no turning back",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives only the meaning of the phrase; its origin goes beyond the book."
+  },
+  {
+   "question_text": "Why is the word 'Draconian' used today to describe extremely harsh laws or punishments?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Ancient Greece",
+   "subtopic": "Athenian law",
+   "source_pages": [
+    42
+   ],
+   "reference_answer": "It comes from Draco, a lawgiver of ancient Athens (about 621 BC), whose written laws were extremely severe — many offences, even minor ones, were punishable by death.",
+   "rubric": [
+    {
+     "description": "Named after Draco, an Athenian lawgiver",
+     "marks": 1
+    },
+    {
+     "description": "His laws were extremely severe (e.g. death for minor offences)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "(a) Name the three main functions of government. (3)\n(b) For each function, name the branch or body of government that carries it out. (3)",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Civics",
+   "subtopic": "Functions of government",
+   "source_pages": [
+    172
+   ],
+   "reference_answer": "(a) Legislative (making, amending and repealing laws); executive/administrative (putting laws into effect and running the country); judicial (interpreting the law and settling disputes). (b) Legislative — the legislature (Parliament); executive — the executive (head of state/government, ministers and the civil service/heads of departments); judicial — the judiciary (law courts, judges and magistrates).",
+   "rubric": [
+    {
+     "description": "Legislative function",
+     "marks": 1
+    },
+    {
+     "description": "Executive/administrative function",
+     "marks": 1
+    },
+    {
+     "description": "Judicial function",
+     "marks": 1
+    },
+    {
+     "description": "Legislature/Parliament",
+     "marks": 1
+    },
+    {
+     "description": "Executive/ministers/civil service",
+     "marks": 1
+    },
+    {
+     "description": "Courts/judges/magistrates",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A man is arrested and held by the police although he is not suspected of any serious crime and no warrant has been issued. Using your knowledge of citizens' rights, state three rights that protect him in such a situation.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Civics",
+   "subtopic": "Rights of citizens",
+   "source_pages": [
+    172,
+    173
+   ],
+   "reference_answer": "Any three: police should not arrest a citizen without a warrant unless he is suspected of a serious crime (felony); no citizen may be punished or deprived of property except by a decision of the ordinary courts; everyone is equal before the law and entitled to equal protection of the law; a person wrongly deprived of liberty can seek redress in the courts; right to personal freedom while not breaking the law.",
+   "rubric": [
+    {
+     "description": "First valid right",
+     "marks": 1
+    },
+    {
+     "description": "Second valid right",
+     "marks": 1
+    },
+    {
+     "description": "Third valid right",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State three legal duties that a responsible citizen owes to the state.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Civics",
+   "subtopic": "Responsibilities of citizens",
+   "source_pages": [
+    173
+   ],
+   "reference_answer": "Any three: loyalty to the head of state and country; obeying the laws; paying taxes and rates honestly; helping the police to catch offenders when asked; helping to keep order or defend the country against invasion; giving evidence as a witness in court; registering children's births, having them vaccinated and ensuring they go to school.",
+   "rubric": [
+    {
+     "description": "First valid duty",
+     "marks": 1
+    },
+    {
+     "description": "Second valid duty",
+     "marks": 1
+    },
+    {
+     "description": "Third valid duty",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "'A citizen cannot enjoy rights without also accepting responsibilities.' Discuss the rights and duties of citizens in a modern state and explain why both are needed for a peaceful society.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 10,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Civics",
+   "subtopic": "Rights and responsibilities",
+   "source_pages": [
+    172,
+    173,
+    174,
+    175
+   ],
+   "reference_answer": "Rights: to take part in government directly or by voting for representatives; equality before the law; protection from arbitrary arrest and punishment except by the courts; personal liberty and redress in court; freedom of speech and publication within the law (not defamatory, seditious, blasphemous or obscene); freedom of peaceful assembly; self-defence using reasonable force. Duties: loyalty to the country; obeying the law; paying taxes; helping the police and the courts as witnesses; helping keep order and defend the country; registering, vaccinating and educating children; beyond legal duties: consideration and respect for others, co-operation, self-reliance (thrift, self-help through co-operatives, unions), service to the community through voluntary organisations. Why both are needed: rights are limited by the law to protect the rights of others (e.g. free speech cannot be used for defamation); taxes paid fund the services and protection that guarantee rights; if citizens ignore duties, law and order break down and rights cannot be protected; co-operation and tolerance allow people with different views to live together peacefully.",
+   "rubric": [
+    {
+     "description": "Right: participation in government/voting",
+     "marks": 1
+    },
+    {
+     "description": "Right: equality before the law / protection from arbitrary arrest",
+     "marks": 1
+    },
+    {
+     "description": "Right: freedom of speech or assembly, with its limits",
+     "marks": 1
+    },
+    {
+     "description": "Further valid right (e.g. personal liberty, self-defence)",
+     "marks": 1
+    },
+    {
+     "description": "Duty: obeying the law / loyalty",
+     "marks": 1
+    },
+    {
+     "description": "Duty: paying taxes",
+     "marks": 1
+    },
+    {
+     "description": "Duty: assisting police/courts or defending the country",
+     "marks": 1
+    },
+    {
+     "description": "Moral/community responsibilities (respect, co-operation, service)",
+     "marks": 1
+    },
+    {
+     "description": "Explains that rights are limited to protect others' rights",
+     "marks": 1
+    },
+    {
+     "description": "Explains how duties sustain the order and services that protect rights",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Democracy is often described as 'government of the people, by the people, for the people'. Which American president used these words, and on what occasion?",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Systems of government",
+   "subtopic": "Democracy",
+   "source_pages": [
+    12
+   ],
+   "reference_answer": "Abraham Lincoln, in the Gettysburg Address (November 1863), during the American Civil War.",
+   "rubric": [
+    {
+     "description": "Abraham Lincoln",
+     "marks": 1
+    },
+    {
+     "description": "Gettysburg Address (1863, during the Civil War)",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives the definition without its source; the attribution goes beyond the book."
+  },
+  {
+   "question_text": "In 1819 Sir Thomas Stamford Raffles set up a British trading settlement at Singapore. Give two reasons why this site was valuable to Britain.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Imperialism",
+   "subtopic": "British expansion in Asia",
+   "source_pages": [
+    156
+   ],
+   "reference_answer": "Any two: it lay on the Strait of Malacca, the main sea route between the Indian Ocean and China; it gave the British East India Company a base to compete with the Dutch in South-East Asia; it became a free port that attracted traders and grew into a major centre of commerce; it served as a naval and refuelling base protecting British shipping.",
+   "rubric": [
+    {
+     "description": "First valid reason (e.g. position on the Strait of Malacca/China trade route)",
+     "marks": 1
+    },
+    {
+     "description": "Second valid reason (e.g. rivalry with the Dutch, free port, naval base)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool",
+   "uncertain": true,
+   "uncertainty_reason": "The book only gives Raffles and the date; the reasons go beyond the book."
+  },
+  {
+   "question_text": "Name two famous pioneering flights of 1919-1927 across the Atlantic, stating who made each flight.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 3",
+   "topic": "Twentieth-century achievements",
+   "subtopic": "Aviation pioneers",
+   "source_pages": [
+    156,
+    157
+   ],
+   "reference_answer": "Any two: John Alcock and Arthur Whitten Brown — first non-stop flight across the Atlantic (1919); Charles Lindbergh — first solo non-stop transatlantic flight (May 1927). (Amelia Earhart's 1928 crossing falls just outside the period.)",
+   "rubric": [
+    {
+     "description": "Alcock and Brown, 1919",
+     "marks": 1
+    },
+    {
+     "description": "Charles Lindbergh, 1927 solo flight",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain how the founding of the Boy Scouts and the Salvation Army reflected concern about social problems in late nineteenth- and early twentieth-century Britain. Name the founder of each.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 4",
+   "topic": "Social reform",
+   "subtopic": "Voluntary organisations",
+   "source_pages": [
+    156
+   ],
+   "reference_answer": "Founders: Boy Scouts — Robert Baden-Powell (1908); Salvation Army — William Booth (1878). Concerns: the Salvation Army worked among the poorest people in industrial cities, offering food, shelter and religious help to those affected by poverty, drunkenness and homelessness; the Scouts aimed to build character, fitness, discipline and good citizenship among boys, reflecting worries about the health and fitness of urban youth (many recruits for the Boer War had been found unfit).",
+   "rubric": [
+    {
+     "description": "Baden-Powell named for the Scouts",
+     "marks": 1
+    },
+    {
+     "description": "William Booth named for the Salvation Army",
+     "marks": 1
+    },
+    {
+     "description": "Salvation Army linked to urban poverty/social problems",
+     "marks": 1
+    },
+    {
+     "description": "Scouts linked to youth fitness, character or citizenship concerns",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The book gives the founders and dates only; the social context goes beyond the book."
+  }
+ ]
+}

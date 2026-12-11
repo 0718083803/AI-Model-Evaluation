@@ -1,0 +1,1514 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from FAMILY-AND-RELIGIOUS-STUDIES-2024-SAMPLE-1.pdf, pp. 10-57)",
+  "default_document": "FAMILY-AND-RELIGIOUS-STUDIES-2024-SAMPLE-1.pdf",
+  "note": "Original questions on religion, Indigenous Religion, Judaism, Christianity, Islam, the family, informal education, gender, ethics, health, disability, environment, social responsibility, wealth creation, the liberation struggle and conflict management, testing knowledge of beliefs and practices rather than endorsement; book errors flagged as uncertain include Golgotha listed as a Jewish sacred place, Chaminuka listed among First Chimurenga leaders (he died in 1883) and Gumboreshumba listed separately from Kaguvi (the same person), and Samuel listed as a prophet in Islam.",
+  "questions": [
+    {
+      "question_text": "Which of the following is one of the common features that marks a belief system as a religion?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Introduction to religion",
+      "subtopic": "Characteristics of religion",
+      "source_pages": [
+        10,
+        11
+      ],
+      "options": {
+        "A": "It must have been founded in the last two hundred years",
+        "B": "It separates what is holy (sacred) from what is ordinary (profane)",
+        "C": "It must be practised only by one family",
+        "D": "It forbids any form of ritual"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — religions distinguish the sacred (holy) from the profane (ordinary) in time, places, objects and people.",
+      "rubric": []
+    },
+    {
+      "question_text": "Name four religions that are practised in Zimbabwe and studied in Family and Religious Studies at Forms 1 and 2.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Introduction to religion",
+      "subtopic": "Religions in Zimbabwe",
+      "source_pages": [
+        10
+      ],
+      "reference_answer": "Christianity, Indigenous Religion, Islam and Judaism.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Christianity",
+          "marks": 1
+        },
+        {
+          "description": "Indigenous Religion (African Traditional Religion)",
+          "marks": 1
+        },
+        {
+          "description": "Islam",
+          "marks": 1
+        },
+        {
+          "description": "Judaism",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A learner claims that a football supporters' club is the same as a religion because its members meet regularly and wear special colours. Using three characteristics of religion, explain how a religion differs from such a club.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Introduction to religion",
+      "subtopic": "Characteristics of religion",
+      "source_pages": [
+        10,
+        11
+      ],
+      "reference_answer": "Any three, each identified and explained: (1) A religion involves belief in the supernatural — a Supreme Being, gods or spirits — which a club does not. (2) It has sacred texts or oral traditions (e.g. Bible, Quran, oral tradition) that carry its teachings. (3) It has a code of conduct/ethics telling followers what is right and wrong. (4) It performs rituals/sacred practices directed to the divine. (5) It distinguishes the sacred from the profane in time, places, objects and people. (6) It offers a concept of salvation or hope of an afterlife. (7) It has a set of doctrines/beliefs passed on through stories, oral or written.",
+      "rubric": [
+        {
+          "description": "First characteristic identified and explained in contrast to a club",
+          "marks": 2
+        },
+        {
+          "description": "Second characteristic identified and explained",
+          "marks": 2
+        },
+        {
+          "description": "Third characteristic identified and explained",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "Indigenous Religion has no holy book. Explain how its teachings are kept and handed down to younger generations.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Characteristics of Indigenous Religion",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "Its teachings live in the hearts and minds of its practitioners (1) and are passed from one generation to the next by oral tradition — word of mouth, e.g. stories, proverbs, rituals and ceremonies (1).",
+      "rubric": [
+        {
+          "description": "Kept in the hearts/minds/memory of the people",
+          "marks": 1
+        },
+        {
+          "description": "Handed down orally / by word of mouth (stories, ceremonies, etc.)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Indigenous Religion recognises different kinds of spirits. Identify three of these kinds of spirits, giving a local (Shona or Ndebele) name for each, and explain the role of one of them.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Key beliefs",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "Ancestral spirits — vadzimu (Shona) / amadlozi (Ndebele); alien or wandering spirits — mashavi; avenging spirits — ngozi. Explanation (one), e.g.: ancestral spirits are deceased family members who protect and guide their living descendants and act as intermediaries with God; ngozi is the spirit of a person who was wronged or murdered and it seeks revenge/compensation from the offender's family until the wrong is put right; mashavi are spirits of outsiders that may give a person special skills.",
+      "acceptable_alternatives": [
+        "midzimu for ancestral spirits",
+        "izithunzi/amadlozi for ancestral spirits"
+      ],
+      "rubric": [
+        {
+          "description": "Ancestral spirits with vadzimu/amadlozi",
+          "marks": 1
+        },
+        {
+          "description": "Alien spirits with mashavi",
+          "marks": 1
+        },
+        {
+          "description": "Avenging spirits with ngozi",
+          "marks": 1
+        },
+        {
+          "description": "Accurate explanation of the role of one type of spirit",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "question_text": "The belief that God is present inside His creation — in people, rivers, mountains and forests — describes which attribute of the Supreme Being?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Attributes of the Supreme Being",
+      "source_pages": [
+        13,
+        14
+      ],
+      "options": {
+        "A": "Transcendent",
+        "B": "Eternal",
+        "C": "Immanent",
+        "D": "Omniscient"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — immanent: God is present within and dwells in His creation.",
+      "common_misconceptions": [
+        "Confusing immanent with transcendent, which means God is above and beyond creation"
+      ],
+      "rubric": []
+    },
+    {
+      "question_text": "In Indigenous Religion the Supreme Being is sometimes called Wekumusorosoro ('the one who is very high above'). Explain which attribute of God this name expresses and how that attribute differs from God being immanent.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Attributes of the Supreme Being",
+      "source_pages": [
+        13,
+        14
+      ],
+      "reference_answer": "The name expresses transcendence (1): God operates from above His creation and is beyond human reach (1). Immanence, by contrast, means God is present within His creation (1), dwelling in people and in places such as rivers, large trees, mountains and forests (1). So transcendence stresses distance/greatness while immanence stresses closeness.",
+      "rubric": [
+        {
+          "description": "Identifies transcendent",
+          "marks": 1
+        },
+        {
+          "description": "Explains transcendence: above creation / beyond human reach",
+          "marks": 1
+        },
+        {
+          "description": "Explains immanence: present within creation",
+          "marks": 1
+        },
+        {
+          "description": "Clear contrast (distance vs closeness, with example)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What is meant by a totem in Indigenous Religion? Give two examples of totems together with the animal or object each one represents.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Totems",
+      "source_pages": [
+        15
+      ],
+      "reference_answer": "A totem is a natural object, plant or animal used as the emblem/symbol of a clan, tribe or family (1). Examples (any two, 1 each): Dube – zebra; Nzou – elephant; Shumba – lion; Moyo – heart; Gumbo – leg; Shoko – monkey; Mlilo – fire; Nyoni – bird.",
+      "rubric": [
+        {
+          "description": "Definition: natural object/animal/plant that is an emblem of a clan/family",
+          "marks": 1
+        },
+        {
+          "description": "First correct totem with its meaning",
+          "marks": 1
+        },
+        {
+          "description": "Second correct totem with its meaning",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Tariro and Farai meet at college and want to marry, but their families discover that both of them belong to the Shumba totem. Explain how families following Indigenous Religion are likely to respond and why.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Totems",
+      "source_pages": [
+        15,
+        16
+      ],
+      "reference_answer": "The families are likely to discourage or forbid the marriage (1) because people of the same totem are regarded as descendants of one great ancestor, i.e. blood relatives (1). Marrying within the totem is treated as incest, which is taboo (1). Observing this rule is believed to protect the dignity/Ubuntu of the society and avoid punishment from the ancestors (1). (Credit mention that in some communities a ritual may be performed to 'cut' the relationship.)",
+      "rubric": [
+        {
+          "description": "States marriage would be discouraged/forbidden",
+          "marks": 1
+        },
+        {
+          "description": "Same totem = same ancestor/blood relatives",
+          "marks": 1
+        },
+        {
+          "description": "Such marriage regarded as incest/taboo",
+          "marks": 1
+        },
+        {
+          "description": "Purpose: upholds dignity/Ubuntu or avoids ancestral punishment",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how the observance of totems helps (a) to conserve the natural environment and (b) to resolve conflicts in indigenous communities.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Indigenous Religion",
+      "subtopic": "Functions of totems",
+      "source_pages": [
+        15,
+        16
+      ],
+      "reference_answer": "(a) Members of a clan may not hunt, kill or eat their totem animal; this is a taboo and breaking it is believed to attract punishment from the ancestors. Because different clans protect different animals and plants, hunting is regulated and species are preserved. (b) People who share a totem regard themselves as children of one clan/ancestor, so when they wrong each other they are persuaded to forgive. People of different totems are urged to settle disputes peacefully for fear of ngozi (avenging spirits). Totems also create a sense of unity and shared identity, so peace is maintained.",
+      "rubric": [
+        {
+          "description": "(a) Clan may not kill/eat its totem (taboo)",
+          "marks": 1
+        },
+        {
+          "description": "(a) Fear of ancestral punishment enforces the rule",
+          "marks": 1
+        },
+        {
+          "description": "(a) Result: hunting regulated, species/environment preserved",
+          "marks": 1
+        },
+        {
+          "description": "(b) Same-totem people see themselves as one family and forgive",
+          "marks": 1
+        },
+        {
+          "description": "(b) Different totems settle disputes for fear of ngozi",
+          "marks": 1
+        },
+        {
+          "description": "(b) Shared identity promotes unity/peace",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Jews believe that nothing is hidden from God and that He knows everything. Which attribute does this belief describe?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Attributes of God",
+      "source_pages": [
+        17
+      ],
+      "options": {
+        "A": "Omnipotent",
+        "B": "Omniscient",
+        "C": "Omnipresent",
+        "D": "Omnibenevolent"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — omniscient means all-knowing.",
+      "common_misconceptions": [
+        "Omnipotent means all-powerful; omnipresent means present everywhere"
+      ],
+      "rubric": []
+    },
+    {
+      "question_text": "Name three places that are regarded as sacred in Judaism.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Sacred places",
+      "source_pages": [
+        18
+      ],
+      "reference_answer": "Any three: the Temple / Temple Mount, synagogues, Jerusalem, the Western Wall, Mount Sinai, the land of Israel, the Jordan River.",
+      "common_misconceptions": [
+        "Golgotha (Calvary) is a Christian sacred site associated with the crucifixion of Jesus, not a Jewish sacred place"
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book also lists Golgotha as a Jewish sacred place; Golgotha is sacred to Christians, not Jews, so it is excluded here.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct Jewish sacred place 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct Jewish sacred place 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct Jewish sacred place 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain three ways in which sacred places are important to Jewish people today.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Sacred places",
+      "source_pages": [
+        18,
+        19
+      ],
+      "reference_answer": "Any three, each explained: they are places of worship (Temple in the past, synagogues today); they are pilgrimage centres for spiritual inspiration (e.g. Jerusalem, Western Wall); rituals such as the redemption of the firstborn son are performed there; they are seen as meeting points between God and people (e.g. Mount Sinai); they remind Jews of their history (e.g. Sinai and the Exodus); they attract tourists and earn foreign currency; they create employment (e.g. guides); restrictions around them help protect the environment.",
+      "rubric": [
+        {
+          "description": "First importance stated and explained/exemplified",
+          "marks": 2
+        },
+        {
+          "description": "Second importance stated and explained/exemplified",
+          "marks": 2
+        },
+        {
+          "description": "Third importance stated and explained/exemplified",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "Why does Mount Sinai hold a special place in Jewish history?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Sacred places",
+      "source_pages": [
+        19
+      ],
+      "reference_answer": "During the Exodus the Israelites camped at Mount Sinai on their way to Canaan (1), and there God spoke to them through Moses, giving the Law/Ten Commandments (1); it is therefore seen as a meeting place between God and His people.",
+      "rubric": [
+        {
+          "description": "Israelites camped there during the Exodus",
+          "marks": 1
+        },
+        {
+          "description": "God revealed Himself / gave the Law through Moses there",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give the meaning of the Hebrew names Jehovah Jireh and Jehovah Shalom, and state what each name teaches Jews about God.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Names of God",
+      "source_pages": [
+        20
+      ],
+      "reference_answer": "Jehovah Jireh means 'the Lord will provide' (Genesis 22:14) (1) — God is the provider of His people's needs (1). Jehovah Shalom means 'the Lord is peace' (Judges 6:23-24) (1) — God gives peace and protects His people (1).",
+      "rubric": [
+        {
+          "description": "Jireh = the Lord will provide",
+          "marks": 1
+        },
+        {
+          "description": "Teaching: God provides",
+          "marks": 1
+        },
+        {
+          "description": "Shalom = the Lord (our) peace",
+          "marks": 1
+        },
+        {
+          "description": "Teaching: God gives peace/protection",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Outline four key beliefs held by followers of Judaism.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Key beliefs",
+      "source_pages": [
+        21
+      ],
+      "reference_answer": "Any four: there is one God; God alone must be worshipped and served; the Torah (five books of Moses) is God's law; a Day of Judgment when the obedient are rewarded and the disobedient punished; resurrection of the dead; angels; the prophets; the oral tradition/tradition of the elders; a Messiah will come to save humankind.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct belief 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct belief 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct belief 3",
+          "marks": 1
+        },
+        {
+          "description": "Correct belief 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain three ways in which obeying the Jewish scriptures, such as the Ten Commandments, promotes good conduct in society.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Judaism",
+      "subtopic": "Authority of scripture",
+      "source_pages": [
+        22
+      ],
+      "reference_answer": "Any three, explained: they teach sexual purity (e.g. 'do not commit adultery'), protecting families; they promote respect for human life ('do not murder'); they encourage good citizenship through obedience to the law; they promote social responsibility towards others; they remind Jews to keep sacred days such as the Sabbath and Passover, building discipline and community.",
+      "rubric": [
+        {
+          "description": "First way stated and explained",
+          "marks": 2
+        },
+        {
+          "description": "Second way stated and explained",
+          "marks": 2
+        },
+        {
+          "description": "Third way stated and explained",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "Briefly define Christianity, mentioning the person on whom it is centred.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Definition and origins",
+      "source_pages": [
+        23
+      ],
+      "reference_answer": "Christianity is a monotheistic (Abrahamic) religion (1) based on the life, teachings, death and resurrection of Jesus Christ, whom its followers believe to be the Messiah (1).",
+      "rubric": [
+        {
+          "description": "Monotheistic/Abrahamic religion",
+          "marks": 1
+        },
+        {
+          "description": "Centred on Jesus Christ (life, teaching, death, resurrection; Messiah)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of the following is NOT a title for a religious leader in Christianity?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Religious practitioners",
+      "source_pages": [
+        23
+      ],
+      "options": {
+        "A": "Bishop",
+        "B": "Pastor",
+        "C": "Imam",
+        "D": "Evangelist"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — an imam leads prayers in Islam; bishops, pastors and evangelists are Christian practitioners.",
+      "rubric": []
+    },
+    {
+      "question_text": "Christians call God 'Abba' and call Jesus 'Emmanuel'. Explain what each of these names means and what it shows about the Christian understanding of God.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Names of the Supreme Being",
+      "source_pages": [
+        24
+      ],
+      "reference_answer": "Abba means 'Father' (1); it shows God as a loving, caring parent with whom believers have a close relationship (1). Emmanuel means 'God with us' (1); it shows that Christians believe God came to live among people in Jesus and is present with them (1).",
+      "rubric": [
+        {
+          "description": "Abba = Father",
+          "marks": 1
+        },
+        {
+          "description": "Shows God as caring parent / close relationship",
+          "marks": 1
+        },
+        {
+          "description": "Emmanuel = God with us",
+          "marks": 1
+        },
+        {
+          "description": "Shows God present among people (in Jesus)",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book lists these names without giving their meanings, and also mixes titles of Jesus (Son of Man, Rabbi, Prophet) into its list of names of the Supreme Being; meanings here come from standard Christian usage."
+    },
+    {
+      "question_text": "Give one word that means the same as 'belief', and state what Christians mean by believing in one God who exists as three persons.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Key beliefs",
+      "source_pages": [
+        26
+      ],
+      "reference_answer": "Faith (or trust) (1). Christians believe in one true God (1) who exists as Father, Son and Holy Spirit — the Trinity (1).",
+      "rubric": [
+        {
+          "description": "Faith or trust",
+          "marks": 1
+        },
+        {
+          "description": "One God (monotheism)",
+          "marks": 1
+        },
+        {
+          "description": "Father, Son and Holy Spirit / Trinity",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Both Christians and Muslims describe themselves as believing in one God, yet they understand God's oneness differently. Compare the two understandings and identify two other beliefs the religions share.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Comparative beliefs",
+      "subtopic": "Christianity and Islam",
+      "source_pages": [
+        26,
+        32
+      ],
+      "reference_answer": "Christians believe in one God existing as three persons — Father, Son and Holy Spirit (Trinity) — and regard Jesus as the Son of God and Messiah (2). Muslims believe Allah is strictly one: He has no partner, no child, no equal and cannot be divided; Jesus is honoured as a prophet, not God's son (2). Shared beliefs (any two, 1 each): angels; prophets; revealed scripture; Day of Judgment with reward and punishment; resurrection/life after death.",
+      "rubric": [
+        {
+          "description": "Christian view: one God in three persons / Jesus Son of God",
+          "marks": 2
+        },
+        {
+          "description": "Muslim view: Allah indivisible, no partner/child/equal",
+          "marks": 2
+        },
+        {
+          "description": "First shared belief",
+          "marks": 1
+        },
+        {
+          "description": "Second shared belief",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In Christian practice, what is a ritual? Give one example of a Christian ritual apart from baptism.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Rituals",
+      "source_pages": [
+        27
+      ],
+      "reference_answer": "A ritual is a religious ceremony made up of a set of actions repeated and performed in a fixed order (1). Examples (any one): naming, dedication, marriage, the Eucharist/Holy Communion, funeral/death rituals (1).",
+      "rubric": [
+        {
+          "description": "Repeated set of actions in fixed order / religious ceremony",
+          "marks": 1
+        },
+        {
+          "description": "Valid example other than baptism",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain why water is used in Christian baptism and what a person's baptism signifies.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Rituals",
+      "source_pages": [
+        27,
+        28
+      ],
+      "reference_answer": "Water symbolises purity/cleansing and rebirth (1), so it is an outward sign of sins being washed away (1). Baptism signifies repentance and being 'born again' (1), acceptance of Jesus Christ and welcome as a new member of the Christian community (1).",
+      "rubric": [
+        {
+          "description": "Water = purity/rebirth",
+          "marks": 1
+        },
+        {
+          "description": "Outward sign of washing away sins",
+          "marks": 1
+        },
+        {
+          "description": "Repentance / born again",
+          "marks": 1
+        },
+        {
+          "description": "Accepting Christ / entry into the church",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "During the Eucharist (Holy Communion), Christians share bread and wine. State what event is remembered and what the bread and the wine each represent.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Christianity",
+      "subtopic": "Rituals",
+      "source_pages": [
+        28
+      ],
+      "reference_answer": "The Last Supper of Jesus with His disciples is remembered (1); the bread represents the body of Christ (1) and the wine represents the blood of Christ (1).",
+      "rubric": [
+        {
+          "description": "Last Supper",
+          "marks": 1
+        },
+        {
+          "description": "Bread = body of Christ",
+          "marks": 1
+        },
+        {
+          "description": "Wine = blood of Christ",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Summarise the early life of the Prophet Muhammad before he began preaching: where and roughly when he was born, his childhood circumstances, and the work he did as a young man.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Islam",
+      "subtopic": "Historical background",
+      "source_pages": [
+        29
+      ],
+      "reference_answer": "Born in Mecca (1) around 570 CE (1). He was orphaned while still a child — his father died before he was born and his mother when he was about six — and he was raised by relatives (1). He worked as a shepherd and later as a merchant/trader for Khadijah, whom he later married (1).",
+      "rubric": [
+        {
+          "description": "Mecca",
+          "marks": 1
+        },
+        {
+          "description": "About 570 CE",
+          "marks": 1
+        },
+        {
+          "description": "Orphaned in childhood",
+          "marks": 1
+        },
+        {
+          "description": "Shepherd then merchant (for Khadijah)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Islam honours many prophets who also appear in the Jewish and Christian scriptures. Name three of them.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Islam",
+      "subtopic": "Prophets",
+      "source_pages": [
+        29
+      ],
+      "reference_answer": "Any three: Abraham (Ibrahim), Moses (Musa), Jesus (Isa), Elijah (Ilyas), Elisha (Al-Yasa), Noah (Nuh), David (Dawud), Solomon (Sulaiman), Adam.",
+      "uncertain": true,
+      "uncertainty_reason": "The book also lists Samuel as a prophet in Islam; Samuel is not named in the Quran, so he is not included among the accepted answers.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct prophet 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct prophet 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct prophet 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Among the 99 names of Allah, what does 'Ar-Rahmaan' mean?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Islam",
+      "subtopic": "Names of Allah",
+      "source_pages": [
+        30
+      ],
+      "options": {
+        "A": "The Ever-Living",
+        "B": "The Most Gracious",
+        "C": "The All-Wise",
+        "D": "The First"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — Ar-Rahmaan means the Most Gracious (Al-Hayy = Ever-Living, Al-Hakeem = All-Wise, Al-Awwal = the First).",
+      "rubric": []
+    },
+    {
+      "question_text": "Outline four of the main articles of faith held by Muslims.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Islam",
+      "subtopic": "Key beliefs",
+      "source_pages": [
+        32
+      ],
+      "reference_answer": "Any four: belief in one God, Allah; belief in angels; belief in the revealed books; belief in all the prophets sent by God; belief in the Day of Judgment and life after death; belief in divine decree/destiny (qadar).",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct article 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct article 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct article 3",
+          "marks": 1
+        },
+        {
+          "description": "Correct article 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Muslims believe that angels record every person's words and actions. Explain how this belief, together with belief in the Day of Judgment, may influence a Muslim's everyday behaviour.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Islam",
+      "subtopic": "Key beliefs",
+      "source_pages": [
+        32
+      ],
+      "reference_answer": "Angels are unseen beings created by Allah who obey Him fully and some record people's words and deeds (1). Muslims believe these records will be used on the Day of Judgment, when people are rewarded or punished (1). A believer is therefore encouraged to act honestly and kindly even when no human is watching (1), and to avoid forbidden acts and seek forgiveness for wrongs, so faith shapes daily conduct (1).",
+      "rubric": [
+        {
+          "description": "Angels created by Allah record deeds",
+          "marks": 1
+        },
+        {
+          "description": "Records linked to judgment / reward and punishment",
+          "marks": 1
+        },
+        {
+          "description": "Encourages good conduct even when unobserved",
+          "marks": 1
+        },
+        {
+          "description": "Avoiding wrongdoing / seeking forgiveness (applied example)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "After the death of both parents, a 15-year-old girl takes responsibility for raising her two younger brothers. What type of family is this?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The family",
+      "subtopic": "Types of families",
+      "source_pages": [
+        33,
+        34
+      ],
+      "options": {
+        "A": "Extended family",
+        "B": "Blended family",
+        "C": "Child-headed family",
+        "D": "Foster family"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — a child-headed family, in which a child (usually the eldest) heads the household.",
+      "rubric": []
+    },
+    {
+      "question_text": "Distinguish between adoption and fostering as ways in which a child may come to live with a family that is not its biological family.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The family",
+      "subtopic": "Types of families",
+      "source_pages": [
+        34,
+        35
+      ],
+      "reference_answer": "Adoption: someone legally takes over responsibility for a child from its biological parents (1); it is permanent, binding by law or religious approval, and the child usually takes the adoptive family's name (1). Fostering: a family looks after another family's child as temporary guardians (1), for example while parents are absent or unable to provide care, and the child returns when conditions improve (1).",
+      "rubric": [
+        {
+          "description": "Adoption = legal transfer of responsibility",
+          "marks": 1
+        },
+        {
+          "description": "Adoption is permanent (child takes family name)",
+          "marks": 1
+        },
+        {
+          "description": "Fostering = temporary guardianship",
+          "marks": 1
+        },
+        {
+          "description": "Child returns to own family when conditions improve",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Identify the family type in each case and give a reason: (a) Mr Ncube lives with his three wives and all their children; (b) Rudo's mother has remarried, and Rudo now lives with her mother, her new stepfather and his two sons from an earlier marriage.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The family",
+      "subtopic": "Types of families",
+      "source_pages": [
+        33,
+        34
+      ],
+      "reference_answer": "(a) A polygamous (nuclear) family (1), because it is made up of one father, several wives and their children (1). (b) A step/blended family (1), because the partners bring children from previous relationships into the new family, giving a stepfather and stepchildren (1).",
+      "rubric": [
+        {
+          "description": "(a) Polygamous family",
+          "marks": 1
+        },
+        {
+          "description": "(a) Reason: one husband, several wives and children",
+          "marks": 1
+        },
+        {
+          "description": "(b) Step/blended family",
+          "marks": 1
+        },
+        {
+          "description": "(b) Reason: children from previous relationships",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the traditional roles of the father, the mother and the children in a family that follows Indigenous Religion.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The family",
+      "subtopic": "Roles of family members",
+      "source_pages": [
+        37,
+        38
+      ],
+      "reference_answer": "Father (2): provides food and shelter, protects the family, keeps discipline by setting rules. Mother (2): cooks, does household chores, works in the fields (planting, weeding, harvesting), nurses the children. Children (2): girls help with household chores, farming and caring for younger siblings; boys herd cattle, do gardening and help milk cows.",
+      "rubric": [
+        {
+          "description": "Father: any two roles",
+          "marks": 2
+        },
+        {
+          "description": "Mother: any two roles",
+          "marks": 2
+        },
+        {
+          "description": "Children (boy and/or girl): any two roles",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "List four ways through which young people learn the values of their community in Indigenous Religion without going to school.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Education",
+      "subtopic": "Informal education",
+      "source_pages": [
+        39
+      ],
+      "reference_answer": "Any four: storytelling/folktales, rites of passage, taboos, legends, myths, ceremonies, proverbs, riddles.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct method 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct method 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct method 3",
+          "marks": 1
+        },
+        {
+          "description": "Correct method 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "The saying 'Umuntu ngumuntu ngabantu' is often quoted when people talk about Ubuntu. Explain what it means and discuss how informal education helps to build Zimbabwean identity.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Education",
+      "subtopic": "Informal education and identity",
+      "source_pages": [
+        39,
+        40
+      ],
+      "reference_answer": "Meaning (2): a person is a person through other people / 'I am because we are' — all humans share equal membership of society and depend on each other. Contribution of informal education (any two, 2 each): through oral tradition children learn their origin, history, culture and religion; proverbs teach respect, dignity, empathy and kindness; it teaches respect for elders, honesty and loyalty; it encourages warm welcome of strangers and visitors; it prepares children for adult life with social responsibility and moral/spiritual values; it produces lifelong learners who are cultured and responsive to family and neighbours.",
+      "rubric": [
+        {
+          "description": "Correct meaning of the saying (interdependence / I am because we are)",
+          "marks": 2
+        },
+        {
+          "description": "First contribution explained",
+          "marks": 2
+        },
+        {
+          "description": "Second contribution explained",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "What are gender roles? According to traditional Jewish practice, state two roles expected of men and one role expected of women.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Gender",
+      "subtopic": "Gender roles in Judaism",
+      "source_pages": [
+        41
+      ],
+      "reference_answer": "Gender roles are the socially constructed roles and expectations of men and women in their relationships (1). Men (any two): head of the family, breadwinner, religious leader, decision-maker, preaching in the synagogue, leading rituals (2). Women (any one): preparing food for the family, bearing and raising children (1).",
+      "rubric": [
+        {
+          "description": "Definition: socially constructed roles of men and women",
+          "marks": 1
+        },
+        {
+          "description": "Two correct male roles",
+          "marks": 2
+        },
+        {
+          "description": "One correct female role",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "For each of the following behaviours, explain one reason why it is considered unethical: (a) stealing, (b) bribery and corruption, (c) telling lies.",
+      "question_type": "explanation",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Ethics",
+      "subtopic": "Unethical behaviour",
+      "source_pages": [
+        42
+      ],
+      "reference_answer": "(a) Stealing causes victims to lose property and can push them into poverty. (b) Bribery/corruption drains ('bleeds') the economy and is unfair. (c) Lying misleads people/leads them astray and destroys trust.",
+      "rubric": [
+        {
+          "description": "Stealing: loss of property / poverty",
+          "marks": 1
+        },
+        {
+          "description": "Corruption: harms economy / unfair",
+          "marks": 1
+        },
+        {
+          "description": "Lying: misleads people / breaks trust",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain three teachings or practices in Islam that help to protect the health and wellbeing of Muslims.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Health and wellbeing",
+      "subtopic": "Islam and health",
+      "source_pages": [
+        43,
+        44
+      ],
+      "reference_answer": "Any three, explained: avoiding alcohol and drugs (prevents liver disease and accidents); not eating pork (avoids infections associated with it); eating in moderation (healthy diet); performing wudu/washing hands before and after meals (reduces germs); not consuming blood; fasting in Ramadan (weight control, better eating habits); using honey to treat infections; male circumcision (reduces some infections).",
+      "rubric": [
+        {
+          "description": "First practice stated and health benefit explained",
+          "marks": 2
+        },
+        {
+          "description": "Second practice stated and health benefit explained",
+          "marks": 2
+        },
+        {
+          "description": "Third practice stated and health benefit explained",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "What is a disability? State two possible causes of disability.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Health and wellbeing",
+      "subtopic": "Disability",
+      "source_pages": [
+        45
+      ],
+      "reference_answer": "A disability is a physical or mental condition that makes it difficult or impossible for a person to carry out normal roles in society (1). Causes (any two): genetic inheritance, illness/infection, injury/accidents, poverty, improper use of medicines, poor access to health care (2).",
+      "rubric": [
+        {
+          "description": "Definition",
+          "marks": 1
+        },
+        {
+          "description": "First cause",
+          "marks": 1
+        },
+        {
+          "description": "Second cause",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how the Jewish ideas of stewardship and the sabbatical year encourage the care of the natural environment.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Religion and the environment",
+      "subtopic": "Judaism and the environment",
+      "source_pages": [
+        46,
+        47
+      ],
+      "reference_answer": "Stewardship (3): Jews believe the world and everything in it belong to God (Psalm 24:1); God created and sustains it; humans, like Adam in Eden, are only managers/stewards with dominion that must be exercised with compassion and fairness, and they have a duty to protect it and repair damage. Sabbatical year (3): every seventh year the land is left to rest — no tilling, sowing or reaping — as commanded in Leviticus; this lets the soil recover its fertility and prevents over-use of the land.",
+      "rubric": [
+        {
+          "description": "World belongs to God / God is creator",
+          "marks": 1
+        },
+        {
+          "description": "Humans are stewards/managers, not owners",
+          "marks": 1
+        },
+        {
+          "description": "Duty to protect/repair, dominion with compassion",
+          "marks": 1
+        },
+        {
+          "description": "Seventh-year rest for the land",
+          "marks": 1
+        },
+        {
+          "description": "No tilling/sowing/reaping during that year",
+          "marks": 1
+        },
+        {
+          "description": "Land regains fertility / prevents over-use",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Define social responsibility and give two examples of socially responsible behaviour by members of a community.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Social responsibility",
+      "subtopic": "Meaning and examples",
+      "source_pages": [
+        49,
+        50
+      ],
+      "reference_answer": "Social responsibility is acting in ways that benefit other people and the community — an obligation to cooperate with others for the common good (1). Examples (any two): caring for the elderly and needy; respecting parents and elders; home-based care; donating food and clothes; respecting national symbols and laws; respecting authority; planting trees; paying school fees for needy learners (2).",
+      "rubric": [
+        {
+          "description": "Definition",
+          "marks": 1
+        },
+        {
+          "description": "First example",
+          "marks": 1
+        },
+        {
+          "description": "Second example",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how the traditional practices of nhimbe and kuronzera show social responsibility in indigenous communities.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Social responsibility",
+      "subtopic": "Indigenous Religion and social responsibility",
+      "source_pages": [
+        50
+      ],
+      "reference_answer": "Nhimbe: neighbours come together to work in one family's fields — planting, weeding or harvesting — making the work easier (1); elders also use the occasion to pass on advice, e.g. on marriage, to the youth (1). Kuronzera: people who own cattle/livestock lend them to those who have none (1), so that the poor can use them (e.g. for draught power or milk), reducing poverty and building cooperation (1).",
+      "rubric": [
+        {
+          "description": "Nhimbe = communal work party in fields",
+          "marks": 1
+        },
+        {
+          "description": "Nhimbe benefit (eases work / teaching youth)",
+          "marks": 1
+        },
+        {
+          "description": "Kuronzera = loaning livestock to those without",
+          "marks": 1
+        },
+        {
+          "description": "Kuronzera benefit (helps the poor / cooperation)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "State four legitimate ways in which people created wealth in traditional indigenous society.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Wealth creation",
+      "subtopic": "Indigenous Religion",
+      "source_pages": [
+        51
+      ],
+      "reference_answer": "Any four: rearing livestock; crop production/storing grain; blacksmithing (making iron tools); barter trade; hunting; mining (gold, iron, copper); payment for services of religious specialists such as n'angas; receiving lobola (bride price).",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct way 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct way 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct way 3",
+          "marks": 1
+        },
+        {
+          "description": "Correct way 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name three spirit mediums or religious leaders who helped to lead the First Chimurenga/Umvukela of 1896-97.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The liberation struggle",
+      "subtopic": "First Chimurenga",
+      "source_pages": [
+        52
+      ],
+      "reference_answer": "Any three: Mbuya Nehanda (Charwe Nyakasikana), Sekuru Kaguvi (Gumboreshumba), Mkwati, Bonda (and other local mediums named in some textbooks, such as Zhanda).",
+      "uncertain": true,
+      "uncertainty_reason": "The book lists Chaminuka, who was killed in 1883, before the 1896-97 uprising, and lists Gumboreshumba separately although it is Kaguvi's own name; neither should earn an extra mark as a separate leader.",
+      "rubric_mode": "pool",
+      "rubric": [
+        {
+          "description": "Correct leader 1",
+          "marks": 1
+        },
+        {
+          "description": "Correct leader 2",
+          "marks": 1
+        },
+        {
+          "description": "Correct leader 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Discuss four causes of the First Chimurenga/Umvukela, including at least one religious or spiritual cause.",
+      "question_type": "essay",
+      "difficulty": "hard",
+      "marks": 8,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The liberation struggle",
+      "subtopic": "Causes of the First Chimurenga",
+      "source_pages": [
+        52,
+        53
+      ],
+      "reference_answer": "Any four, each explained: loss of land to white settlers without compensation; seizure of cattle; forced labour on settler farms and mines for little or no pay; taxes such as hut tax and dog tax, collected with police brutality; chiefs losing their power to the colonial administration; harsh, unjust treatment and biased justice; abuse of African women; natural disasters (drought, rinderpest, locusts) that religious leaders blamed on the settlers; spirit mediums who encouraged resistance and assured people of victory. At least one religious/spiritual cause (spirit mediums' influence or disasters interpreted spiritually) must be included.",
+      "rubric": [
+        {
+          "description": "First cause identified and explained",
+          "marks": 2
+        },
+        {
+          "description": "Second cause identified and explained",
+          "marks": 2
+        },
+        {
+          "description": "Third cause identified and explained",
+          "marks": 2
+        },
+        {
+          "description": "Religious/spiritual cause identified and explained",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "question_text": "Explain the contributions of the following Christian figures to Zimbabwe's Second Chimurenga: (a) Reverend Ndabaningi Sithole, (b) Reverend Canaan Banana, (c) Father Ribeiro.",
+      "question_type": "structured",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The liberation struggle",
+      "subtopic": "Christianity and the Second Chimurenga",
+      "source_pages": [
+        54,
+        55
+      ],
+      "reference_answer": "(a) Sithole helped form nationalist parties opposed to colonial rule; he was a founder of ZANU in 1963 and its first president. (b) Banana worked to bring the war to a peaceful end and became the first President of independent Zimbabwe (1980). (c) Father Ribeiro sheltered nationalist leaders such as Robert Mugabe and Enos Nkala at his parish house in 1975 and helped Mugabe escape to Mozambique.",
+      "rubric": [
+        {
+          "description": "Sithole: nationalist parties / founder of ZANU",
+          "marks": 1
+        },
+        {
+          "description": "Sithole: first ZANU president (1963)",
+          "marks": 1
+        },
+        {
+          "description": "Banana: peaceful end of the war",
+          "marks": 1
+        },
+        {
+          "description": "Banana: first President of Zimbabwe",
+          "marks": 1
+        },
+        {
+          "description": "Ribeiro: sheltered nationalist leaders",
+          "marks": 1
+        },
+        {
+          "description": "Ribeiro: helped Mugabe escape to Mozambique",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which church leader became the Prime Minister of the short-lived Zimbabwe-Rhodesia government formed after the 1978 internal settlement?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "The liberation struggle",
+      "subtopic": "Christianity and the Second Chimurenga",
+      "source_pages": [
+        54
+      ],
+      "options": {
+        "A": "Bishop Abel Muzorewa",
+        "B": "Reverend Canaan Banana",
+        "C": "Reverend Ndabaningi Sithole",
+        "D": "Father Ribeiro"
+      },
+      "correct_option": "A",
+      "reference_answer": "A — Bishop Abel Muzorewa, who had led the ANC against the 1971-72 Pearce settlement proposals, later joined the internal settlement and became Prime Minister of Zimbabwe-Rhodesia.",
+      "rubric": []
+    },
+    {
+      "question_text": "What is conflict management? Name three kinds of conflict that can arise at community level.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Conflict",
+      "subtopic": "Conflict management",
+      "source_pages": [
+        56
+      ],
+      "reference_answer": "Conflict management is the way disagreements are resolved or avoided (1). Kinds (any three): social, tribal, political, economic, religious, racial conflicts (3).",
+      "rubric": [
+        {
+          "description": "Definition: resolving or avoiding disagreements",
+          "marks": 1
+        },
+        {
+          "description": "First kind of conflict",
+          "marks": 1
+        },
+        {
+          "description": "Second kind of conflict",
+          "marks": 1
+        },
+        {
+          "description": "Third kind of conflict",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A community has been divided by violence after a disputed election. Explain three ways in which Christian churches might help to manage the conflict, supporting at least one with a Christian teaching.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Family and Religious Studies",
+      "form": "Form 1-2",
+      "topic": "Conflict",
+      "subtopic": "Christianity and conflict management",
+      "source_pages": [
+        56,
+        57
+      ],
+      "reference_answer": "Any three, explained: churches pray and campaign for peace, love and harmony before and after elections; they preach forgiveness and reconciliation (e.g. Matthew 6:14, Ephesians 4:32, Colossians 3:13); they teach unity in diversity and love of neighbour (Leviticus 19:18), opposing segregation because Christ died for all; they speak as the voice of the voiceless against oppression of the poor (Luke 4:18); Christian radio/TV programmes encourage people to live in harmony and to forgive offenders; they bring opposing parties to dialogue. One relevant teaching or scripture reference must support a point.",
+      "rubric": [
+        {
+          "description": "First way explained",
+          "marks": 2
+        },
+        {
+          "description": "Second way explained",
+          "marks": 2
+        },
+        {
+          "description": "Third way explained",
+          "marks": 1
+        },
+        {
+          "description": "Relevant Christian teaching/scripture used in support",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}
