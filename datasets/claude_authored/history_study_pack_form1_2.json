@@ -1,0 +1,1422 @@
+{
+ "generated_by": "Claude Opus 5.5 (written in a Claude Code session from History-Form-12-Study-Pack-2024-Edition-Sample.pdf, pp. 11-70)",
+ "default_document": "History-Form-12-Study-Pack-2024-Edition-Sample.pdf",
+ "note": "Original questions on the sample Form 1-2 study pack: sources of history, origins of humankind, ancient Egypt, Stone and Iron Ages, Shona and Nguni states, slavery, the Portuguese, missionaries, colonisation, the First and Second Chimurenga, the Federation and human rights, written to avoid repeating the ZJC notes set; book errors flagged as uncertain include Ra called 'the son of God', AD expanded as 'After Death' and the Egyptian calendar attributed to planetary movements; the pack also lists Nyamhita Nehanda among Mutapa rulers and says Zulu men served 40 years in the army (they married at about 40), and these were not used.",
+ "questions": [
+  {
+   "question_text": "A Form 1 class wants to find out how people in their village lived before 1900, but no one in the village wrote anything down at that time. Explain two advantages and two disadvantages of using oral tradition from village elders for this project.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Sources of history",
+   "subtopic": "Oral tradition",
+   "source_pages": [
+    17,
+    18
+   ],
+   "reference_answer": "Advantages (any two): it is cheap/easy to collect; the researcher can ask follow-up questions to clarify; it is the only source where written records do not exist; it records the history of ordinary people that writers often ignored; it can be enjoyed through songs, poems and stories; even people who cannot read (or are blind) can take part. Disadvantages (any two): stories may be exaggerated to make them interesting; it rarely gives exact dates; events may be told out of order (poor chronology); the teller may select only what he/she finds interesting or favourable; listeners cannot easily tell what is true; memory fades or changes when stories are passed down.",
+   "rubric": [
+    {
+     "description": "Advantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 2",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give two strengths and two weaknesses of written records as a source of historical information.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Sources of history",
+   "subtopic": "Written records",
+   "source_pages": [
+    18,
+    19
+   ],
+   "reference_answer": "Strengths (any two): they do not depend on memory; they give dates, names and places; they usually follow chronological order; they last a long time and can be consulted again and again (e.g. in libraries) by many people; several writers can be compared to check bias. Weaknesses (any two): the writer may be biased or distort facts; documents can be destroyed by fire, floods, termites or war; people who cannot read cannot use them; they can be expensive to produce; the reader cannot question the writer; the writer records only what he or she chooses to share.",
+   "rubric": [
+    {
+     "description": "Strength 1",
+     "marks": 1
+    },
+    {
+     "description": "Strength 2",
+     "marks": 1
+    },
+    {
+     "description": "Weakness 1",
+     "marks": 1
+    },
+    {
+     "description": "Weakness 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What is archaeology, and name three kinds of artefacts an archaeologist might dig up at a site such as Great Zimbabwe or Khami?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Sources of history",
+   "subtopic": "Archaeology",
+   "source_pages": [
+    17,
+    19
+   ],
+   "reference_answer": "Archaeology is the scientific study of the human past through the material remains (artefacts and sites) that people left behind. Artefacts (any two for the remaining marks): pottery; tools (stone or iron); jewellery/beads; bones; remains of buildings/walls; imported trade goods.",
+   "rubric": [
+    {
+     "description": "Definition: study of the past through material remains",
+     "marks": 1
+    },
+    {
+     "description": "First artefact type",
+     "marks": 1
+    },
+    {
+     "description": "Second artefact type",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain how scientific dating methods make archaeology useful for studying societies that left no writing, and state one disadvantage of archaeology as a source.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Sources of history",
+   "subtopic": "Archaeology",
+   "source_pages": [
+    19
+   ],
+   "reference_answer": "Methods such as carbon-14 (radiocarbon) dating measure the decay of radioactive carbon in organic remains (wood, charcoal, bone), allowing archaeologists to date objects and sites even where no written records exist; objects can be tested and checked in a laboratory, giving physical evidence about diet, homes, tools and trade from before people could write. Disadvantages (any one): excavation is slow, laborious and expensive; artefacts do not explain people's beliefs or thoughts directly and must be interpreted; sites may be damaged or looted.",
+   "rubric": [
+    {
+     "description": "Carbon-14 dates organic remains",
+     "marks": 1
+    },
+    {
+     "description": "Allows dating/physical evidence where no writing exists",
+     "marks": 1
+    },
+    {
+     "description": "One valid disadvantage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Africa is often called 'the cradle of humankind'. Explain what this phrase means and name two sites in East or Southern Africa where remains of early humans or their ancestors have been found.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Origins of humankind",
+   "subtopic": "Cradle of humankind",
+   "source_pages": [
+    20
+   ],
+   "reference_answer": "It means Africa is where human beings (and their early ancestors) first evolved/originated, because the oldest fossil remains of hominids have been found there. Sites (any two): Olduvai Gorge (Tanzania); Lake Turkana (Kenya); Taung (North West Province, South Africa); Sterkfontein/the Cradle of Humankind World Heritage Site (South Africa).",
+   "rubric": [
+    {
+     "description": "Meaning: Africa is where humans first originated",
+     "marks": 1
+    },
+    {
+     "description": "First correct site",
+     "marks": 1
+    },
+    {
+     "description": "Second correct site",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe how ancient Egyptian farmers used the shaduf and explain why it was important to farming along the Nile.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Ancient Egyptian civilisation",
+   "subtopic": "Agriculture",
+   "source_pages": [
+    11,
+    21
+   ],
+   "reference_answer": "The shaduf was a lifting device – a long pole on a pivot with a bucket at one end and a counterweight at the other – used to lift water from the Nile (or a canal) into irrigation channels. It allowed crops to be watered during the dry season, away from the river's edge, increasing food production.",
+   "rubric": [
+    {
+     "description": "Description: pivoting pole/bucket and counterweight lifting water",
+     "marks": 1
+    },
+    {
+     "description": "Importance: irrigation of crops/more food in dry season",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Identify four achievements of ancient Egyptian civilisation that have influenced the wider world.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Ancient Egyptian civilisation",
+   "subtopic": "Contributions of Egypt",
+   "source_pages": [
+    12,
+    22
+   ],
+   "reference_answer": "Any four: hieroglyphic writing; a calendar (365 days); mathematics and geometry; medicine; mummification/preservation of bodies; architecture – pyramids, temples, palaces; irrigation methods such as the shaduf and canals; astronomy.",
+   "rubric": [
+    {
+     "description": "Hieroglyphic writing",
+     "marks": 1
+    },
+    {
+     "description": "Calendar",
+     "marks": 1
+    },
+    {
+     "description": "Mathematics/geometry",
+     "marks": 1
+    },
+    {
+     "description": "Medicine",
+     "marks": 1
+    },
+    {
+     "description": "Mummification",
+     "marks": 1
+    },
+    {
+     "description": "Pyramids/temples (architecture)",
+     "marks": 1
+    },
+    {
+     "description": "Irrigation",
+     "marks": 1
+    },
+    {
+     "description": "Astronomy",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "What name is given to the ancient Egyptian writing system that combined pictures and symbols?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Ancient Egyptian civilisation",
+   "subtopic": "Writing",
+   "source_pages": [
+    11,
+    21
+   ],
+   "reference_answer": "B — hieroglyphics, meaning 'sacred carvings', were used especially by priests; cuneiform was used in Mesopotamia.",
+   "rubric": [],
+   "options": {
+    "A": "Cuneiform",
+    "B": "Hieroglyphics",
+    "C": "Ge'ez",
+    "D": "The Latin alphabet"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "Ancient Egyptian religion is described as polytheistic. Explain what this means and identify Ra.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Ancient Egyptian civilisation",
+   "subtopic": "Religion",
+   "source_pages": [
+    11,
+    21
+   ],
+   "reference_answer": "Polytheistic means believing in and worshipping many gods and goddesses (often shown in human or animal form). Ra (Re) was the sun god, one of the most important Egyptian gods. The Egyptians also believed in life after death.",
+   "rubric": [
+    {
+     "description": "Polytheism: belief in many gods",
+     "marks": 1
+    },
+    {
+     "description": "Ra was the sun god",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The study pack (pp.11, 21) describes Ra as 'the son of God'; in Egyptian religion Ra was the sun god, so the answer follows standard history."
+  },
+  {
+   "question_text": "How did the ancient Egyptians work out their calendar, and why was it important to their farming?",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Ancient Egyptian civilisation",
+   "subtopic": "Calendar",
+   "source_pages": [
+    11,
+    21
+   ],
+   "reference_answer": "They observed the sky (the sun and stars – especially the rising of the star Sirius) together with the yearly cycle of the seasons and the annual flooding of the Nile, and produced a calendar of 365 days (12 months of 30 days plus 5 extra days). It told farmers when the flood would come and when to plant and harvest.",
+   "rubric": [
+    {
+     "description": "Observation of the sky/stars",
+     "marks": 1
+    },
+    {
+     "description": "Linked to seasons and Nile flood; 365 days",
+     "marks": 1
+    },
+    {
+     "description": "Importance: timing planting/harvest around the flood",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The study pack says the calendar came from observing the movement of the planets; historians usually credit observation of the sun and the star Sirius together with the Nile flood."
+  },
+  {
+   "question_text": "Into which three periods is the Stone Age usually divided, and name two tools used by Stone Age people?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Stone Age",
+   "source_pages": [
+    13,
+    23
+   ],
+   "reference_answer": "Early Stone Age, Middle Stone Age and Late (Later) Stone Age. Any two tools (1 mark): hand axes, cleavers, flakes, digging sticks, spears, bows and arrow heads.",
+   "rubric": [
+    {
+     "description": "Early, Middle and Late Stone Age (all three)",
+     "marks": 2
+    },
+    {
+     "description": "Two correct tools",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Outside Africa, the Iron Age is often said to have begun around 1200 BC in the Mediterranean and Near East. Give two possible reasons why people there turned from bronze to iron at that time.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "The Iron Age outside Africa",
+   "source_pages": [
+    24,
+    25
+   ],
+   "reference_answer": "Any two: the collapse of major Bronze Age civilisations (e.g. Mycenaean Greece and the Hittite empire) disrupted long-distance trade; disrupted trade routes caused shortages of copper and especially tin needed for bronze, so smiths used iron, which was more widely available; people learned to make steel (heating iron with carbon), which was harder than bronze, making iron tools more useful.",
+   "rubric": [
+    {
+     "description": "Collapse of Bronze Age civilisations/trade disruption",
+     "marks": 1
+    },
+    {
+     "description": "Shortage of copper/tin for bronze",
+     "marks": 1
+    },
+    {
+     "description": "Discovery of steel-making made iron harder",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "In historical dating, what does the abbreviation 'AD' stand for?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Dating terms",
+   "source_pages": [
+    25
+   ],
+   "reference_answer": "B — AD is Latin 'Anno Domini', counting years from the traditional date of the birth of Jesus Christ; BC means 'Before Christ'.",
+   "rubric": [],
+   "options": {
+    "A": "After Death",
+    "B": "Anno Domini (in the year of the Lord)",
+    "C": "Ancient Date",
+    "D": "After Discovery"
+   },
+   "correct_option": "B",
+   "uncertain": true,
+   "uncertainty_reason": "The study pack (p.25) expands AD as 'After Death', which is a common error; the correct expansion is Anno Domini.",
+   "common_misconceptions": [
+    "AD does not mean 'After Death'."
+   ]
+  },
+  {
+   "question_text": "State four problems that developed in Later Iron Age societies as states grew larger and richer.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Later Iron Age challenges",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Any four: succession disputes in ruling families; civil wars; increased warfare and raiding; intense competition for grazing land/pastures; class formation and exploitation of the poor by the rich; environmental damage caused by mining.",
+   "rubric": [
+    {
+     "description": "Succession disputes",
+     "marks": 1
+    },
+    {
+     "description": "Civil wars",
+     "marks": 1
+    },
+    {
+     "description": "More warfare/raiding",
+     "marks": 1
+    },
+    {
+     "description": "Competition for pastures",
+     "marks": 1
+    },
+    {
+     "description": "Class division/exploitation",
+     "marks": 1
+    },
+    {
+     "description": "Environmental damage from mining",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A severe drought has struck a province of the Mutapa state and many widows and orphans are hungry. Using your knowledge of the duties of the Mutapa king, explain three things the king would be expected to do.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Pre-colonial Shona states",
+   "subtopic": "Duties of the Mutapa king",
+   "source_pages": [
+    26,
+    27
+   ],
+   "reference_answer": "Any three: lead national rainmaking ceremonies and rituals (consulting spirit mediums); provide food/grain from royal stores and tribute to the needy such as orphans and widows; distribute land (e.g. better land) to his subjects; settle disputes arising from shortage; control trade and tribute (e.g. obtain grain through trade or reduce tribute); give leadership to chiefs and government.",
+   "rubric": [
+    {
+     "description": "Lead rainmaking ceremonies/rituals",
+     "marks": 1
+    },
+    {
+     "description": "Provide food to needy (orphans, widows)",
+     "marks": 1
+    },
+    {
+     "description": "Distribute land",
+     "marks": 1
+    },
+    {
+     "description": "Settle disputes",
+     "marks": 1
+    },
+    {
+     "description": "Control trade and tribute",
+     "marks": 1
+    },
+    {
+     "description": "Provide leadership to chiefs",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Which of these leaders was NOT a ruler of the Mutapa state?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Pre-colonial Shona states",
+   "subtopic": "Mutapa rulers",
+   "source_pages": [
+    26
+   ],
+   "reference_answer": "C — Changamire Dombo founded the Rozvi state; the others were Mutapa rulers.",
+   "rubric": [],
+   "options": {
+    "A": "Nyanhewe Matope",
+    "B": "Gatsi Rusere",
+    "C": "Changamire Dombo",
+    "D": "Chikuyo Chisamarengu"
+   },
+   "correct_option": "C"
+  },
+  {
+   "question_text": "\"Raiding was the backbone of the Ndebele economy.\" Discuss this statement.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele state",
+   "subtopic": "Ndebele economy",
+   "source_pages": [
+    32,
+    33
+   ],
+   "reference_answer": "Support: raiding was a way of life inherited from the Zulu/Mfecane period; during the migration from Zululand the Ndebele survived largely by raiding cattle, grain and captives; in the early years after settlement (1840s) they raided Shona and other neighbours; raids provided cattle, grain, women and young men for the regiments, and forced neighbours to pay tribute.\nAgainst: once settled, the Ndebele developed a mixed economy in which cattle keeping and crop farming (millet, sorghum, maize, pumpkins) were the real foundation; tribute, hunting, trade (with Shona, Portuguese and later British), mining and crafts were also important; raiding was occasional and seasonal; colonial writers exaggerated raiding to justify conquest.\nConclusion: raiding was part of, but not the backbone of, the Ndebele economy after settlement.",
+   "rubric": [
+    {
+     "description": "Raiding inherited from Zulu/Mfecane tradition",
+     "marks": 1
+    },
+    {
+     "description": "Raiding during migration and early settlement",
+     "marks": 1
+    },
+    {
+     "description": "Goods obtained by raiding (cattle, grain, captives) and tribute",
+     "marks": 1
+    },
+    {
+     "description": "Cattle keeping as foundation",
+     "marks": 1
+    },
+    {
+     "description": "Crop farming as foundation",
+     "marks": 1
+    },
+    {
+     "description": "Other activities: trade, hunting, crafts, mining",
+     "marks": 1
+    },
+    {
+     "description": "Raiding exaggerated by colonial writers / occasional",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned conclusion",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Mzilikazi led the Khumalo about 800 km from Zululand to western Zimbabwe. State four hardships the people faced on this journey.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele state",
+   "subtopic": "The migration",
+   "source_pages": [
+    30
+   ],
+   "reference_answer": "Any four: lack of grazing land for livestock; food shortages caused by drought; wars with groups such as the Pedi, Rolong, Griqua and Boers; loss of life in fighting; loss of cattle to raiders and to tsetse fly; homes burnt by enemies; malaria and other diseases; attacks by wild animals; disruption of farming and trade; constant fear of attack.",
+   "rubric": [
+    {
+     "description": "Lack of grazing",
+     "marks": 1
+    },
+    {
+     "description": "Food shortage/drought",
+     "marks": 1
+    },
+    {
+     "description": "Wars with Pedi, Griqua, Boers etc.",
+     "marks": 1
+    },
+    {
+     "description": "Loss of life",
+     "marks": 1
+    },
+    {
+     "description": "Loss of cattle (raids, tsetse)",
+     "marks": 1
+    },
+    {
+     "description": "Homes burnt",
+     "marks": 1
+    },
+    {
+     "description": "Malaria/disease",
+     "marks": 1
+    },
+    {
+     "description": "Wild animals",
+     "marks": 1
+    },
+    {
+     "description": "Disrupted farming/trade",
+     "marks": 1
+    },
+    {
+     "description": "Constant fear",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "The Zulu political system was organised like a pyramid. Describe how authority was arranged from the household up to the king.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu state",
+   "subtopic": "Political organisation",
+   "source_pages": [
+    39,
+    40
+   ],
+   "reference_answer": "At the base was the household (umuzi), headed by the household head (umnumzane), who kept order and settled minor domestic disputes. Above him was the induna in charge of a district (isigodi), who was responsible for law and order and settled cases the household heads could not. Conquered areas formed outer provinces under military indunas assisted by chiefs. At the top was the king, who appointed and dismissed officials, was commander-in-chief and had final authority in a highly centralised state.",
+   "rubric": [
+    {
+     "description": "Umuzi/household under umnumzane",
+     "marks": 1
+    },
+    {
+     "description": "Settles minor/domestic disputes",
+     "marks": 1
+    },
+    {
+     "description": "Induna over a district (isigodi) for law and order",
+     "marks": 1
+    },
+    {
+     "description": "King at the top with power to appoint/dismiss; centralised",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain three measures Tshaka used to prevent his indunas and military commanders from plotting against him.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu state",
+   "subtopic": "Royal control",
+   "source_pages": [
+    39,
+    40
+   ],
+   "reference_answer": "Royal women (headed by senior women of the royal family) lived in each military settlement and acted as spies, reporting on the indunas; indunas were not allowed to hold meetings without the king's permission; the king alone could appoint and dismiss officials; the council of elders lost influence so power was concentrated in the king; the army lived in royal military settlements (barracks) under commanders loyal to the king.",
+   "rubric": [
+    {
+     "description": "Royal women as spies in military settlements",
+     "marks": 1
+    },
+    {
+     "description": "Indunas forbidden to meet without permission",
+     "marks": 1
+    },
+    {
+     "description": "King appointed and dismissed officials",
+     "marks": 1
+    },
+    {
+     "description": "Weakened council of elders/central power",
+     "marks": 1
+    },
+    {
+     "description": "Army kept in royal barracks",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Describe how Tshaka's behaviour changed after the death of his mother Nandi in 1827 and how this contributed to his downfall.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu state",
+   "subtopic": "Last years of Tshaka",
+   "source_pages": [
+    35,
+    36
+   ],
+   "reference_answer": "In his grief he forced everyone to mourn and executed thousands (the study pack says as many as 7,000) whom he thought were not grieving enough; he banned the planting of crops and the use of milk, which threatened famine, and ordered the execution of pregnant women and their husbands. This made him hated and feared; his half-brothers (Dingane and Mhlangana) plotted against him and killed him in 1828 when most of the army was away and security was weak, and Dingane became king.",
+   "rubric": [
+    {
+     "description": "Mass executions of those not mourning",
+     "marks": 1
+    },
+    {
+     "description": "Bans on planting/milk – famine threat (or killing pregnant women)",
+     "marks": 1
+    },
+    {
+     "description": "Growing hatred/fear among subjects and relatives",
+     "marks": 1
+    },
+    {
+     "description": "Assassination by half-brothers in 1828 while army away",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain four results of the Mfecane wars for the peoples of Southern and Central Africa.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mfecane",
+   "subtopic": "Results of the Mfecane",
+   "source_pages": [
+    37,
+    38
+   ],
+   "reference_answer": "Any four: depopulation of Nguniland through deaths and flight; destruction of homes and property; small groups lost their land and independence to powerful states; mass migrations of groups such as the Ndebele, Ngoni, Kololo and Shangane/Gaza; creation of new states such as the Ndebele, Gaza and Kololo kingdoms; spread of Nguni fighting methods into southern, central and East Africa (as far north as Malawi and Tanzania); areas left empty were easier for European settlers (Boers, British) to occupy.",
+   "rubric": [
+    {
+     "description": "Depopulation",
+     "marks": 1
+    },
+    {
+     "description": "Destruction of property",
+     "marks": 1
+    },
+    {
+     "description": "Loss of independence by small groups",
+     "marks": 1
+    },
+    {
+     "description": "Mass migrations (Ndebele, Ngoni, Kololo, Gaza)",
+     "marks": 1
+    },
+    {
+     "description": "New states created",
+     "marks": 1
+    },
+    {
+     "description": "Spread of Nguni military methods northwards",
+     "marks": 1
+    },
+    {
+     "description": "Empty land eased European settlement",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Define slavery, and explain how bonded (debt) labour differs from other forms of slavery.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Slavery and the slave trade",
+   "subtopic": "Forms of slavery",
+   "source_pages": [
+    41,
+    43
+   ],
+   "reference_answer": "Slavery is a condition in which a person is owned by another and forced to work without freedom or pay. In bonded (debt) labour a person is forced to work in order to repay a debt (often one that grows and can never be paid off), rather than being bought or captured as property.",
+   "rubric": [
+    {
+     "description": "Slavery: person owned by another",
+     "marks": 1
+    },
+    {
+     "description": "Forced to work without freedom",
+     "marks": 1
+    },
+    {
+     "description": "Bonded labour: working to repay a debt",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State four methods by which people in East and West Africa were obtained and sold into the slave trade.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Slavery and the slave trade",
+   "subtopic": "Acquiring slaves",
+   "source_pages": [
+    41,
+    42
+   ],
+   "reference_answer": "Any four: prisoners captured in wars were sold; raids on villages; kidnapping of travellers and lone people; some rulers sold their own subjects (e.g. criminals, debtors); exchange for European manufactured goods such as guns and cloth; people enticed with false promises; tribute paid in slaves.",
+   "rubric": [
+    {
+     "description": "War captives",
+     "marks": 1
+    },
+    {
+     "description": "Raids",
+     "marks": 1
+    },
+    {
+     "description": "Kidnapping",
+     "marks": 1
+    },
+    {
+     "description": "Rulers sold subjects/criminals/debtors",
+     "marks": 1
+    },
+    {
+     "description": "Exchanged for European goods",
+     "marks": 1
+    },
+    {
+     "description": "Trickery/enticement",
+     "marks": 1
+    },
+    {
+     "description": "Tribute",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain four effects of the Atlantic slave trade on West African societies.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Slavery and the slave trade",
+   "subtopic": "Effects of the slave trade",
+   "source_pages": [
+    42,
+    43
+   ],
+   "reference_answer": "Any four: guns supplied as trade goods increased warfare and political instability; some states (e.g. Asante, Dahomey) grew rich and powerful from the trade while others were destroyed; millions of people were removed, depopulating towns and villages; many died in slaving wars or remained enslaved in Africa; about two-thirds of those sold were men, leaving women with the burden of rebuilding communities; long-term economic disadvantage for the region; demand for labour on plantations in the Americas drove the trade.",
+   "rubric": [
+    {
+     "description": "Guns increased warfare/instability",
+     "marks": 1
+    },
+    {
+     "description": "Some states rose (Asante, Dahomey), others destroyed",
+     "marks": 1
+    },
+    {
+     "description": "Depopulation",
+     "marks": 1
+    },
+    {
+     "description": "Deaths in slaving wars",
+     "marks": 1
+    },
+    {
+     "description": "Loss of men – burden on women",
+     "marks": 1
+    },
+    {
+     "description": "Long-term economic disadvantage",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "The Portuguese in the Zambezi valley introduced new farming methods but also caused great suffering. Give two benefits and two non-benefits of their activities for African people.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Zambezi valley",
+   "subtopic": "Effects of Portuguese activity",
+   "source_pages": [
+    44,
+    45,
+    46
+   ],
+   "reference_answer": "Benefits (any two): new farming methods such as irrigation, intercropping, contour ridging and terracing raised yields; new crops (grains and fruits); improved mining techniques; access to European goods such as cloth and guns. Non-benefits (any two): forced labour on prazos; abuse of African women and spread of sexually transmitted infections; Chikunda private armies caused fear and instability; interference in Mutapa politics weakened the state; unfair trade and depletion of gold and other resources; torture and killing of Africans in private prisons.",
+   "rubric": [
+    {
+     "description": "Benefit 1",
+     "marks": 1
+    },
+    {
+     "description": "Benefit 2",
+     "marks": 1
+    },
+    {
+     "description": "Non-benefit 1",
+     "marks": 1
+    },
+    {
+     "description": "Non-benefit 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Outline five aims of the missionaries who came to Zimbabwe in the second half of the nineteenth century.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionaries in Zimbabwe",
+   "subtopic": "Aims of missionaries",
+   "source_pages": [
+    46
+   ],
+   "reference_answer": "Any five: to spread Christianity and convert Africans; to 'civilise' Africans according to European ideas; to educate Africans (literacy); to introduce Western medicine; to end customs they disapproved of (e.g. killing of twins, raiding, polygamy, witchcraft); to end the slave trade; to promote 'legitimate' trade; to train African church workers/a middle class; to introduce new crops and farming methods.",
+   "rubric": [
+    {
+     "description": "Spread Christianity/convert",
+     "marks": 1
+    },
+    {
+     "description": "'Civilise' Africans",
+     "marks": 1
+    },
+    {
+     "description": "Education",
+     "marks": 1
+    },
+    {
+     "description": "Western medicine",
+     "marks": 1
+    },
+    {
+     "description": "End customs such as killing twins, raiding, polygamy",
+     "marks": 1
+    },
+    {
+     "description": "End slave trade",
+     "marks": 1
+    },
+    {
+     "description": "Promote legitimate trade",
+     "marks": 1
+    },
+    {
+     "description": "Train African church workers",
+     "marks": 1
+    },
+    {
+     "description": "New crops/farming methods",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State four terms of the Grobler Treaty signed between Lobengula and the Transvaal Boers in 1887.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Grobler Treaty",
+   "source_pages": [
+    48,
+    49
+   ],
+   "reference_answer": "Any four: lasting peace and friendship between the Ndebele and the Transvaal; Lobengula recognised as a paramount chief and ally; a permanent Transvaal representative (consul) to live at Lobengula's capital; Lobengula to help the Boers militarily when asked; Lobengula to protect Transvaal citizens in his country; Boer hunters and traders with Transvaal passes allowed to operate in the kingdom; Lobengula to arrest and return fugitives/criminals from the Transvaal.",
+   "rubric": [
+    {
+     "description": "Lasting peace/friendship",
+     "marks": 1
+    },
+    {
+     "description": "Lobengula recognised as paramount chief/ally",
+     "marks": 1
+    },
+    {
+     "description": "Permanent Transvaal representative at Bulawayo",
+     "marks": 1
+    },
+    {
+     "description": "Military assistance to the Boers",
+     "marks": 1
+    },
+    {
+     "description": "Protection of Transvaal citizens",
+     "marks": 1
+    },
+    {
+     "description": "Hunters/traders with passes allowed",
+     "marks": 1
+    },
+    {
+     "description": "Return of fugitives",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "According to many historians, why did Lobengula agree to sign the Rudd Concession with the British in 1888? Give three reasons.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Lobengula's motives",
+   "source_pages": [
+    50,
+    52
+   ],
+   "reference_answer": "Any three: he hoped to gain British protection against the Boers and other neighbours; he wanted to prevent a Boer trek into his lands, which would provoke his young warriors (amajaha) into a war he feared they would lose against European guns; he judged that the British seemed more lenient than the Boers, so siding with them protected his interests; he believed a limited mining concession would keep rival concession seekers out; he was attracted by the payments and rifles offered.",
+   "rubric": [
+    {
+     "description": "British protection against Boers/neighbours",
+     "marks": 1
+    },
+    {
+     "description": "Avoid a war his warriors would lose",
+     "marks": 1
+    },
+    {
+     "description": "British seen as more lenient",
+     "marks": 1
+    },
+    {
+     "description": "Keep rival concession seekers out",
+     "marks": 1
+    },
+    {
+     "description": "Payment and rifles",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain four of Cecil Rhodes's personal beliefs or ambitions that drove him to seek control of Matabeleland and Mashonaland.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Rhodes's motives",
+   "source_pages": [
+    41,
+    51,
+    52
+   ],
+   "reference_answer": "Any four: he believed the English were superior and that British rule benefited everyone (racial/imperial superiority); he dreamed of a British empire from the Cape to Cairo, and Matabeleland lay on this route; he expected a 'second Rand' – gold fields richer than the Witwatersrand – north of the Limpopo; he wanted to make up for the disappointing results of his Gold Fields company on the Rand; he wanted to stop the Boers and other powers from taking the territory; he saw it as a God-given duty to expand the Empire.",
+   "rubric": [
+    {
+     "description": "Belief in English/British superiority",
+     "marks": 1
+    },
+    {
+     "description": "Cape-to-Cairo dream",
+     "marks": 1
+    },
+    {
+     "description": "Hope of a 'second Rand'",
+     "marks": 1
+    },
+    {
+     "description": "Compensate for Gold Fields company disappointment",
+     "marks": 1
+    },
+    {
+     "description": "Block Boers/other powers",
+     "marks": 1
+    },
+    {
+     "description": "Sense of mission to expand the Empire",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Arrange these steps in the colonisation of Zimbabwe in the correct order: the Anglo-Ndebele War; the Moffat Treaty; the Royal Charter; the Rudd Concession; the Pioneer Column reaches Fort Salisbury. Give the year of each.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Steps to colonisation",
+   "source_pages": [
+    53
+   ],
+   "reference_answer": "Moffat Treaty (February 1888); Rudd Concession (October 1888); Royal Charter granted to the BSA Company (October 1889); Pioneer Column reaches Fort Salisbury (September 1890); Anglo-Ndebele War (1893-4).",
+   "rubric": [
+    {
+     "description": "Moffat Treaty 1888 first",
+     "marks": 1
+    },
+    {
+     "description": "Rudd Concession 1888 second",
+     "marks": 1
+    },
+    {
+     "description": "Royal Charter 1889 third",
+     "marks": 1
+    },
+    {
+     "description": "Pioneer Column 1890 fourth",
+     "marks": 1
+    },
+    {
+     "description": "Anglo-Ndebele War 1893-4 last",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State four results of the First Chimurenga of 1896-7 for the African people of Zimbabwe.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga",
+   "subtopic": "Results of the First Chimurenga",
+   "source_pages": [
+    54,
+    56
+   ],
+   "reference_answer": "Any four: Africans lost their sovereignty and independence; forced labour was introduced/increased; heavy taxation was enforced; great loss of lives and property; leaders such as Nehanda and Kaguvi were executed; a money economy was introduced; racially discriminatory laws were passed.",
+   "rubric": [
+    {
+     "description": "Loss of sovereignty",
+     "marks": 1
+    },
+    {
+     "description": "Forced labour",
+     "marks": 1
+    },
+    {
+     "description": "Heavy taxation",
+     "marks": 1
+    },
+    {
+     "description": "Loss of life and property",
+     "marks": 1
+    },
+    {
+     "description": "Execution of leaders",
+     "marks": 1
+    },
+    {
+     "description": "Money economy",
+     "marks": 1
+    },
+    {
+     "description": "Discriminatory legislation",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain four results of the partition of Africa by European powers.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Scramble for Africa",
+   "subtopic": "Results of partition",
+   "source_pages": [
+    57,
+    59
+   ],
+   "reference_answer": "Any four: new boundaries were drawn without regard to African peoples, splitting related families and communities (e.g. between Mozambique and Zimbabwe); colonial powers removed chiefs who resisted and installed loyal ones; chiefs lost traditional duties such as distributing land and judging cases; Africans lost independence; new schools, hospitals, roads and railways were built; Christianity spread; African culture was eroded; resources were exploited for European benefit.",
+   "rubric": [
+    {
+     "description": "Artificial boundaries split communities",
+     "marks": 1
+    },
+    {
+     "description": "Resisting chiefs replaced by loyal ones",
+     "marks": 1
+    },
+    {
+     "description": "Chiefs lost land/court powers",
+     "marks": 1
+    },
+    {
+     "description": "Loss of independence",
+     "marks": 1
+    },
+    {
+     "description": "Schools/hospitals/roads built",
+     "marks": 1
+    },
+    {
+     "description": "Spread of Christianity",
+     "marks": 1
+    },
+    {
+     "description": "Erosion of culture",
+     "marks": 1
+    },
+    {
+     "description": "Exploitation of resources",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Name the three territories that formed the Federation of Rhodesia and Nyasaland, give the years it lasted, and name one mineral each of two territories contributed.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Federation of Rhodesia and Nyasaland",
+   "subtopic": "The Federation",
+   "source_pages": [
+    60,
+    61
+   ],
+   "reference_answer": "Southern Rhodesia (Zimbabwe), Northern Rhodesia (Zambia) and Nyasaland (Malawi); it lasted from 1953 to 1963. Minerals (any two): copper from Northern Rhodesia (Copperbelt); coal from Wankie (Hwange), gold (e.g. Kwekwe), asbestos or chrome (e.g. Zvishavane) from Southern Rhodesia.",
+   "rubric": [
+    {
+     "description": "All three territories",
+     "marks": 1
+    },
+    {
+     "description": "1953-1963",
+     "marks": 1
+    },
+    {
+     "description": "Copper – Northern Rhodesia",
+     "marks": 1
+    },
+    {
+     "description": "A Southern Rhodesian mineral (coal, gold, asbestos, chrome)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"The Federation of Rhodesia and Nyasaland benefited Southern Rhodesia more than its partners.\" Use evidence to explain why this feeling helped to break up the Federation in 1963.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Federation of Rhodesia and Nyasaland",
+   "subtopic": "Collapse of the Federation",
+   "source_pages": [
+    60,
+    61,
+    62
+   ],
+   "reference_answer": "Evidence of Southern Rhodesian advantage: the major projects – Kariba dam and power station, the University College in Salisbury, the federal parliament and many industries (e.g. in Bulawayo) – were located in Southern Rhodesia; Southern Rhodesia had the most seats in the federal parliament; Northern Rhodesian copper revenue helped finance development elsewhere. Other reasons for collapse: African nationalism in Nyasaland and Northern Rhodesia (Hastings Banda, Kenneth Kaunda) opposed white minority rule; the 1959 Nyasaland emergency and detentions increased opposition; Africans had very limited voting rights; Britain eventually allowed the northern territories to leave, and the Federation was dissolved at the end of 1963.",
+   "rubric": [
+    {
+     "description": "Projects concentrated in S. Rhodesia (Kariba, university, parliament)",
+     "marks": 1
+    },
+    {
+     "description": "Unequal representation in federal parliament",
+     "marks": 1
+    },
+    {
+     "description": "Resentment in Nyasaland/N. Rhodesia",
+     "marks": 1
+    },
+    {
+     "description": "Rise of nationalism – Banda/Kaunda",
+     "marks": 1
+    },
+    {
+     "description": "1959 emergency/limited African franchise",
+     "marks": 1
+    },
+    {
+     "description": "Explains link to dissolution in 1963",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain four grievances of black Zimbabweans that led to the Second Chimurenga.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Second Chimurenga",
+   "subtopic": "Causes of the Second Chimurenga",
+   "source_pages": [
+    63,
+    64
+   ],
+   "reference_answer": "Any four: loss of land – laws such as the Land Apportionment Act (1930) and the Native Land Husbandry Act pushed Africans into dry, infertile reserves; economic marginalisation – low wages and poor conditions on mines, farms and factories; racial segregation in shops, hotels, toilets and churches; disenfranchisement – most Africans could not vote; political repression through laws such as the Law and Order (Maintenance) Act and emergency powers, banning parties and protest, which closed peaceful options.",
+   "rubric": [
+    {
+     "description": "Land loss/Land Apportionment Act",
+     "marks": 1
+    },
+    {
+     "description": "Native Land Husbandry Act/reserves",
+     "marks": 1
+    },
+    {
+     "description": "Low wages/economic marginalisation",
+     "marks": 1
+    },
+    {
+     "description": "Racial segregation",
+     "marks": 1
+    },
+    {
+     "description": "No vote (disenfranchisement)",
+     "marks": 1
+    },
+    {
+     "description": "Repressive laws banning political activity",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Which battle in 1966 is often regarded as the start of the armed phase of the Second Chimurenga, and which agreement signed in 1979 led to independence in 1980?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Second Chimurenga",
+   "subtopic": "Key events",
+   "source_pages": [
+    63
+   ],
+   "reference_answer": "The Battle of Chinhoyi (Sinoia), 28 April 1966; the Lancaster House Agreement (December 1979).",
+   "rubric": [
+    {
+     "description": "Battle of Chinhoyi",
+     "marks": 1
+    },
+    {
+     "description": "Lancaster House Agreement",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Joice Mujuru is one of the best-known women of the liberation struggle. Give her nom de guerre and two senior positions she later held in independent Zimbabwe.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Second Chimurenga",
+   "subtopic": "Women in the struggle",
+   "source_pages": [
+    65
+   ],
+   "reference_answer": "Her nom de guerre was Teurai Ropa (Nhongo). Positions (any two): government minister; Vice-President of ZANU-PF; Vice-President of Zimbabwe (2004–2014).",
+   "rubric": [
+    {
+     "description": "Teurai Ropa (Nhongo)",
+     "marks": 1
+    },
+    {
+     "description": "Government minister / Vice-President of ZANU-PF",
+     "marks": 1
+    },
+    {
+     "description": "Vice-President of Zimbabwe 2004-2014",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The Declaration of Rights in Zimbabwe's Constitution contains civil and political rights as well as economic, social and cultural rights. Explain the difference in how these two groups of rights are enforced, with one example of each.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Citizenship and human rights",
+   "subtopic": "Declaration of Rights",
+   "source_pages": [
+    68,
+    69
+   ],
+   "reference_answer": "Civil and political rights (e.g. freedom of expression, assembly, association, the right to vote) are directly enforceable: a person whose right is violated can go to court (e.g. the Constitutional Court) or the Zimbabwe Human Rights Commission for redress. Economic, social and cultural rights (e.g. education, health care, food, water, shelter) depend on available resources, so the State must take reasonable steps to realise them progressively rather than guarantee them immediately.",
+   "rubric": [
+    {
+     "description": "Civil/political rights enforceable in courts",
+     "marks": 1
+    },
+    {
+     "description": "Example of civil/political right",
+     "marks": 1
+    },
+    {
+     "description": "Social/economic rights depend on resources – progressive realisation",
+     "marks": 1
+    },
+    {
+     "description": "Example of social/economic right",
+     "marks": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2658 @@
+{
+ "generated_by": "Claude Opus 5.5 (written in a Claude Code session from Computer-Studies-Notes-Tsambe-Structure-3.pdf, pp. 5-151)",
+ "default_document": "Computer-Studies-Notes-Tsambe-Structure-3.pdf",
+ "note": "Original O Level Computer Studies questions covering hardware, storage, computer applications, internet, binary and logic gates, networks, systems analysis, validation and check digits, software, files, programming/algorithm tracing, interfaces, databases, peripheral control, malware, data communication, security and implications; draft answers need teacher review. Book issues: binary operations are listed as required skills but no notes are given (p.76); the REPEAT...UNTIL rogue-value example (p.129) adds and counts the 999 sentinel; packet reassembly is attributed to IP rather than TCP (p.90); other minor slips (e.g. a 750 MB CD capacity, 'M for Female' coding example, MP3 expansion) were avoided.",
+ "questions": [
+  {
+   "question_text": "A clerk types learners' exam marks into a computer, but several marks are keyed in wrongly, so the printed class rankings are wrong. Name the principle this illustrates and explain what it means.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Introduction to computers",
+   "subtopic": "Data and information",
+   "source_pages": [
+    5
+   ],
+   "reference_answer": "Garbage In, Garbage Out (GIGO): the quality/accuracy of a computer's output depends on the quality/accuracy of the input; wrong data entered produces wrong information.",
+   "rubric": [
+    {
+     "description": "Names GIGO (Garbage In, Garbage Out)",
+     "marks": 1
+    },
+    {
+     "description": "Explains that output accuracy depends on input accuracy / wrong input gives wrong output",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which electronic component was the main switching device in first-generation computers?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Introduction to computers",
+   "subtopic": "Computer generations",
+   "source_pages": [
+    5,
+    6
+   ],
+   "options": {
+    "A": "Transistors",
+    "B": "Integrated circuits",
+    "C": "Valves (vacuum tubes)",
+    "D": "Microprocessors"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — first-generation machines (about 1945-1955) used valves; transistors came in the second generation.",
+   "rubric": []
+  },
+  {
+   "question_text": "Compare second-generation and third-generation computers by stating the main component each used and one improvement the third generation brought.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Introduction to computers",
+   "subtopic": "Computer generations",
+   "source_pages": [
+    6
+   ],
+   "reference_answer": "Second generation (about 1955-1965) used transistors instead of valves. Third generation (about 1965-1980) used integrated circuits (silicon chips that pack many transistors on one wafer). Improvements of the third generation: more processing power, lower cost, smaller size, faster execution of instructions (any one).",
+   "rubric": [
+    {
+     "description": "Second generation: transistors",
+     "marks": 1
+    },
+    {
+     "description": "Third generation: integrated circuits / chips",
+     "marks": 1
+    },
+    {
+     "description": "One valid improvement (power, cost, size, speed)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Many household items such as microwave ovens and washing machines contain embedded computers. Explain what an embedded computer is and give two advantages to the customer of microprocessor-controlled appliances.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Introduction to computers",
+   "subtopic": "Embedded computers",
+   "source_pages": [
+    10,
+    51
+   ],
+   "reference_answer": "An embedded computer is a microprocessor built into non-computer equipment and dedicated to a specific task (it usually has no keyboard, mouse or monitor). Advantages to customers (any two): robust so fewer repair bills; low power consumption; cheaper to buy; faster processing; more versatile/more features; efficient because dedicated to one task.",
+   "rubric": [
+    {
+     "description": "Microprocessor inside a non-computer device",
+     "marks": 1
+    },
+    {
+     "description": "Dedicated to a specific task",
+     "marks": 1
+    },
+    {
+     "description": "First advantage to customer",
+     "marks": 1
+    },
+    {
+     "description": "Second advantage to customer",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which data-entry method is used to read the account and cheque numbers printed along the bottom of bank cheques?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Document readers",
+   "source_pages": [
+    19,
+    35
+   ],
+   "options": {
+    "A": "Optical Mark Recognition (OMR)",
+    "B": "Magnetic Ink Character Recognition (MICR)",
+    "C": "Optical Character Recognition (OCR)",
+    "D": "Barcode reading"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — cheque numbers are printed in magnetic ink and read by MICR.",
+   "rubric": []
+  },
+  {
+   "question_text": "An examinations board marks multiple-choice answer sheets automatically. Name the data-capture method used and give one advantage and one disadvantage of it.",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Document readers",
+   "source_pages": [
+    18
+   ],
+   "reference_answer": "Optical Mark Recognition (OMR). Advantages (any one): fast data entry; accurate and reliable; forms can be completed where the data originates without machines. Disadvantages (any one): forms must be filled in clearly/marks must be dark; papers must be clean and undamaged; forms can be difficult to design; verification of data is difficult.",
+   "rubric": [
+    {
+     "description": "OMR",
+     "marks": 1
+    },
+    {
+     "description": "Valid advantage",
+     "marks": 1
+    },
+    {
+     "description": "Valid disadvantage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Compare a magnetic stripe card with a smart card (chip card) by giving two differences.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Card readers",
+   "source_pages": [
+    14,
+    16,
+    17,
+    31
+   ],
+   "reference_answer": "Any two: a smart card stores data on a microchip whereas a magnetic stripe stores data on magnetic material; a smart card has its own processor and memory and can run simple programs, a magnetic stripe cannot process; a smart card holds much more data (up to about 64 KB) than a stripe (about 64 characters); data on a smart card can be updated; a damaged magnetic stripe loses all its data whereas the chip is more reliable.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. chip vs magnetic material)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. smart card has processor)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A school office needs a printer to print multi-part carbon receipt books (several copies at once). Which type of printer should it buy? Justify your answer and state one drawback of that printer.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Printers",
+   "source_pages": [
+    19,
+    20
+   ],
+   "reference_answer": "A dot matrix (impact) printer, because its print head physically strikes the ribbon against the paper, so the impact transfers through carbon/multi-part stationery; it can also use continuous paper and has low running costs. Drawback (any one): noisy; slow; low-quality/low-resolution print.",
+   "rubric": [
+    {
+     "description": "Dot matrix / impact printer",
+     "marks": 1
+    },
+    {
+     "description": "Justification: impact prints through multi-part stationery",
+     "marks": 1
+    },
+    {
+     "description": "Valid drawback (noise, slow, low quality)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain why an architect producing full-size building plans on A1 paper would use a graph plotter rather than an ordinary printer.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Output devices",
+   "source_pages": [
+    22
+   ],
+   "reference_answer": "A graph plotter produces high-quality, very accurate and precise line drawings on large paper sizes (A3 and bigger), which is needed for scale CAD plans; ordinary printers are limited to small paper sizes and are less precise for drawings.",
+   "rubric": [
+    {
+     "description": "Plotter handles large paper sizes (A3 or bigger)",
+     "marks": 1
+    },
+    {
+     "description": "Plotter gives accurate/precise high-quality drawings",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A processor's data bus is 16 bits wide. How many separate transfers over the data bus are needed to fetch one 64-bit instruction from memory? Show your working.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Buses",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Each transfer carries 16 bits, so 64 / 16 = 4 transfers are needed.",
+   "rubric": [
+    {
+     "description": "Divides instruction length by bus width (64/16)",
+     "marks": 1
+    },
+    {
+     "description": "Answer: 4 transfers",
+     "marks": 1
+    }
+   ],
+   "working": "Bits per transfer = 16. Transfers = 64 / 16 = 4.",
+   "numeric_answer": 4,
+   "unit": "transfers"
+  },
+  {
+   "question_text": "A digital camera memory card has a capacity of 4 GB. Each photograph uses 3.5 MB. Taking 1 GB = 1024 MB, calculate the maximum number of whole photographs the card can hold.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Storage",
+   "subtopic": "Storage capacity",
+   "source_pages": [
+    26
+   ],
+   "reference_answer": "4 GB = 4 x 1024 = 4096 MB. 4096 / 3.5 = 1170.28..., so a maximum of 1170 whole photographs.",
+   "rubric": [
+    {
+     "description": "Converts 4 GB to 4096 MB",
+     "marks": 1
+    },
+    {
+     "description": "Divides by 3.5",
+     "marks": 1
+    },
+    {
+     "description": "Answer 1170 (whole photographs, rounded down)",
+     "marks": 1
+    }
+   ],
+   "working": "4 GB x 1024 = 4096 MB; 4096 / 3.5 = 1170.3; round down to 1170.",
+   "numeric_answer": 1170,
+   "unit": "photographs",
+   "common_misconceptions": [
+    "Rounding up to 1171",
+    "Using 1000 MB per GB without stating it (gives 1142)"
+   ]
+  },
+  {
+   "question_text": "How many bits are in 3 kilobytes, given that 1 kilobyte = 1024 bytes?",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Storage",
+   "subtopic": "Storage capacity",
+   "source_pages": [
+    25,
+    26
+   ],
+   "reference_answer": "3 KB = 3 x 1024 = 3072 bytes; 3072 x 8 = 24 576 bits.",
+   "rubric": [
+    {
+     "description": "3072 bytes",
+     "marks": 1
+    },
+    {
+     "description": "24 576 bits",
+     "marks": 1
+    }
+   ],
+   "working": "3 x 1024 = 3072 bytes; 3072 x 8 bits = 24 576 bits.",
+   "numeric_answer": 24576,
+   "unit": "bits"
+  },
+  {
+   "question_text": "Explain why magnetic tape is suitable for backing up a company's payroll master file but unsuitable for an airline seat-booking system.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Storage",
+   "subtopic": "Magnetic storage",
+   "source_pages": [
+    27,
+    28,
+    120,
+    121
+   ],
+   "reference_answer": "Payroll: every record is processed in order each pay period (high hit rate), so serial/sequential access on tape is efficient; tape is cheap, holds large volumes and lasts a long time, making it good for backups/archives. Airline booking: individual records must be found and updated immediately in any order; tape only supports serial/sequential access, so finding a record far along the tape is very slow and updating is difficult. Direct-access media (hard disk) are needed for real-time booking.",
+   "rubric": [
+    {
+     "description": "Payroll processes all records in sequence (high hit rate) suits sequential access",
+     "marks": 1
+    },
+    {
+     "description": "Tape is cheap / large capacity / good for backup",
+     "marks": 1
+    },
+    {
+     "description": "Booking needs fast access to individual records in any order",
+     "marks": 1
+    },
+    {
+     "description": "Tape access is sequential and slow to search/update, so unsuitable",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A learner wants to keep a copy of her project files on a disc that she can add to and edit many times. Which of CD-ROM, CD-R (write once) and CD-RW should she use? Explain why the other two are unsuitable.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Storage",
+   "subtopic": "Optical storage",
+   "source_pages": [
+    32
+   ],
+   "reference_answer": "CD-RW (rewritable), because data can be written, erased and rewritten many times. CD-ROM is unsuitable because its data is recorded at manufacture and cannot be changed. CD-R (WORM) can be written only once, so files cannot be edited/overwritten later.",
+   "rubric": [
+    {
+     "description": "Chooses CD-RW with reason",
+     "marks": 1
+    },
+    {
+     "description": "CD-ROM cannot be written/changed",
+     "marks": 1
+    },
+    {
+     "description": "CD-R can be written only once",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give two advantages of Computer Aided Learning (CAL) for pupils.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Education",
+   "source_pages": [
+    34,
+    35
+   ],
+   "reference_answer": "Any two: pupils learn at their own pace; sections not understood can be repeated without the computer losing patience; material is presented consistently; fewer teachers needed; immediate feedback from questions.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. own pace)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. repeat sections)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A school has some partially sighted learners. Suggest three ways computer hardware or software could be adapted to help them learn.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Education",
+   "source_pages": [
+    35
+   ],
+   "reference_answer": "Any three: speech output/speech synthesiser (screen readers); voice input/speech recognition; large font sizes on screen; Braille keyboards or Braille printers; bright, high-contrast colours; scanners with software that reads text aloud; touch screens.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. speech output)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. voice input)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. large fonts)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Describe what happens, from the customer's point of view and inside the system, when a customer withdraws cash at an ATM. Include what happens if the PIN is entered wrongly three times.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Banking",
+   "source_pages": [
+    35
+   ],
+   "reference_answer": "The customer inserts the debit card; the ATM reads the card details and asks for the PIN. The PIN is checked/validated against the account; if correct the customer chooses a service (e.g. withdrawal) and amount; the system checks the balance, dispenses cash, updates the account and may print a receipt/return the card. If the wrong PIN is entered three times in a row, the ATM retains the card (does not eject it) and gives no service, assuming the user is not the owner.",
+   "rubric": [
+    {
+     "description": "Card inserted and PIN requested",
+     "marks": 1
+    },
+    {
+     "description": "PIN validated; service/amount selected",
+     "marks": 1
+    },
+    {
+     "description": "Balance checked, cash dispensed, account updated",
+     "marks": 1
+    },
+    {
+     "description": "Three wrong PINs: card retained, no service",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Discuss the advantages and disadvantages to customers of internet (home) banking.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Banking",
+   "source_pages": [
+    36,
+    37
+   ],
+   "reference_answer": "Advantages (up to 3): no time or money wasted travelling to the bank; transactions can be done 24 hours a day even when banks are closed; no queues; less embarrassment, e.g. applying for loans; can check balances, pay bills, transfer money, order cheque books from home. Disadvantages (up to 3): risk of hackers/fraud stealing details or money; need a computer and internet access which not everyone can afford; cannot withdraw or deposit cash; less personal contact/socialisation; more expensive phone/data bills; lack of exercise.",
+   "rubric": [
+    {
+     "description": "Advantage 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 3 explained",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 3 explained",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give three features of CAD software that help an engineer design a bridge.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "CAD and CAM",
+   "source_pages": [
+    37,
+    38
+   ],
+   "reference_answer": "Any three: zoom, rotate and scale drawings; 2-D and 3-D modelling; library of shapes/parts/templates; ability to test/simulate the design (e.g. strength) without building a prototype; calculate costs or mass of the finished object; add labels and text; link to CAM; import/export to other packages.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. zoom/rotate/scale)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. 2-D and 3-D modelling)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. library of parts)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A robot sprays paint onto car bodies on a production line. Describe two problems the robot might meet and how sensors could solve each.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Robotics",
+   "source_pages": [
+    41
+   ],
+   "reference_answer": "Any two problem/solution pairs: robot runs out of paint - sensor in the paint reservoir signals low paint level; an object blocks the robot's path - sensor detects the obstruction and stops the robot; the car body is not in the correct position - sensors check position before spraying; no car body is present - sensor detects whether the item is present before spraying.",
+   "rubric": [
+    {
+     "description": "Problem 1",
+     "marks": 1
+    },
+    {
+     "description": "Sensor solution 1",
+     "marks": 1
+    },
+    {
+     "description": "Problem 2",
+     "marks": 1
+    },
+    {
+     "description": "Sensor solution 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State three advantages and one disadvantage of using robots in car manufacturing.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Robotics",
+   "source_pages": [
+    41,
+    42
+   ],
+   "reference_answer": "Advantages (any three): consistent high-quality work; can work 24 hours without breaks; higher production volumes; reduced labour costs; can work in dangerous conditions (e.g. paint fumes); accurate; removes boring repetitive tasks from humans. Disadvantage (any one): unemployment; de-skilling; expensive to set up and run (electricity); cannot cope with unusual situations, e.g. a missing door.",
+   "rubric": [
+    {
+     "description": "Advantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 2",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 3",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Name and describe the role of three components of an expert system used for diagnosing illnesses.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Expert systems",
+   "source_pages": [
+    42
+   ],
+   "reference_answer": "Knowledge base - stores facts about the field, e.g. diseases, symptoms and treatments. Inference engine - applies reasoning to the knowledge base (using the rules) to reach a conclusion from the user's answers. Rule base - holds the IF...THEN rules used by the inference engine. User interface - allows the user to enter symptoms/answer questions and see results. Explanation facility - explains how the conclusion was reached. (Any three.)",
+   "rubric": [
+    {
+     "description": "Component 1 named",
+     "marks": 1
+    },
+    {
+     "description": "Component 1 role",
+     "marks": 1
+    },
+    {
+     "description": "Component 2 named",
+     "marks": 1
+    },
+    {
+     "description": "Component 2 role",
+     "marks": 1
+    },
+    {
+     "description": "Component 3 named",
+     "marks": 1
+    },
+    {
+     "description": "Component 3 role",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A data logger records the temperature of a river every 30 seconds for 2 hours. (a) Calculate how many readings are taken (do not count a reading at time zero). (b) State the difference between the logging interval and the logging period, using this example.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Data logging",
+   "source_pages": [
+    44,
+    45
+   ],
+   "reference_answer": "(a) 2 hours = 7200 seconds; 7200 / 30 = 240 readings (241 if a reading at time zero is counted). (b) The logging interval is the time between readings (30 seconds); the logging period is the total time over which readings are taken (2 hours).",
+   "rubric": [
+    {
+     "description": "Converts 2 hours to 7200 s",
+     "marks": 1
+    },
+    {
+     "description": "240 readings",
+     "marks": 1
+    },
+    {
+     "description": "Interval = time between readings (30 s)",
+     "marks": 1
+    },
+    {
+     "description": "Period = total logging time (2 h)",
+     "marks": 1
+    }
+   ],
+   "working": "2 h x 3600 s = 7200 s; 7200 / 30 = 240.",
+   "numeric_answer": 240,
+   "unit": "readings",
+   "acceptable_alternatives": [
+    "241 readings if a reading is also taken at the start (time zero)"
+   ]
+  },
+  {
+   "question_text": "Give three benefits of using computerised data logging instead of a person taking readings by hand in a science experiment.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Data logging",
+   "source_pages": [
+    45,
+    46
+   ],
+   "reference_answer": "Any three: faster; more accurate; can take readings very frequently or for events that happen too quickly; can record over very long periods/24 hours without tiring; can work in remote or dangerous places; data can be processed and graphed immediately; data can be stored and exported to other software.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. more accurate)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. very frequent/fast readings)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. works 24 hours/long periods)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Name a suitable sensor for each task: (a) detecting an intruder's body heat, (b) measuring the acidity of soil, (c) detecting that a fridge door has been opened.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Sensors",
+   "source_pages": [
+    44
+   ],
+   "reference_answer": "(a) Infra-red sensor. (b) pH sensor. (c) Push switch (or proximity/contact switch).",
+   "rubric": [
+    {
+     "description": "Infra-red",
+     "marks": 1
+    },
+    {
+     "description": "pH",
+     "marks": 1
+    },
+    {
+     "description": "Push/contact switch (accept proximity)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A greenhouse must be kept between 20 °C and 28 °C. Describe how a computer control system keeps the temperature within this range, naming the hardware involved.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Control systems",
+   "source_pages": [
+    48,
+    49,
+    50
+   ],
+   "reference_answer": "A temperature sensor continuously measures the temperature (analogue); an ADC converts the reading to digital; the microprocessor compares it with the stored limits 20 °C and 28 °C. If below 20 °C it sends signals to switch the heater on and close the windows; if above 28 °C it switches the heater off and opens windows/switches on a fan; if within range no action is taken. Signals pass through a DAC/interface to actuators (motors) that operate windows and heaters. The process repeats continuously, with the output affecting the next input (feedback).",
+   "rubric": [
+    {
+     "description": "Temperature sensor + ADC",
+     "marks": 1
+    },
+    {
+     "description": "Comparison with stored pre-set limits",
+     "marks": 1
+    },
+    {
+     "description": "Too cold: heater on / windows closed",
+     "marks": 1
+    },
+    {
+     "description": "Too hot: heater off / windows opened or fan on",
+     "marks": 1
+    },
+    {
+     "description": "Actuators/DAC used to operate devices",
+     "marks": 1
+    },
+    {
+     "description": "Continuous loop / feedback",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A city council wants to use a computer simulation to improve the timing of traffic lights at two busy junctions. Describe what data should be collected and three scenarios that could be tried out in the simulation.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Computer applications",
+   "subtopic": "Modelling and simulation",
+   "source_pages": [
+    55,
+    56
+   ],
+   "reference_answer": "Data (up to 3, collected by sensors/cameras over a long period): number of vehicles passing in each direction at different times of day; whether it is a weekday, weekend or holiday; how many cars build up before lights change; time taken to clear a junction; pedestrian crossing use; time for slow/large vehicles to pass. Scenarios (3): vary light timings and see the effect on flow; increase or decrease traffic volumes; simulate an accident or fault; allow for emergency vehicles; add pedestrian crossings.",
+   "rubric": [
+    {
+     "description": "Data item 1",
+     "marks": 1
+    },
+    {
+     "description": "Data item 2",
+     "marks": 1
+    },
+    {
+     "description": "Data item 3",
+     "marks": 1
+    },
+    {
+     "description": "Scenario 1",
+     "marks": 1
+    },
+    {
+     "description": "Scenario 2",
+     "marks": 1
+    },
+    {
+     "description": "Scenario 3",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "List the hardware and software a home needs to connect a computer to the internet.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Requirements",
+   "source_pages": [
+    61,
+    62
+   ],
+   "reference_answer": "Hardware (any two): modem/router; communication link such as a telephone line, cable or satellite; network card. Software (any two): communication software/protocols such as TCP/IP; a web browser; operating system with networking. Also an account with an Internet Service Provider.",
+   "rubric": [
+    {
+     "description": "Hardware item 1",
+     "marks": 1
+    },
+    {
+     "description": "Hardware item 2",
+     "marks": 1
+    },
+    {
+     "description": "Software item 1",
+     "marks": 1
+    },
+    {
+     "description": "Software item 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A pupil searching for 'computer studies' notes gets millions of irrelevant results. Explain how she can make her search more efficient.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Searching",
+   "source_pages": [
+    62
+   ],
+   "reference_answer": "Use more specific keywords and combine them with search operators such as AND/+ (e.g. ZIMSEC + computer studies + notes) or OR, so that only pages containing all the required terms are returned, reducing irrelevant hits.",
+   "rubric": [
+    {
+     "description": "Use specific/more keywords",
+     "marks": 1
+    },
+    {
+     "description": "Use AND (+)/OR operators to narrow the search",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A card issuer protects online purchases by asking for selected characters of a password. If the password is SECURE91, which characters must the user type when asked for the 1st, 4th and 7th characters? Explain why this improves security.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Internet security",
+   "source_pages": [
+    64
+   ],
+   "reference_answer": "Characters: 1st = S, 4th = U, 7th = 9. Because only some characters are typed (different ones each time), someone who records the keystrokes or sees one transaction does not learn the whole password.",
+   "rubric": [
+    {
+     "description": "S",
+     "marks": 1
+    },
+    {
+     "description": "U and 9",
+     "marks": 1
+    },
+    {
+     "description": "Explanation: whole password never entered/captured",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A company with offices in Harare and Bulawayo is considering video conferencing instead of monthly face-to-face meetings. Evaluate this proposal by giving three advantages and two disadvantages.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Video conferencing",
+   "source_pages": [
+    66,
+    67
+   ],
+   "reference_answer": "Advantages (any three): saves travel costs, hotel and meal costs; saves travelling time; safer (no road accidents); meetings can be called at short notice; delegates stay in their offices; less pollution. Disadvantages (any two): expensive hardware/software and high-bandwidth links; poor video/sound quality or breaks in transmission; power cuts can stop the meeting; lack of personal contact/eye contact; confidential original documents cannot be inspected.",
+   "rubric": [
+    {
+     "description": "Advantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 2",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 3",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give two benefits and two drawbacks of teleworking (working from home using networked computers) for the employee.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Teleworking",
+   "source_pages": [
+    68,
+    69
+   ],
+   "reference_answer": "Benefits (any two): no travel time or travel costs; quiet environment to concentrate; flexible; people with disabilities can work. Drawbacks (any two): feel isolated from colleagues; difficult to separate work from home duties; harder to work in teams; less contact with the organisation's goals.",
+   "rubric": [
+    {
+     "description": "Benefit 1",
+     "marks": 1
+    },
+    {
+     "description": "Benefit 2",
+     "marks": 1
+    },
+    {
+     "description": "Drawback 1",
+     "marks": 1
+    },
+    {
+     "description": "Drawback 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Using the figures of 11 000 kbps for broadband and 60 kbps for dial-up, calculate how long each would take to download a 33 000 kilobit file, ignoring delays.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "The Internet",
+   "subtopic": "Broadband",
+   "source_pages": [
+    73
+   ],
+   "reference_answer": "Broadband: 33 000 / 11 000 = 3 seconds. Dial-up: 33 000 / 60 = 550 seconds (about 9 minutes 10 seconds).",
+   "rubric": [
+    {
+     "description": "Uses time = size / rate",
+     "marks": 1
+    },
+    {
+     "description": "Broadband 3 s",
+     "marks": 1
+    },
+    {
+     "description": "Dial-up 550 s",
+     "marks": 1
+    }
+   ],
+   "working": "t = 33 000 kb / 11 000 kbps = 3 s; t = 33 000 kb / 60 kbps = 550 s.",
+   "numeric_answer": 550,
+   "unit": "seconds (dial-up); 3 seconds broadband"
+  },
+  {
+   "question_text": "Give two advantages and two disadvantages of using a wireless (WiFi) network in a school instead of cables.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Networks",
+   "subtopic": "Wireless technology",
+   "source_pages": [
+    72,
+    73
+   ],
+   "reference_answer": "Advantages (any two): no cables so cheaper/easier to install; portable devices can connect anywhere within range; easy to add new devices. Disadvantages (any two): security risk as anyone in range may try to access it; signals can be weak, blocked or suffer interference; limited range; slower transfer rates than cable.",
+   "rubric": [
+    {
+     "description": "Advantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Advantage 2",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 1",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Convert the denary number 157 into an 8-bit binary number. Show your working.",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Binary operations",
+   "subtopic": "Denary to binary",
+   "source_pages": [
+    76
+   ],
+   "reference_answer": "157 = 128 + 16 + 8 + 4 + 1, so the binary number is 10011101.",
+   "rubric": [
+    {
+     "description": "Correct method (place values or repeated division by 2)",
+     "marks": 1
+    },
+    {
+     "description": "10011101",
+     "marks": 1
+    }
+   ],
+   "working": "157-128=29; 29-16=13; 13-8=5; 5-4=1; 1-1=0. Bits for 128,64,32,16,8,4,2,1 = 1 0 0 1 1 1 0 1.",
+   "numeric_answer": "10011101",
+   "unit": "binary",
+   "uncertain": true,
+   "uncertainty_reason": "The notes list binary conversion as a required skill but give no worked method; the answer uses the standard method."
+  },
+  {
+   "question_text": "Convert the 8-bit binary number 01101011 into denary.",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Binary operations",
+   "subtopic": "Binary to denary",
+   "source_pages": [
+    76
+   ],
+   "reference_answer": "64 + 32 + 8 + 2 + 1 = 107.",
+   "rubric": [
+    {
+     "description": "Correct place values identified",
+     "marks": 1
+    },
+    {
+     "description": "107",
+     "marks": 1
+    }
+   ],
+   "working": "Place values 128 64 32 16 8 4 2 1 with bits 0 1 1 0 1 0 1 1: 64+32+8+2+1 = 107.",
+   "numeric_answer": 107,
+   "unit": "denary",
+   "uncertain": true,
+   "uncertainty_reason": "The notes list this skill but give no worked method; standard method used."
+  },
+  {
+   "question_text": "Add the binary numbers 01011011 and 00110110. Give the answer as an 8-bit binary number and check it by converting to denary.",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Binary operations",
+   "subtopic": "Binary addition",
+   "source_pages": [
+    76
+   ],
+   "reference_answer": "01011011 + 00110110 = 10010001. Check: 91 + 54 = 145, and 10010001 = 128 + 16 + 1 = 145.",
+   "rubric": [
+    {
+     "description": "Correct carries in binary addition",
+     "marks": 1
+    },
+    {
+     "description": "10010001",
+     "marks": 1
+    },
+    {
+     "description": "Denary check 91 + 54 = 145",
+     "marks": 1
+    }
+   ],
+   "working": "Column addition from the right with carries: 1+0=1; 1+1=0 c1; 0+1+1=0 c1; 1+0+1=0 c1; 1+1+1=1 c1; 0+1+1=0 c1; 1+0+1=0 c1; 0+0+1=1 -> 10010001.",
+   "numeric_answer": "10010001",
+   "unit": "binary",
+   "uncertain": true,
+   "uncertainty_reason": "The notes list binary addition as a required skill but give no worked method; standard method used."
+  },
+  {
+   "question_text": "Subtract 00101101 from 01110110 in binary. Give an 8-bit answer and verify it in denary.",
+   "question_type": "calculation",
+   "difficulty": "hard",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Binary operations",
+   "subtopic": "Binary subtraction",
+   "source_pages": [
+    77
+   ],
+   "reference_answer": "01110110 - 00101101 = 01001001. Check: 118 - 45 = 73 and 01001001 = 64 + 8 + 1 = 73.",
+   "rubric": [
+    {
+     "description": "Correct borrowing method",
+     "marks": 1
+    },
+    {
+     "description": "01001001",
+     "marks": 1
+    },
+    {
+     "description": "Denary check 118 - 45 = 73",
+     "marks": 1
+    }
+   ],
+   "working": "118 - 45 = 73; 73 = 64 + 8 + 1 = 01001001. Column subtraction with borrows gives the same result.",
+   "numeric_answer": "01001001",
+   "unit": "binary",
+   "uncertain": true,
+   "uncertainty_reason": "The notes list binary subtraction as a required skill but give no worked method; standard method used."
+  },
+  {
+   "question_text": "Complete a truth table for a NAND gate with inputs A and B, and explain how it relates to an AND gate.",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Logic gates",
+   "subtopic": "NAND gate",
+   "source_pages": [
+    79,
+    80
+   ],
+   "reference_answer": "A B X: 0 0 1; 0 1 1; 1 0 1; 1 1 0. A NAND gate is an AND gate followed by NOT: the output is the inverse of AND, so it is 0 only when both inputs are 1.",
+   "rubric": [
+    {
+     "description": "Rows 00, 01, 10 give 1",
+     "marks": 1
+    },
+    {
+     "description": "Row 11 gives 0",
+     "marks": 1
+    },
+    {
+     "description": "NAND = NOT (A AND B)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "How many rows (not counting the heading) are needed in a truth table for a logic circuit with four inputs?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Logic gates",
+   "subtopic": "Truth tables",
+   "source_pages": [
+    77
+   ],
+   "options": {
+    "A": "4",
+    "B": "8",
+    "C": "16",
+    "D": "32"
+   },
+   "correct_option": "C",
+   "reference_answer": "C — rows = 2 to the power n = 2^4 = 16.",
+   "rubric": []
+  },
+  {
+   "question_text": "Write the Boolean expression for X = (A AND B) OR (NOT A AND C) and complete its truth table for all combinations of A, B and C.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Logic gates",
+   "subtopic": "Logic circuits and truth tables",
+   "source_pages": [
+    80,
+    81,
+    82
+   ],
+   "reference_answer": "X = A.B + A'.C. Truth table (A B C : X): 000:0, 001:1, 010:0, 011:1, 100:0, 101:0, 110:1, 111:1.",
+   "rubric": [
+    {
+     "description": "Expression written correctly",
+     "marks": 1
+    },
+    {
+     "description": "Rows with A=0 correct (X = C): 0,1,0,1",
+     "marks": 2
+    },
+    {
+     "description": "Rows with A=1 correct (X = B): 0,0,1,1",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "question_text": "A garden irrigation pump (P = 1) must switch on when the soil is dry (M = 0) and it is not raining (R = 0), or whenever the manual override switch is on (O = 1). (a) Write a logic statement for P. (b) For how many of the 8 input combinations is the pump on? (c) State P when M = 1, R = 0 and O = 0.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Logic gates",
+   "subtopic": "Logic problems",
+   "source_pages": [
+    81,
+    82
+   ],
+   "reference_answer": "(a) P = 1 if (M = NOT 1 AND R = NOT 1) OR O = 1, i.e. P = (NOT M AND NOT R) OR O. (b) Pump on for M,R,O = 000, 001, 011, 101, 111: 5 combinations. (c) M = 1, R = 0, O = 0 gives (0 AND 1) OR 0 = 0, so the pump is off.",
+   "rubric": [
+    {
+     "description": "Correct use of NOT M AND NOT R",
+     "marks": 1
+    },
+    {
+     "description": "Combined with OR O",
+     "marks": 1
+    },
+    {
+     "description": "Counts 5 combinations",
+     "marks": 2
+    },
+    {
+     "description": "P = 0 for M=1,R=0,O=0",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A small office has six computers and one printer that are not connected. Give three advantages of networking them.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Networks",
+   "subtopic": "Advantages of networks",
+   "source_pages": [
+    84
+   ],
+   "reference_answer": "Any three: the printer (and other peripherals) can be shared; files and data can be shared; messages/emails sent between users; software can be bought as a cheaper network licence; data stored centrally and easier to back up; access to files can be controlled.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. share printer)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. share files)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. messaging)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Compare a LAN and a WAN in terms of geographical area and the hardware used to connect them.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Networks",
+   "subtopic": "Types of networks",
+   "source_pages": [
+    85,
+    86
+   ],
+   "reference_answer": "LAN: covers a small area such as one room, building or site, usually owned by one organisation; uses network cables, hub/switch, network cards (or wireless). WAN: covers a large area such as a district, country or the world (the internet is a WAN); uses modems/routers and long-distance communication links such as telephone lines and satellites.",
+   "rubric": [
+    {
+     "description": "LAN small area",
+     "marks": 1
+    },
+    {
+     "description": "LAN hardware: cables/hub/switch/NIC",
+     "marks": 1
+    },
+    {
+     "description": "WAN large area",
+     "marks": 1
+    },
+    {
+     "description": "WAN hardware: modem/telephone/satellite links",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State the purpose of each protocol: (a) HTTP, (b) FTP, (c) VoIP.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Networks",
+   "subtopic": "Protocols",
+   "source_pages": [
+    90
+   ],
+   "reference_answer": "(a) HTTP: rules for requesting and transferring web pages between web servers and browsers. (b) FTP: transferring files between computers, e.g. downloading software. (c) VoIP: making voice telephone calls over the internet (e.g. Skype).",
+   "rubric": [
+    {
+     "description": "HTTP",
+     "marks": 1
+    },
+    {
+     "description": "FTP",
+     "marks": 1
+    },
+    {
+     "description": "VoIP",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give three factors that might cause a company to start a systems analysis of its current system.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Systems analysis and design",
+   "subtopic": "Initiation",
+   "source_pages": [
+    91
+   ],
+   "reference_answer": "Any three: users are dissatisfied with the current system; directives from top management/new objectives; need for improved efficiency because of errors; changes in technology; new government laws or policies.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. user dissatisfaction)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. management directives)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. errors/inefficiency)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A systems analyst must collect information about a manual library system used by 2000 students and 5 librarians. Recommend a suitable fact-finding method for each group, with a reason.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Systems analysis and design",
+   "subtopic": "Fact finding",
+   "source_pages": [
+    92,
+    93,
+    94
+   ],
+   "reference_answer": "Students: questionnaires - suitable for collecting information from a large number of people quickly and cheaply; they can answer anonymously at their own pace. Librarians: interviews (or observation) - a small group, so the analyst can ask follow-up questions, get detailed first-hand information and clarify points (observation shows how the system really works).",
+   "rubric": [
+    {
+     "description": "Questionnaire for students",
+     "marks": 1
+    },
+    {
+     "description": "Reason: large number/cheap/anonymous",
+     "marks": 1
+    },
+    {
+     "description": "Interview/observation for librarians",
+     "marks": 1
+    },
+    {
+     "description": "Reason: small group/probing/first-hand",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe three areas that are considered in a feasibility study.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Systems analysis and design",
+   "subtopic": "Feasibility study",
+   "source_pages": [
+    94,
+    95
+   ],
+   "reference_answer": "Any three, each described: economic feasibility - do the benefits outweigh the costs (cost-benefit analysis)? Technical feasibility - can the hardware, software and skilled staff be obtained to build and run it? Social feasibility - will society/users accept it? Legal feasibility - does it comply with laws such as data protection? Operational feasibility - does it fit current work practices and the business environment?",
+   "rubric": [
+    {
+     "description": "Area 1 named",
+     "marks": 1
+    },
+    {
+     "description": "Area 1 described",
+     "marks": 1
+    },
+    {
+     "description": "Area 2 named",
+     "marks": 1
+    },
+    {
+     "description": "Area 2 described",
+     "marks": 1
+    },
+    {
+     "description": "Area 3 named",
+     "marks": 1
+    },
+    {
+     "description": "Area 3 described",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A program accepts examination percentages from 0 to 100. Give an example of normal, extreme (boundary) and abnormal test data, and state the expected outcome for each.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Test data",
+   "source_pages": [
+    97,
+    133
+   ],
+   "reference_answer": "Normal: e.g. 56 - accepted and processed. Extreme/boundary: 0 or 100 - accepted. Abnormal: e.g. -5, 105 or 'abc' - rejected with an error message.",
+   "rubric": [
+    {
+     "description": "Normal example",
+     "marks": 1
+    },
+    {
+     "description": "Normal: accepted",
+     "marks": 1
+    },
+    {
+     "description": "Extreme example 0 or 100",
+     "marks": 1
+    },
+    {
+     "description": "Extreme: accepted",
+     "marks": 1
+    },
+    {
+     "description": "Abnormal example outside 0-100",
+     "marks": 1
+    },
+    {
+     "description": "Abnormal: rejected with error message",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A hospital is replacing its patient record system. Evaluate the parallel running and direct changeover methods for this situation and recommend one.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Systems analysis and design",
+   "subtopic": "Changeover methods",
+   "source_pages": [
+    98,
+    99
+   ],
+   "reference_answer": "Parallel running: old and new systems run together until the new one is proven. Advantages: results can be compared; if the new system fails the old one is still available, so patient data is not lost. Disadvantages: expensive and demanding on staff (duplicate work). Direct changeover: old system stopped and new one used immediately. Advantages: cheapest and fastest, no duplicated work. Disadvantage: if the new system fails there is nothing to fall back on, which is risky for patient records. Recommendation: parallel (or phased/pilot) running, because patient records are critical and failure could endanger patients; the extra cost is justified.",
+   "rubric": [
+    {
+     "description": "Describes parallel running",
+     "marks": 1
+    },
+    {
+     "description": "Parallel advantage(s) in this context",
+     "marks": 1
+    },
+    {
+     "description": "Parallel disadvantage",
+     "marks": 1
+    },
+    {
+     "description": "Describes direct changeover",
+     "marks": 1
+    },
+    {
+     "description": "Direct changeover risk/benefit",
+     "marks": 1
+    },
+    {
+     "description": "Justified recommendation",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A student registration form contains: date of birth (dd/mm/yyyy), a 6-digit student number, a test mark from 0 to 100, and a surname that must not be left blank. Name a suitable validation check for each field.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data capture and validation",
+   "subtopic": "Validation checks",
+   "source_pages": [
+    103
+   ],
+   "reference_answer": "Date of birth: format check (or range check on age). Student number: length check (exactly 6 digits) or type check. Test mark: range check (0-100). Surname: presence check.",
+   "rubric": [
+    {
+     "description": "Format check for date",
+     "marks": 1
+    },
+    {
+     "description": "Length (or type) check for student number",
+     "marks": 1
+    },
+    {
+     "description": "Range check for mark",
+     "marks": 1
+    },
+    {
+     "description": "Presence check for surname",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain what a consistency (cross-field) check is, using an example with the fields Title and Sex.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data capture and validation",
+   "subtopic": "Validation checks",
+   "source_pages": [
+    103
+   ],
+   "reference_answer": "A consistency check compares two related fields to ensure they agree. For example, if Title is 'Mr', Sex must be 'M'/Male; a record with Title 'Mr' and Sex 'Female' would be rejected.",
+   "rubric": [
+    {
+     "description": "Checks related fields agree",
+     "marks": 1
+    },
+    {
+     "description": "Correct Title/Sex example",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Using the modulus 11 method (weights starting at 2 on the rightmost digit and increasing to the left; check digit = 11 minus the remainder), calculate the check digit for the code 4732915.",
+   "question_type": "calculation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data capture and validation",
+   "subtopic": "Check digits",
+   "source_pages": [
+    104
+   ],
+   "reference_answer": "Weights from the right: 5x2, 1x3, 9x4, 2x5, 3x6, 7x7, 4x8 = 10 + 3 + 36 + 10 + 18 + 49 + 32 = 158. 158 / 11 = 14 remainder 4. Check digit = 11 - 4 = 7, so the full code is 47329157.",
+   "rubric": [
+    {
+     "description": "Correct weights applied",
+     "marks": 1
+    },
+    {
+     "description": "Total 158",
+     "marks": 1
+    },
+    {
+     "description": "Remainder 4",
+     "marks": 1
+    },
+    {
+     "description": "Check digit 7",
+     "marks": 1
+    }
+   ],
+   "working": "(4x8)+(7x7)+(3x6)+(2x5)+(9x4)+(1x3)+(5x2) = 32+49+18+10+36+3+10 = 158; 158 mod 11 = 4; 11-4 = 7.",
+   "numeric_answer": 7,
+   "unit": "check digit"
+  },
+  {
+   "question_text": "Data is sent using even parity. The 7-bit code for the letter A is 1000001. (a) What parity bit is added on the left? (b) A byte is received as 10110101 under even parity. Has an error been detected? Explain.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data communication",
+   "subtopic": "Parity checking",
+   "source_pages": [
+    146
+   ],
+   "reference_answer": "(a) 1000001 has two 1s, already even, so the parity bit is 0, giving 01000001. (b) 10110101 contains five 1s, which is odd; under even parity the count should be even, so an error has been detected.",
+   "rubric": [
+    {
+     "description": "Parity bit 0",
+     "marks": 1
+    },
+    {
+     "description": "Byte 01000001",
+     "marks": 1
+    },
+    {
+     "description": "Counts five 1s",
+     "marks": 1
+    },
+    {
+     "description": "Odd count, so error detected",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain the difference between a control total and a hash total, giving an example of each.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data communication",
+   "subtopic": "Checksums",
+   "source_pages": [
+    146
+   ],
+   "reference_answer": "A control total is a meaningful total of a field across a batch, e.g. the total value of invoices or prices, which also has a real-world use. A hash total is a total of a field that has no meaning, e.g. the sum of all student numbers or product serial numbers, used only to check that no records have been lost or altered in transmission/processing.",
+   "rubric": [
+    {
+     "description": "Control total: meaningful total",
+     "marks": 1
+    },
+    {
+     "description": "Control total example",
+     "marks": 1
+    },
+    {
+     "description": "Hash total: meaningless total used only for checking",
+     "marks": 1
+    },
+    {
+     "description": "Hash total example",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State four functions of an operating system.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Operating systems",
+   "source_pages": [
+    106
+   ],
+   "reference_answer": "Any four: memory management; file management; managing input/output devices and peripherals; handling interrupts; scheduling tasks; loading and running programs; providing a user interface; security/user accounts and logins; error handling and reporting; spooling; booting and shutting down.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. memory management)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. file management)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. device/I-O management)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. interrupt handling)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain why a microwave oven's embedded processor does not need a full operating system, whereas a desktop computer does.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Operating systems",
+   "source_pages": [
+    107
+   ],
+   "reference_answer": "The microwave's processor performs one fixed task with very few devices to manage, so there is no need to manage multiple programs, users, files or peripherals; a desktop runs many programs and devices that must be managed by an OS. Leaving out an OS also keeps the appliance cheap.",
+   "rubric": [
+    {
+     "description": "Appliance has a single dedicated task/few devices",
+     "marks": 1
+    },
+    {
+     "description": "Desktop must manage many programs/devices/users (or cost reason)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A water utility prints customer bills once a month. Explain why batch processing is suitable and describe the inputs and outputs of the billing run.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Batch processing",
+   "source_pages": [
+    108,
+    109
+   ],
+   "reference_answer": "Suitability: large volume of similar records processed together; no need for an immediate response; can run at night when the computer is less busy without human supervision; cheap to run. Inputs: customer details (name, address, account number), previous and new meter readings, charge rate. Outputs: printed bills showing units used and amount due; updated customer master file.",
+   "rubric": [
+    {
+     "description": "Large volumes / no immediate response needed",
+     "marks": 1
+    },
+    {
+     "description": "Run off-peak/unattended or cheap",
+     "marks": 1
+    },
+    {
+     "description": "Input: customer details",
+     "marks": 1
+    },
+    {
+     "description": "Input: meter readings/charges",
+     "marks": 1
+    },
+    {
+     "description": "Output: bills and updated master file",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give three examples of utility programs and state what each does.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Utility programs",
+   "source_pages": [
+    109
+   ],
+   "reference_answer": "Any three: antivirus - detects and removes viruses; sort utility - arranges records in order of a key; debugger - helps find and correct program errors; editor - changes data/text held in the computer; dump utility - copies memory contents to storage/output; file maintenance utility - reorganises/updates files; system status utility - reports on memory, files and users.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. antivirus)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. sort)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. debugger)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A bank needs software to handle its unique loan products. Compare buying off-the-shelf software with having tailor-made (bespoke) software written, and recommend one.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Methods of acquiring software",
+   "source_pages": [
+    110,
+    111
+   ],
+   "reference_answer": "Off-the-shelf: cheaper because development cost is shared; available immediately; well tested; documentation, training and support widely available; but may not meet the bank's specific needs, may include unwanted features, cannot be modified and may not fit existing systems. Tailor-made: designed exactly for the bank's needs, contains only required features, can be integrated with existing software and modified later, developers can train staff; but expensive, takes long to develop, may contain bugs and the bank depends on the developer. Recommendation: tailor-made, because the loan products are unique and off-the-shelf software is unlikely to fit (accept well-argued alternative).",
+   "rubric": [
+    {
+     "description": "Off-the-shelf advantages",
+     "marks": 1
+    },
+    {
+     "description": "Off-the-shelf disadvantages",
+     "marks": 1
+    },
+    {
+     "description": "Tailor-made advantages",
+     "marks": 1
+    },
+    {
+     "description": "Tailor-made disadvantages",
+     "marks": 1
+    },
+    {
+     "description": "Applies to bank's unique needs",
+     "marks": 1
+    },
+    {
+     "description": "Justified recommendation",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Compare centralised and distributed processing for a chain of supermarkets by giving one advantage of each.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Software",
+   "subtopic": "Types of processing systems",
+   "source_pages": [
+    118
+   ],
+   "reference_answer": "Centralised (any one): compatible hardware/software throughout; easier training and control of software licences; easier data exchange; better maintenance deals. Distributed (any one): branches meet local needs and feel more involved; a failure at one site does not stop all processing; reduced cost of moving data.",
+   "rubric": [
+    {
+     "description": "Centralised advantage",
+     "marks": 1
+    },
+    {
+     "description": "Distributed advantage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A school stores student records as fixed-length records: student number 6 characters, surname 10, first name 10, date of birth 6, sex 1 and class 2. (a) Calculate the length of one record. (b) Calculate the storage needed for 1 500 students, in characters (bytes). (c) What happens to a first name of 12 letters?",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "File handling",
+   "subtopic": "Fixed length records",
+   "source_pages": [
+    119,
+    120
+   ],
+   "reference_answer": "(a) 6 + 10 + 10 + 6 + 1 + 2 = 35 characters. (b) 35 x 1500 = 52 500 characters (bytes). (c) Only the first 10 characters are stored; the last 2 are cut off (truncated).",
+   "rubric": [
+    {
+     "description": "35 characters",
+     "marks": 1
+    },
+    {
+     "description": "Multiplies by 1500",
+     "marks": 1
+    },
+    {
+     "description": "52 500 bytes",
+     "marks": 1
+    },
+    {
+     "description": "Name truncated to 10 characters",
+     "marks": 1
+    }
+   ],
+   "working": "Record = 6+10+10+6+1+2 = 35; 35 x 1500 = 52 500.",
+   "numeric_answer": 52500,
+   "unit": "characters (bytes)"
+  },
+  {
+   "question_text": "Explain why sequential file organisation suits a payroll master file, while random (direct) organisation suits a stock control system that must answer queries instantly.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "File handling",
+   "subtopic": "File organisation",
+   "source_pages": [
+    120,
+    121
+   ],
+   "reference_answer": "Sequential: records are sorted by a key field and processed in order; payroll processes almost every record each run (high hit rate), so reading from start to end is efficient. Random/direct: the record's address is calculated (hashing) so a single record can be accessed and updated immediately in place, which is needed for fast queries in real-time stock control; reading a sequential file from the start would be too slow.",
+   "rubric": [
+    {
+     "description": "Sequential: sorted on key, read in order",
+     "marks": 1
+    },
+    {
+     "description": "Suits high hit-rate batch payroll",
+     "marks": 1
+    },
+    {
+     "description": "Direct: address calculated, go straight to record",
+     "marks": 1
+    },
+    {
+     "description": "Suits fast/real-time queries and in-situ updating",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Two sorted lists of record keys, 5 18 40 77 and 9 18 52, are merged into one file with duplicates removed. Write the merged list and name the file-processing operation used to produce the first list from an unsorted file.",
+   "question_type": "problem_solving",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "File handling",
+   "subtopic": "File processing",
+   "source_pages": [
+    121
+   ],
+   "reference_answer": "Merged list: 5 9 18 40 52 77. The operation that arranges records into order of a key is sorting.",
+   "rubric": [
+    {
+     "description": "5 9 18 40 52 77",
+     "marks": 1
+    },
+    {
+     "description": "Sorting",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What is the main difference between a function and a procedure in a program?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Top-down design",
+   "source_pages": [
+    126
+   ],
+   "options": {
+    "A": "A function always runs faster than a procedure",
+    "B": "A function returns a value; a procedure does not",
+    "C": "A procedure can only be called once",
+    "D": "A procedure must be written in machine code"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — a function is a sub-program that returns a value, whereas a procedure carries out a task without returning a value.",
+   "rubric": []
+  },
+  {
+   "question_text": "Using the formula F = 32 + 9C/5, trace the algorithm below for an input of C = 25 and state what is printed.\nINPUT C\nIF C = 0 THEN STOP\nF = 32 + (9 * C) / 5\nPRINT C, F",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Algorithms and tracing",
+   "source_pages": [
+    127
+   ],
+   "reference_answer": "C = 25 is not 0, so F = 32 + (9 x 25) / 5 = 32 + 225/5 = 32 + 45 = 77. Printed: 25 77.",
+   "rubric": [
+    {
+     "description": "Correct calculation 225/5 = 45",
+     "marks": 1
+    },
+    {
+     "description": "Prints 25 and 77",
+     "marks": 1
+    }
+   ],
+   "working": "9 x 25 = 225; 225 / 5 = 45; 32 + 45 = 77.",
+   "numeric_answer": 77,
+   "unit": "degrees Fahrenheit"
+  },
+  {
+   "question_text": "Trace the algorithm below and give the final value printed. Show a trace table.\nTotal = 0\nFOR I = 1 TO 4\n   Total = Total + I * I\nNEXT I\nPRINT Total",
+   "question_type": "calculation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Algorithms and tracing",
+   "source_pages": [
+    128
+   ],
+   "reference_answer": "Trace: I=1, Total=1; I=2, Total=5; I=3, Total=14; I=4, Total=30. Printed value: 30.",
+   "rubric": [
+    {
+     "description": "Correct trace values 1, 5, 14",
+     "marks": 2
+    },
+    {
+     "description": "Final output 30",
+     "marks": 1
+    }
+   ],
+   "working": "0+1=1; 1+4=5; 5+9=14; 14+16=30.",
+   "numeric_answer": 30,
+   "unit": ""
+  },
+  {
+   "question_text": "The algorithm below is meant to find the average of numbers entered, with 999 used as a rogue value to stop.\nSum = 0 : Count = 0\nREPEAT\n   INPUT Number\n   Sum = Sum + Number\n   Count = Count + 1\nUNTIL Number = 999\nAverage = Sum / Count\n(a) Trace it with the inputs 4, 6, 999 and give the output values of Sum, Count and Average. (b) Explain the logic error and rewrite the loop so that the rogue value is not included.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Algorithms and tracing",
+   "source_pages": [
+    129
+   ],
+   "reference_answer": "(a) After 4: Sum 4, Count 1; after 6: Sum 10, Count 2; after 999: Sum 1009, Count 3; loop ends. Average = 1009 / 3 = 336.33 (to 2 d.p.). (b) The rogue value 999 is added to Sum and counted before the condition is tested, so the average is wrong (should be 10/2 = 5). Corrected version, e.g.:\nSum = 0 : Count = 0\nINPUT Number\nWHILE Number <> 999\n   Sum = Sum + Number\n   Count = Count + 1\n   INPUT Number\nENDWHILE\nAverage = Sum / Count\n(or use IF Number <> 999 THEN ... inside the REPEAT loop).",
+   "rubric": [
+    {
+     "description": "Sum 1009",
+     "marks": 1
+    },
+    {
+     "description": "Count 3",
+     "marks": 1
+    },
+    {
+     "description": "Average 336.33",
+     "marks": 1
+    },
+    {
+     "description": "Explains rogue value is processed before test",
+     "marks": 1
+    },
+    {
+     "description": "Correct fixed loop (test before adding)",
+     "marks": 2
+    }
+   ],
+   "common_misconceptions": [
+    "Assuming REPEAT...UNTIL tests the condition before running the body"
+   ]
+  },
+  {
+   "question_text": "The loop below is intended to read exactly 10 numbers.\nCount = 0\nWHILE Count <= 10\n   INPUT Number\n   Sum = Sum + Number\n   Count = Count + 1\nENDWHILE\n(a) How many numbers does it actually read? (b) Suggest one change to fix it.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Algorithms and tracing",
+   "source_pages": [
+    131
+   ],
+   "reference_answer": "(a) Count takes the values 0,1,...,10 at the test, all of which satisfy Count <= 10, so the body runs 11 times: 11 numbers are read. (b) Change the condition to WHILE Count < 10 (or start Count at 1).",
+   "rubric": [
+    {
+     "description": "Identifies 11 iterations",
+     "marks": 1
+    },
+    {
+     "description": "Explains why (0 to 10 inclusive)",
+     "marks": 1
+    },
+    {
+     "description": "Valid fix",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Trace the CASE statement below when A = 12, B = 4 and the operator entered is '-', then again when the operator is '/'.\nCASE operator OF\n   '+': C = A + B\n   '-': C = A - B\n   '*': C = A * B\n   '/': C = A / B\nENDCASE\nPRINT C",
+   "question_type": "calculation",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Selection",
+   "source_pages": [
+    128
+   ],
+   "reference_answer": "Operator '-': C = 12 - 4 = 8, printed 8. Operator '/': C = 12 / 4 = 3, printed 3.",
+   "rubric": [
+    {
+     "description": "8 for '-'",
+     "marks": 1
+    },
+    {
+     "description": "3 for '/'",
+     "marks": 1
+    }
+   ],
+   "numeric_answer": 8,
+   "unit": "",
+   "working": "12-4 = 8; 12/4 = 3."
+  },
+  {
+   "question_text": "Write pseudocode that repeatedly inputs examination marks until -1 is entered, then outputs how many marks were 50 or more. Use a WHILE loop.",
+   "question_type": "problem_solving",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Writing algorithms",
+   "source_pages": [
+    127,
+    128,
+    129
+   ],
+   "reference_answer": "PassCount = 0\nINPUT Mark\nWHILE Mark <> -1\n   IF Mark >= 50 THEN\n      PassCount = PassCount + 1\n   ENDIF\n   INPUT Mark\nENDWHILE\nPRINT PassCount",
+   "rubric": [
+    {
+     "description": "Initialises counter to 0",
+     "marks": 1
+    },
+    {
+     "description": "Input before loop and again inside loop",
+     "marks": 1
+    },
+    {
+     "description": "WHILE condition uses -1 as rogue value",
+     "marks": 1
+    },
+    {
+     "description": "IF Mark >= 50 increments counter",
+     "marks": 1
+    },
+    {
+     "description": "Outputs count after loop",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Compare a graphical user interface (GUI) with a command line interface, giving one advantage of each and stating which type of user each suits.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Human-computer interface",
+   "subtopic": "Types of interface",
+   "source_pages": [
+    134,
+    135
+   ],
+   "reference_answer": "GUI (windows, icons, menus, pointer): advantage - easy to learn and use, no need to remember commands, fewer typing errors; suits beginners/novice users. Command line: advantage - fast for users who know the commands, uses less memory and storage; suits experienced users such as programmers/technicians.",
+   "rubric": [
+    {
+     "description": "GUI advantage",
+     "marks": 1
+    },
+    {
+     "description": "GUI suits beginners",
+     "marks": 1
+    },
+    {
+     "description": "Command line advantage",
+     "marks": 1
+    },
+    {
+     "description": "Command line suits experienced/technical users",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A bank's ATM screen offers a numbered list of options such as 1 Withdraw, 2 Balance, 3 Change PIN. Name this type of interface and give one advantage and one disadvantage of it.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Human-computer interface",
+   "subtopic": "Types of interface",
+   "source_pages": [
+    135,
+    136
+   ],
+   "reference_answer": "Menu-driven interface. Advantage (any one): user does not need to remember commands; easy to learn; no need for a manual; quick. Disadvantage (any one): user is restricted to the options shown/not flexible; options in sub-menus can slow operations.",
+   "rubric": [
+    {
+     "description": "Menu-driven",
+     "marks": 1
+    },
+    {
+     "description": "Advantage",
+     "marks": 1
+    },
+    {
+     "description": "Disadvantage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A table stores Student Number, Surname, First Name and Date of Birth. Explain which field should be the primary key and why the others are unsuitable.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Databases",
+   "subtopic": "Keys",
+   "source_pages": [
+    137,
+    138
+   ],
+   "reference_answer": "Student Number should be the primary key because it is unique for each student and so identifies exactly one record. Surname, first name and date of birth are unsuitable because two or more students may share the same value.",
+   "rubric": [
+    {
+     "description": "Student Number chosen",
+     "marks": 1
+    },
+    {
+     "description": "Reason: unique, identifies one record",
+     "marks": 1
+    },
+    {
+     "description": "Others can be shared by several students",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give four responsibilities of a database administrator (DBA).",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Databases",
+   "subtopic": "Database administrator",
+   "source_pages": [
+    137,
+    150
+   ],
+   "reference_answer": "Any four: setting up the database; ensuring it meets the organisation's needs; controlling and maintaining the database; defining storage; controlling access/security against unauthorised users; defining backup and recovery strategies; supervising changes to the database; establishing policies and procedures.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. set up database)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. security/access control)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. backup and recovery)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. maintain/update)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain how a printer buffer and spooling allow a processor to continue with other work while a document prints.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Peripheral control",
+   "subtopic": "Buffers and spooling",
+   "source_pages": [
+    141
+   ],
+   "reference_answer": "A buffer is temporary memory that holds data waiting to be printed, compensating for the difference in speed between the fast CPU and slow printer; the CPU fills the buffer and goes back to other tasks while the printer empties it. Spooling stores whole print jobs on fast temporary storage (e.g. disk) in a queue, so jobs from many users wait their turn and are sent to the printer when it is ready, again freeing the CPU.",
+   "rubric": [
+    {
+     "description": "Buffer: temporary store for data awaiting output",
+     "marks": 1
+    },
+    {
+     "description": "Compensates for speed difference, CPU free for other tasks",
+     "marks": 1
+    },
+    {
+     "description": "Spooling: jobs stored on disk in a queue",
+     "marks": 1
+    },
+    {
+     "description": "Printer takes jobs when ready / many users",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What is an interrupt? Give two examples of events that cause interrupts.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Peripheral control",
+   "subtopic": "Interrupts",
+   "source_pages": [
+    141
+   ],
+   "reference_answer": "An interrupt is a signal sent to the processor (e.g. by a peripheral) requesting attention, causing a break in the current program. Examples (any two): printer out of paper; disk full; division by zero/arithmetic overflow; hardware failure such as power failure; clock interrupt in time sharing; key pressed.",
+   "rubric": [
+    {
+     "description": "Definition",
+     "marks": 1
+    },
+    {
+     "description": "Example 1",
+     "marks": 1
+    },
+    {
+     "description": "Example 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Compare a computer virus, a worm and a Trojan horse by stating how each spreads or operates.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Malware",
+   "subtopic": "Types of malware",
+   "source_pages": [
+    143
+   ],
+   "reference_answer": "Virus: attaches itself to a host file and replicates when that file is run (needs human action), corrupting or deleting data. Worm: replicates itself and spreads across networks on its own without a host file, using up memory/bandwidth. Trojan horse: appears to be a useful program but secretly carries out harmful actions such as stealing passwords or giving others access; it does not self-replicate.",
+   "rubric": [
+    {
+     "description": "Virus: needs host file/human action, replicates",
+     "marks": 1
+    },
+    {
+     "description": "Worm: self-spreads over network without host",
+     "marks": 1
+    },
+    {
+     "description": "Trojan: disguised as useful, does not replicate",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A school computer lab keeps getting infected by viruses. Suggest four measures the technician should take.",
+   "question_type": "problem_solving",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Malware",
+   "subtopic": "Virus prevention",
+   "source_pages": [
+    144
+   ],
+   "reference_answer": "Any four: install up-to-date antivirus software and scan regularly; install a firewall; restrict or scan USB sticks/CDs from outside; do not open email attachments from unknown sources; avoid downloading software from doubtful sites; use only original/licensed software; disable unused USB/CD ports; keep backups.",
+   "rubric": [
+    {
+     "description": "Any valid point (e.g. updated antivirus and scans)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. firewall)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. control external media)",
+     "marks": 1
+    },
+    {
+     "description": "Any valid point (e.g. avoid unknown attachments)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A school must choose cabling for a link between two buildings 1 km apart where electrical interference is high. Recommend fibre optic or twisted pair cable, giving two reasons.",
+   "question_type": "problem_solving",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data communication",
+   "subtopic": "Transmission media",
+   "source_pages": [
+    147
+   ],
+   "reference_answer": "Fibre optic cable. Reasons (any two): very high bandwidth; low attenuation, so signals travel long distances; uses light so not affected by electrical interference; does not corrode; thin and light. Twisted pair has high attenuation and low bandwidth, suited only to short distances.",
+   "rubric": [
+    {
+     "description": "Chooses fibre optic",
+     "marks": 1
+    },
+    {
+     "description": "Reason 1",
+     "marks": 1
+    },
+    {
+     "description": "Reason 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Suggest three physical security measures and two software measures a company could use to protect the data on its computers.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data security",
+   "subtopic": "Security measures",
+   "source_pages": [
+    147,
+    148
+   ],
+   "reference_answer": "Physical (any three): lock the computer room; security guards; burglar bars; fire extinguishers; UPS/generator against power cuts; off-site backups; building on high ground against floods. Software/logical (any two): user names and strong passwords; encryption; firewalls; biometrics; audit trails/logging users; antivirus.",
+   "rubric": [
+    {
+     "description": "Physical 1",
+     "marks": 1
+    },
+    {
+     "description": "Physical 2",
+     "marks": 1
+    },
+    {
+     "description": "Physical 3",
+     "marks": 1
+    },
+    {
+     "description": "Software 1",
+     "marks": 1
+    },
+    {
+     "description": "Software 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain the difference between data security and data integrity.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Data security",
+   "subtopic": "Security and integrity",
+   "source_pages": [
+    147,
+    148
+   ],
+   "reference_answer": "Data security is protecting data from unauthorised access and from deliberate or accidental loss/damage. Data integrity is the correctness and accuracy of the data held.",
+   "rubric": [
+    {
+     "description": "Security: protection from unauthorised access/loss",
+     "marks": 1
+    },
+    {
+     "description": "Integrity: accuracy/correctness",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe two health problems linked to prolonged computer use and suggest how each can be prevented.",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Implications of computers",
+   "subtopic": "Health problems",
+   "source_pages": [
+    149,
+    150
+   ],
+   "reference_answer": "Any two pairs: repetitive strain injury (RSI) from repeated keyboard/mouse use - take regular breaks, use wrist rests/ergonomic keyboards, correct typing posture; eye strain from screen glare - anti-glare screens, adjust brightness, take breaks; back problems from poor posture - adjustable chairs, sit upright; obesity from lack of exercise - regular exercise.",
+   "rubric": [
+    {
+     "description": "Problem 1",
+     "marks": 1
+    },
+    {
+     "description": "Prevention 1",
+     "marks": 1
+    },
+    {
+     "description": "Problem 2",
+     "marks": 1
+    },
+    {
+     "description": "Prevention 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain what de-skilling is and give an example of how computerisation has caused it.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 2,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Implications of computers",
+   "subtopic": "Effects on employment",
+   "source_pages": [
+    39,
+    149
+   ],
+   "reference_answer": "De-skilling is when skilled work is taken over by computers/microprocessor-controlled systems so that previously valued skills become less useful and workers do lower-skilled jobs. Example: CAD replacing manual draughtsmen; robots on car assembly lines replacing skilled workers; word processors replacing typists' skills.",
+   "rubric": [
+    {
+     "description": "Definition",
+     "marks": 1
+    },
+    {
+     "description": "Valid example",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A shop scans each customer's goods so that the stock file is reduced as items are sold. Which statement about the barcode on each product is correct?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Hardware",
+   "subtopic": "Barcode readers",
+   "source_pages": [
+    17
+   ],
+   "options": {
+    "A": "It stores the current selling price",
+    "B": "It stores the product number and a check digit, but not the price",
+    "C": "It stores the number of items left in stock",
+    "D": "It stores the date the item was sold"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — barcodes hold identifying data (product/manufacturer number, check digit); the price and stock level are held in the computer's stock file.",
+   "rubric": []
+  },
+  {
+   "question_text": "In a REPEAT...UNTIL loop, when is the condition tested?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Computer Science",
+   "form": "O Level (Forms 3-4)",
+   "topic": "Programming",
+   "subtopic": "Iteration",
+   "source_pages": [
+    129
+   ],
+   "options": {
+    "A": "Before the loop body is executed",
+    "B": "After the loop body has been executed",
+    "C": "Only once, before the loop starts",
+    "D": "Never; the loop runs a fixed number of times"
+   },
+   "correct_option": "B",
+   "reference_answer": "B — the condition is tested at the end, so the body always runs at least once.",
+   "rubric": []
+  }
+ ]
+}

@@ -1,0 +1,2603 @@
+{
+ "generated_by": "Claude Opus 5.5 (written in a Claude Code session from ZJC-History-Notes-Form_1_and_2-1.pdf, pp. 1-154)",
+ "default_document": "ZJC-History-Notes-Form_1_and_2-1.pdf",
+ "note": "Original questions on the Form 1-2 Southern African history notes, from the Stone and Iron Ages through Great Zimbabwe, Mutapa, the Portuguese, Rozvi, Mfecane, Zulu, Ndebele and Gaza states to missionaries, the scramble, colonisation, the 1893 war and the First Chimurenga; book errors flagged as uncertain include Nehanda's execution dated 1897 (actually 1898), Gaza victories dated 1442-1449 (should be 1830s-40s), Mzilikazi's return printed as 1940, Fort Salisbury reached on 21 rather than 12 September 1890, the Madlathule drought dated 1795, and inconsistent naming of the Mutapa ally of Changamire Dombo.",
+ "questions": [
+  {
+   "question_text": "Late Stone Age hunters in Southern Africa had no metal weapons. Apart from stabbing with spears, state two methods they used to obtain meat or fish.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Late Stone Age economy",
+   "source_pages": [
+    1
+   ],
+   "reference_answer": "Any two: setting snares for small animals such as hares/rabbits; digging or setting traps for large game such as buffalo; shooting with arrows tipped with poison taken from snakes, spiders or scorpions; hunting in teams for bigger animals such as kudu and impala; catching fish with hooks made of bone.",
+   "rubric": [
+    {
+     "description": "Snares for small animals",
+     "marks": 1
+    },
+    {
+     "description": "Traps for large game",
+     "marks": 1
+    },
+    {
+     "description": "Poisoned arrows (poison from reptiles/insects/scorpions)",
+     "marks": 1
+    },
+    {
+     "description": "Group/team hunting of large animals",
+     "marks": 1
+    },
+    {
+     "description": "Fishing with bone hooks",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Compare the political organisation of Late Stone Age communities with that of Early Iron Age communities in Southern Africa. Give two clear points of contrast.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Political change",
+   "source_pages": [
+    1,
+    3
+   ],
+   "reference_answer": "Any two contrasts, e.g.: (1) Late Stone Age bands had no ruling class – they were led by a family head – whereas Early Iron Age people lived in clans led by chiefs and headmen. (2) Stone Age disputes were settled communally, while in the Iron Age chiefs and headmen judged cases and made laws. (3) There was no tribute in the Stone Age, but Iron Age subjects paid tribute to chiefs to show loyalty. (4) Stone Age people had no states or centralised authority, while Iron Age chiefs distributed land, controlled trade and led religious ceremonies.",
+   "rubric": [
+    {
+     "description": "First contrast: Late Stone Age feature correctly stated",
+     "marks": 1
+    },
+    {
+     "description": "First contrast: matching Early Iron Age feature",
+     "marks": 1
+    },
+    {
+     "description": "Second contrast: Late Stone Age feature correctly stated",
+     "marks": 1
+    },
+    {
+     "description": "Second contrast: matching Early Iron Age feature",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Using the Early Iron Age in Southern Africa as your example, explain (a) how iron tools led to a food surplus, and (b) how that surplus helped to divide society into rich and poor groups.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Effects of iron technology",
+   "source_pages": [
+    2,
+    3,
+    4
+   ],
+   "reference_answer": "(a) Iron axes and hoes were stronger and more efficient than stone and wooden tools, so people could clear larger areas of forest and cultivate more land; crops such as sorghum and millet were grown on a bigger scale; better iron weapons and fish hooks also improved hunting and fishing; the result was surplus food and food security. (b) Surplus allowed some families to accumulate grain and cattle while others did not (haves and have-nots); wealthy men could marry several wives (polygamy), gaining more labour; cattle owners employed poorer people as herd boys and loaned cattle (kuronzera), creating dependence; specialists such as blacksmiths, miners and traders emerged as separate groups; chiefs collected tribute and grew richer.",
+   "rubric": [
+    {
+     "description": "(a) Iron tools more efficient than stone/wood tools",
+     "marks": 1
+    },
+    {
+     "description": "(a) Allowed more land to be cleared/cultivated",
+     "marks": 1
+    },
+    {
+     "description": "(a) Result: larger harvests/surplus and food security",
+     "marks": 1
+    },
+    {
+     "description": "(b) Unequal accumulation of grain/cattle – haves and have-nots",
+     "marks": 1
+    },
+    {
+     "description": "(b) A mechanism: polygamy as labour, cattle loaning/herd boys, or tribute",
+     "marks": 1
+    },
+    {
+     "description": "(b) Emergence of specialist groups or ruling class",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which one of the following crops was NOT grown by the Early Iron Age farmers of Southern Africa, but was introduced much later through contact with the Portuguese?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Early Iron Age agriculture",
+   "source_pages": [
+    2,
+    30
+   ],
+   "reference_answer": "D — Maize came from the Americas and is believed to have been introduced by the Portuguese; sorghum, millet and cowpeas were early Iron Age crops.",
+   "rubric": [],
+   "options": {
+    "A": "Sorghum",
+    "B": "Finger millet",
+    "C": "Cowpeas",
+    "D": "Maize"
+   },
+   "correct_option": "D"
+  },
+  {
+   "question_text": "\"Iron technology brought more harm than good to the communities of Southern Africa.\" Discuss this view.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Benefits and drawbacks of Iron Age change",
+   "source_pages": [
+    3,
+    4
+   ],
+   "reference_answer": "Benefits (up to 4): more food and a balanced diet of grain, meat and milk; more land cleared for cultivation; people could settle permanently and build pole-and-dagga homes; larger animals could be killed with efficient iron weapons; trade developed in iron goods, gold and ivory, bringing foreign goods; better weapons for defence; crafts such as pottery and basketry developed.\nHarm (up to 4): competition for hunting grounds, pastures and farmland; emergence of classes and exploitation of the poor; women were given the heavy work of cultivation; raids for cattle and grain became common and warfare increased; weaker groups had to pay tribute in labour, cattle and grain to stronger units; animals were killed at a higher rate.\nA balanced conclusion is expected (e.g. benefits to food supply and settlement outweighed the harm, or vice versa, with a reason).",
+   "rubric": [
+    {
+     "description": "Benefit 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Benefit 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Benefit 3 explained",
+     "marks": 1
+    },
+    {
+     "description": "Harm 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Harm 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Harm 3 explained",
+     "marks": 1
+    },
+    {
+     "description": "Further valid point on either side",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned overall judgement on 'more harm than good'",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Cattle were the main measure of wealth in Late Iron Age communities. Apart from providing milk and meat, give four other uses of cattle in these communities.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Stone Age and Iron Age",
+   "subtopic": "Importance of cattle",
+   "source_pages": [
+    6
+   ],
+   "reference_answer": "Any four: paying lobola (bride price); loaning (kuronzera) to gain political influence/loyalty; paying tribute; paying fines; trade/exchange; slaughter at ritual ceremonies such as bira; skins for drums, shields and clothing; manure; draught power/transport; inheritance; paying compensation to an avenging spirit (ngozi); status symbol.",
+   "rubric": [
+    {
+     "description": "Lobola",
+     "marks": 1
+    },
+    {
+     "description": "Loaning (kuronzera) for political influence",
+     "marks": 1
+    },
+    {
+     "description": "Paying tribute",
+     "marks": 1
+    },
+    {
+     "description": "Paying fines",
+     "marks": 1
+    },
+    {
+     "description": "Trade",
+     "marks": 1
+    },
+    {
+     "description": "Ritual/ceremonial slaughter",
+     "marks": 1
+    },
+    {
+     "description": "Skins for drums/shields/clothes",
+     "marks": 1
+    },
+    {
+     "description": "Manure or draught power",
+     "marks": 1
+    },
+    {
+     "description": "Inheritance",
+     "marks": 1
+    },
+    {
+     "description": "Compensating avenging spirits (ngozi)",
+     "marks": 1
+    },
+    {
+     "description": "Status symbol",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Some early European writers claimed that Great Zimbabwe was built by Arabs or other foreigners. State four pieces of evidence that support the view that it was built by local Shona-speaking Africans.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Origins",
+   "source_pages": [
+    8,
+    11
+   ],
+   "reference_answer": "Any four: the pottery (ceramics) found at the site is local and similar to that made by recent Shona-speaking people; the artefacts reflect Shona traditional culture; the few foreign objects (e.g. Chinese and Persian ware) are explained by long-distance trade rather than foreign builders; the people who lived there were cattle herders, crop farmers, iron smelters and potters – a local African way of life; the walls use local granite with a dry-stone technique also found at other madzimbabwe on the plateau (e.g. Khami, Naletale); dating places construction between about 1100 and 1450 AD within the Shona Late Iron Age.",
+   "rubric": [
+    {
+     "description": "Local pottery similar to recent Shona pottery",
+     "marks": 1
+    },
+    {
+     "description": "Artefacts reflect Shona culture",
+     "marks": 1
+    },
+    {
+     "description": "Foreign items few and explained by trade",
+     "marks": 1
+    },
+    {
+     "description": "Inhabitants' local economy (herding, farming, iron smelting)",
+     "marks": 1
+    },
+    {
+     "description": "Local granite/dry-stone tradition shared with other madzimbabwe",
+     "marks": 1
+    },
+    {
+     "description": "Dating fits the local Late Iron Age (c.1100-1450)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Describe how the builders of Great Zimbabwe prepared granite and constructed the walls. Give three points.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Construction",
+   "source_pages": [
+    11
+   ],
+   "reference_answer": "Any three: granite rock was heated with fire and then cooled (e.g. with water) so that it cracked and split into slabs; the slabs were shaped/dressed into fairly regular blocks; the blocks were laid without any mortar (dry-stone walling); the walls were built thick at the base and narrower towards the top for stability; large amounts of labour, organised by the king, were used.",
+   "rubric": [
+    {
+     "description": "Rock heated then cooled to split it",
+     "marks": 1
+    },
+    {
+     "description": "Slabs shaped into blocks",
+     "marks": 1
+    },
+    {
+     "description": "Laid without mortar",
+     "marks": 1
+    },
+    {
+     "description": "Walls thicker at base, narrower at top",
+     "marks": 1
+    },
+    {
+     "description": "Large organised labour force",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State six economic or environmental advantages of the area around Great Zimbabwe that helped a powerful state to grow there.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Rise of Great Zimbabwe",
+   "source_pages": [
+    8,
+    9
+   ],
+   "reference_answer": "Any six: fertile soils for crops; good pastures for cattle; area free from tsetse fly, so cattle could be kept; good rainfall/favourable climate; water from nearby rivers such as the Mutirikwi; gold deposits nearby for trade; iron for tools and weapons; plenty of game for meat, skins and ivory; access to the coast (Sofala) for trade with Swahili, Arabs, Persians and Chinese; granite rocks for building; rulers controlled surplus production.",
+   "rubric": [
+    {
+     "description": "Fertile soils",
+     "marks": 1
+    },
+    {
+     "description": "Good pastures",
+     "marks": 1
+    },
+    {
+     "description": "Free from tsetse fly",
+     "marks": 1
+    },
+    {
+     "description": "Good rainfall/climate",
+     "marks": 1
+    },
+    {
+     "description": "Water supply (e.g. Mutirikwi river)",
+     "marks": 1
+    },
+    {
+     "description": "Gold nearby for trade",
+     "marks": 1
+    },
+    {
+     "description": "Iron for tools",
+     "marks": 1
+    },
+    {
+     "description": "Game for meat/ivory/skins",
+     "marks": 1
+    },
+    {
+     "description": "Access to coastal trade via Sofala",
+     "marks": 1
+    },
+    {
+     "description": "Granite for building",
+     "marks": 1
+    },
+    {
+     "description": "Control of surplus by rulers",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Through which coastal port did most of Great Zimbabwe's gold and ivory reach foreign traders?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Trade",
+   "source_pages": [
+    8,
+    15
+   ],
+   "reference_answer": "C — Sofala on the Mozambique coast was the main port for Great Zimbabwe's trade with Swahili, Arab and other Indian Ocean merchants.",
+   "rubric": [],
+   "options": {
+    "A": "Delagoa Bay",
+    "B": "Mombasa",
+    "C": "Sofala",
+    "D": "Cape Town"
+   },
+   "correct_option": "C"
+  },
+  {
+   "question_text": "Explain how the payment of tribute helped the kings of Great Zimbabwe to keep control over their chiefs and subjects.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Political organisation",
+   "source_pages": [
+    15,
+    19
+   ],
+   "reference_answer": "Tribute (grain, cattle, gold, ivory, skins, labour) was a public sign of loyalty, so paying it confirmed the chiefs' submission to the king. Because lesser chiefs had to hand over part of their wealth, they could not become too rich, powerful or ambitious enough to rebel. Tribute increased the wealth, power and influence of the king, who could redistribute part of it to reward loyal followers and ordinary people (e.g. in times of need). Traders also paid tribute, so the king controlled trade wealth.",
+   "rubric": [
+    {
+     "description": "Tribute as a sign/proof of loyalty",
+     "marks": 1
+    },
+    {
+     "description": "Prevented chiefs becoming too rich/powerful to rebel",
+     "marks": 1
+    },
+    {
+     "description": "Increased the king's wealth and power",
+     "marks": 1
+    },
+    {
+     "description": "Redistribution/rewards or control over traders",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"Great Zimbabwe declined mainly because its environment could no longer support its population.\" How far do you agree? Support your answer with evidence.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 10,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Decline of Great Zimbabwe",
+   "source_pages": [
+    21,
+    23,
+    24
+   ],
+   "reference_answer": "Environmental/resource factors (agree): overpopulation; exhaustion of soils leading to poor harvests; shortage of salt, firewood and pastures; game for meat and ivory was depleted; gold and other minerals in the area were exhausted; successive droughts (often dated to the early 15th century) and locusts.\nOther factors (disagree): political – succession disputes and civil wars in the royal family (e.g. the departure of Nyatsimba Mutota); the state became too large to control from one centre; weakness of the army and outdated methods of control; rise of rival states such as Torwa and Mutapa. Economic/trade – the trade routes shifted north to the Zambezi valley, so Great Zimbabwe lost control of long-distance trade to Mutapa; the attraction of Dande's resources (elephants, gold, salt, fertile soil).\nJudgement: a strong answer shows that environmental pressure was serious but combined with political division and the shift in trade routes; most historians see the decline as gradual and multi-causal.",
+   "rubric": [
+    {
+     "description": "Environmental point 1 (e.g. soil exhaustion)",
+     "marks": 1
+    },
+    {
+     "description": "Environmental point 2 (e.g. salt/firewood/pasture shortage)",
+     "marks": 1
+    },
+    {
+     "description": "Environmental point 3 (e.g. drought, game or mineral exhaustion)",
+     "marks": 1
+    },
+    {
+     "description": "Overpopulation linked to pressure on resources",
+     "marks": 1
+    },
+    {
+     "description": "Political factor: succession disputes/civil war",
+     "marks": 1
+    },
+    {
+     "description": "Political factor: state too big/rise of rival states",
+     "marks": 1
+    },
+    {
+     "description": "Trade factor: shift of trade to the Zambezi/Mutapa",
+     "marks": 1
+    },
+    {
+     "description": "Pull factor of Dande resources",
+     "marks": 1
+    },
+    {
+     "description": "Evidence/examples used accurately",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned judgement on 'how far'",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Archaeologists have found objects at Great Zimbabwe that were made far outside Southern Africa. Name three such imported items and state what they show about the state.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Great Zimbabwe State",
+   "subtopic": "Artefacts",
+   "source_pages": [
+    15,
+    17
+   ],
+   "reference_answer": "Any two imported items from: Chinese porcelain/stoneware dishes; Persian bowls; glass beads; Near Eastern glass; sea shells (from the coast); plus the inference: they show Great Zimbabwe was involved in long-distance Indian Ocean trade (exchanging gold and ivory for luxury goods), which made its rulers wealthy. Award 1 mark each for two items and 1 for the inference.",
+   "rubric": [
+    {
+     "description": "First correct imported item",
+     "marks": 1
+    },
+    {
+     "description": "Second correct imported item",
+     "marks": 1
+    },
+    {
+     "description": "Shows long-distance/Indian Ocean trade connections",
+     "marks": 1
+    }
+   ],
+   "acceptable_alternatives": [
+    "Three items listed with a brief note on trade"
+   ]
+  },
+  {
+   "question_text": "When Nyatsimba Mutota conquered the people of the Dande area, he received the praise name 'Mwenemutapa'. What does this title mean, and which peoples had he conquered?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mutapa State",
+   "subtopic": "Origins",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Mwenemutapa (Munhumutapa) means 'lord of the conquered lands/people' (master of the conquered). He had conquered the Tonga, Tavara and Korekore of the Zambezi valley/Dande area.",
+   "rubric": [
+    {
+     "description": "Meaning: lord/master of conquered lands or people",
+     "marks": 1
+    },
+    {
+     "description": "Any two of Tonga, Tavara, Korekore",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give five reasons why Nyatsimba Mutota and his followers left Great Zimbabwe and founded a new state in the Dande area.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mutapa State",
+   "subtopic": "Rise of Mutapa",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Any five: shortage of salt (and of resources generally) at Great Zimbabwe; overpopulation causing shortages of firewood, pastures, fertile land and game; soil exhaustion; droughts; succession disputes/civil war in the ruling family; decline of trade with the east coast through the south; desire to control the flourishing Zambezi trade with Swahili/Arab traders; Dande was rich in elephants (ivory), gold, salt and fertile soils; local Tonga, Tavara and Korekore were weak; Mutota's ambition and strong army.",
+   "rubric": [
+    {
+     "description": "Salt shortage",
+     "marks": 1
+    },
+    {
+     "description": "Overpopulation/resource shortage",
+     "marks": 1
+    },
+    {
+     "description": "Soil exhaustion",
+     "marks": 1
+    },
+    {
+     "description": "Droughts",
+     "marks": 1
+    },
+    {
+     "description": "Succession disputes/civil war",
+     "marks": 1
+    },
+    {
+     "description": "Desire to control Zambezi trade",
+     "marks": 1
+    },
+    {
+     "description": "Dande rich in ivory/gold/salt/soils",
+     "marks": 1
+    },
+    {
+     "description": "Weak local inhabitants",
+     "marks": 1
+    },
+    {
+     "description": "Mutota's ambition and army",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Under Nyanhewe Matope the Mutapa state expanded eastwards to the Indian Ocean. Explain two ways in which this expansion benefited the state and two problems it created.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mutapa State",
+   "subtopic": "Expansion under Matope",
+   "source_pages": [
+    26
+   ],
+   "reference_answer": "Benefits (any two): rulers gained a large base for collecting tribute; control of more resources (gold, ivory, game, fertile land) and trade routes to the coast; access to foreign goods through trade; a strong state gave its people peace and protection. Problems (any two): many people were killed and villages burnt in wars of conquest; the empire was too big to control because of poor communication; vassal chiefs rebelled and resented tribute; young men were forced into the army; farming was disrupted; ambitious royals caused succession disputes.",
+   "rubric": [
+    {
+     "description": "Benefit 1",
+     "marks": 1
+    },
+    {
+     "description": "Benefit 2",
+     "marks": 1
+    },
+    {
+     "description": "Problem 1",
+     "marks": 1
+    },
+    {
+     "description": "Problem 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "In the Mutapa state, who was the appointed army commander, regarded as the second most powerful official after the king?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mutapa State",
+   "subtopic": "Military organisation",
+   "source_pages": [
+    34,
+    35
+   ],
+   "reference_answer": "B — the Nengomasha (also spelt Mukomohasha) commanded the Mutapa army under the king. The Tumbare was a Rozvi official, the Capitão-mor a Portuguese officer and Induna a Nguni title.",
+   "rubric": [],
+   "options": {
+    "A": "The Tumbare",
+    "B": "The Nengomasha (Mukomohasha)",
+    "C": "The Capitão-mor",
+    "D": "The Induna"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "\"The Mutapa state collapsed because of weaknesses within the state rather than because of outsiders.\" Discuss.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mutapa State",
+   "subtopic": "Decline of Mutapa",
+   "source_pages": [
+    35,
+    36
+   ],
+   "reference_answer": "Internal factors: succession disputes and civil wars; the state was too large to rule from one centre; provinces such as Barwe, Manyika, Uteve, Mbire and Guruuswa/Torwa broke away or stopped paying tribute; weak rulers who depended on the Portuguese (e.g. Gatsi Rusere, Mavura Mhande); exhaustion of gold and ivory; epidemics; revolts by vassals such as Changa.\nExternal factors: Portuguese interference – installing puppet rulers, promoting civil wars, refusing to pay curva; the prazo system took land; Chikunda raids and slave trading; competition from Swahili/Arab traders; Maravi invasion; defeat by the Rozvi; Nguni (Mfecane) invasions in the 19th century; eventual British colonisation.\nJudgement: internal divisions created the openings that outsiders exploited.",
+   "rubric": [
+    {
+     "description": "Internal factor 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Internal factor 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Internal factor 3 explained",
+     "marks": 1
+    },
+    {
+     "description": "External factor 1 explained (e.g. Portuguese puppets)",
+     "marks": 1
+    },
+    {
+     "description": "External factor 2 explained (e.g. prazos/Chikunda)",
+     "marks": 1
+    },
+    {
+     "description": "External factor 3 explained (e.g. Rozvi/Maravi/Nguni)",
+     "marks": 1
+    },
+    {
+     "description": "Links internal weakness to outside intervention",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned conclusion",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State four aims the Portuguese had when they penetrated the Mutapa state in the sixteenth century.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Portuguese aims",
+   "source_pages": [
+    36,
+    37
+   ],
+   "reference_answer": "Any four: to trade with the Mutapa people; to drive out the Swahili and Arab traders who were their competitors; to control the gold mines; to control trade routes in the interior; to spread Christianity; to acquire land; to build trading posts (feiras); to gain political and economic control of the state; to search for the legendary Christian king Prester John; to avenge the death of Father Gonçalo da Silveira.",
+   "rubric": [
+    {
+     "description": "Trade",
+     "marks": 1
+    },
+    {
+     "description": "Remove Swahili/Arab competitors",
+     "marks": 1
+    },
+    {
+     "description": "Control gold mines",
+     "marks": 1
+    },
+    {
+     "description": "Control interior trade routes",
+     "marks": 1
+    },
+    {
+     "description": "Spread Christianity",
+     "marks": 1
+    },
+    {
+     "description": "Acquire land",
+     "marks": 1
+    },
+    {
+     "description": "Build feiras",
+     "marks": 1
+    },
+    {
+     "description": "Political/economic control",
+     "marks": 1
+    },
+    {
+     "description": "Find Prester John",
+     "marks": 1
+    },
+    {
+     "description": "Avenge Gonçalo da Silveira",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain why the killing of the Jesuit missionary Gonçalo da Silveira at the Mutapa court in 1561 was a turning point in Portuguese relations with the Mutapa state.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Gonçalo da Silveira",
+   "source_pages": [
+    37
+   ],
+   "reference_answer": "Silveira had baptised Mutapa Negomo Mapunzagutu and members of his family, but traditionalists and Muslim traders persuaded Negomo that he was a spy planning to take over the state, and he was killed in 1561. Before this the Portuguese traded peacefully and even paid curva (tribute) to the Mutapa. After his death relations became tense, and the Portuguese used his killing as an excuse to use military force to enter the interior directly and to interfere in Mutapa politics in revenge (e.g. the military expeditions of the 1570s).",
+   "rubric": [
+    {
+     "description": "Background: conversion of Negomo and accusation of spying/Muslim influence",
+     "marks": 1
+    },
+    {
+     "description": "Before 1561: peaceful trade/curva relationship",
+     "marks": 1
+    },
+    {
+     "description": "After: tension and use of military force",
+     "marks": 1
+    },
+    {
+     "description": "Used as a pretext for interference in Mutapa politics",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "In 1629 the Portuguese helped Mavura Mhande to overthrow Nyambo Kapararidze and then made him sign a treaty. Give three terms of that treaty and explain how each one reduced the independence of the Mutapa state.",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Treaty of vassalage 1629",
+   "source_pages": [
+    37,
+    38
+   ],
+   "reference_answer": "Any three terms with explanation: (1) Mavura recognised the king of Portugal as his overlord – the Mutapa became a vassal, so sovereignty passed to Portugal. (2) He ceded his gold and silver mines – the state lost its main source of wealth. (3) The curva system ended and Mutapa paid tribute to the Portuguese instead – reversed the power relationship. (4) Portuguese traders gained free movement throughout the empire and Swahili-Arab traders were expelled – the king lost control of trade. (5) Missionaries could build churches and schools and preach freely – undermined traditional religion that supported the king's authority. (6) The captain of the gates was to live at the king's court and be consulted on war and peace – foreign control over key decisions. (7) Land grants to the Portuguese – loss of land, growth of prazos.",
+   "rubric": [
+    {
+     "description": "Term 1 correctly stated",
+     "marks": 1
+    },
+    {
+     "description": "Effect of term 1 on independence",
+     "marks": 1
+    },
+    {
+     "description": "Term 2 correctly stated",
+     "marks": 1
+    },
+    {
+     "description": "Effect of term 2 on independence",
+     "marks": 1
+    },
+    {
+     "description": "Term 3 correctly stated",
+     "marks": 1
+    },
+    {
+     "description": "Effect of term 3 on independence",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What was a prazo, and who was a prazero?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "The prazo system",
+   "source_pages": [
+    39
+   ],
+   "reference_answer": "A prazo was a large estate (farm) of land in the Zambezi valley held by a Portuguese settler, often granted by African rulers or taken by force and later confirmed by the Portuguese crown. A prazero was the owner/holder of a prazo.",
+   "rubric": [
+    {
+     "description": "Prazo: large estate/land grant held by Portuguese in Zambezi area",
+     "marks": 1
+    },
+    {
+     "description": "Prazero: the owner/holder of a prazo",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Over time many prazeros behaved more like African chiefs than Portuguese colonists. Give four pieces of evidence for this.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Africanisation of the prazeros",
+   "source_pages": [
+    41,
+    43
+   ],
+   "reference_answer": "Any four: they collected tribute from Africans living on their land; they judged cases and settled disputes like chiefs; they kept private armies (Chikunda); they spoke African languages; they practised polygamy and married/cohabited with African women; they believed in witchcraft and consulted religious advisers, even taking part in rainmaking ceremonies; they lived in mud-plastered thatched huts; they appointed vassal chiefs and interfered in succession disputes.",
+   "rubric": [
+    {
+     "description": "Collected tribute",
+     "marks": 1
+    },
+    {
+     "description": "Judged cases",
+     "marks": 1
+    },
+    {
+     "description": "Kept Chikunda private armies",
+     "marks": 1
+    },
+    {
+     "description": "Spoke African languages",
+     "marks": 1
+    },
+    {
+     "description": "Polygamy/intermarriage",
+     "marks": 1
+    },
+    {
+     "description": "Belief in witchcraft/rainmaking",
+     "marks": 1
+    },
+    {
+     "description": "Lived in African-style huts",
+     "marks": 1
+    },
+    {
+     "description": "Appointed vassal chiefs/involved in succession",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "The Portuguese trading posts (feiras) in the Mutapa state were each headed by an officer whose duties included settling disputes and making sure the annual gifts reached the king. What was this officer called?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Feiras",
+   "source_pages": [
+    37
+   ],
+   "reference_answer": "A — the captain of the gates (capitão-mor) supervised traders, handled complaints between Portuguese and the Mutapa and ensured annual presents were delivered.",
+   "rubric": [],
+   "options": {
+    "A": "Captain of the gates (Capitão-mor)",
+    "B": "Prazero",
+    "C": "Vashambadzi",
+    "D": "Mhondoro"
+   },
+   "correct_option": "A"
+  },
+  {
+   "question_text": "Explain how the Portuguese lost their trading posts on the Zimbabwean plateau in the 1690s.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Portuguese in the Mutapa State",
+   "subtopic": "Expulsion from the plateau",
+   "source_pages": [
+    38,
+    46,
+    47
+   ],
+   "reference_answer": "The Rozvi under Changamire Dombo, in alliance with a Mutapa ruler, attacked the Portuguese feiras: Dambarare was destroyed in 1693 and the Portuguese were also driven out of Manyika (Masekesa). By about 1695 they had abandoned their trading stations in the interior and were restricted to Sena and Tete on the Zambezi, accepting Rozvi supremacy on the plateau.",
+   "rubric": [
+    {
+     "description": "Changamire Dombo's Rozvi army (with Mutapa ally) attacked",
+     "marks": 1
+    },
+    {
+     "description": "Destruction of Dambarare/feiras c.1693",
+     "marks": 1
+    },
+    {
+     "description": "Portuguese withdrew to Sena and Tete",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes are inconsistent: p.38 says Mutapa Mukombwe allied with the Rozvi and p.46 says 1695, while p.47 names Mutapa Nyakunembiri as Dombo's ally with Dambarare attacked in 1693. Most historians link the 1693 attack to Nyakunembiri (Mukombwe died c.1692); the answer avoids naming the Mutapa ruler."
+  },
+  {
+   "question_text": "Historians disagree about the origins of the Rozvi state. Outline the two main explanations.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Rozvi State",
+   "subtopic": "Origins",
+   "source_pages": [
+    45,
+    46
+   ],
+   "reference_answer": "(1) Conquest/breakaway theory: Dombo was a herdsman/subject of the Mutapa (under Mukombwe) who grew rich in cattle, built an army, rebelled as Mutapa declined and conquered the Torwa state in the south-west; the conquered people called his followers 'Rozvi' (destroyers); he set up his capital at Danangombe (Dhlodhlo). (2) Continuity theory: there was no invasion – the Rozvi were simply the Torwa under a new name; the Torwa state continued and Dombo was a descendant of a Torwa Changamire.",
+   "rubric": [
+    {
+     "description": "Theory 1: Dombo a former Mutapa herdsman/subject who rebelled",
+     "marks": 1
+    },
+    {
+     "description": "Theory 1: conquered Torwa, name 'Rozvi' means destroyers",
+     "marks": 1
+    },
+    {
+     "description": "Theory 2: Rozvi were the Torwa under a new name",
+     "marks": 1
+    },
+    {
+     "description": "Theory 2: no conquest; Dombo of Torwa royal descent",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe four features of the military organisation of the Rozvi state.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Rozvi State",
+   "subtopic": "Military organisation",
+   "source_pages": [
+    50,
+    52
+   ],
+   "reference_answer": "Any four: a standing army existed; the Mambo was commander-in-chief, deputised by the Tumbare as army commander; a permanently armed royal bodyguard called Ngwanangwana ('wide awake') protected the king; most soldiers were young unmarried men; soldiers were armed with bows, arrows, assegais, shields and battle axes; they received specialised training including archery; the army was disciplined and so effective that the Portuguese accused it of using supernatural powers.",
+   "rubric": [
+    {
+     "description": "Standing army",
+     "marks": 1
+    },
+    {
+     "description": "Mambo commander-in-chief, Tumbare commander/deputy",
+     "marks": 1
+    },
+    {
+     "description": "Ngwanangwana bodyguard",
+     "marks": 1
+    },
+    {
+     "description": "Young unmarried men",
+     "marks": 1
+    },
+    {
+     "description": "Weapons: bows, assegais, shields, axes",
+     "marks": 1
+    },
+    {
+     "description": "Specialised training/archery",
+     "marks": 1
+    },
+    {
+     "description": "Discipline/effectiveness",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "\"The Nguni groups of the Mfecane simply finished off a Rozvi state that was already collapsing.\" Discuss.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Rozvi State",
+   "subtopic": "Decline of the Rozvi",
+   "source_pages": [
+    54,
+    56
+   ],
+   "reference_answer": "Already weakening (internal): death of Changamire Dombo (1695) and weak, uncharismatic successors; succession disputes and civil wars; vassals such as Uteve and Madanda broke away and refused tribute; the state was too big for one ruler; Tumbare and spirit mediums grew too powerful; gold fields, soils, pastures and hunting grounds were exhausted; fall in trade; droughts in the late 18th/19th centuries; the army had become weak.\nNguni role (external): a series of Nguni incursions in the 1820s–1830s – Zwangendaba's Ngoni destroyed the Rozvi capital, Nyamazana's Ngoni killed the Mambo (Chirisamhuru), Nxaba's and Soshangane's groups raided – caused depopulation and disrupted trade; finally the Ndebele of Mzilikazi absorbed the remaining Rozvi.\nConclusion: the incursions were the final blow, but the state's internal weakness explains why it could not resist.",
+   "rubric": [
+    {
+     "description": "Internal weakness 1 (e.g. weak successors after Dombo)",
+     "marks": 1
+    },
+    {
+     "description": "Internal weakness 2 (e.g. succession disputes/civil war)",
+     "marks": 1
+    },
+    {
+     "description": "Internal weakness 3 (e.g. vassals breaking away)",
+     "marks": 1
+    },
+    {
+     "description": "Economic/environmental weakness (exhaustion, drought, trade decline)",
+     "marks": 1
+    },
+    {
+     "description": "Nguni incursion example 1 (e.g. Zwangendaba)",
+     "marks": 1
+    },
+    {
+     "description": "Nguni incursion example 2 (e.g. Nyamazana or Ndebele)",
+     "marks": 1
+    },
+    {
+     "description": "Effects of incursions: depopulation/disruption",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned judgement",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The same period of upheaval had different names among the Nguni and the Sotho. Give both names and their meanings.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mfecane",
+   "subtopic": "Meaning of Mfecane",
+   "source_pages": [
+    56
+   ],
+   "reference_answer": "The Nguni called it Mfecane, meaning 'the crushing'/time of trouble; the Sotho-Tswana called it Difaqane (Difaqane/Lifaqane), meaning the time of crushing/forced migration (hammering).",
+   "rubric": [
+    {
+     "description": "Mfecane – Nguni name with meaning (crushing/time of trouble)",
+     "marks": 1
+    },
+    {
+     "description": "Difaqane – Sotho name with meaning (time of crushing/scattering)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain three causes of the Mfecane in Nguniland in the late eighteenth and early nineteenth centuries.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mfecane",
+   "subtopic": "Causes",
+   "source_pages": [
+    57,
+    59
+   ],
+   "reference_answer": "Any three, each explained: (1) Population growth caused land shortage and competition for arable land and grazing. (2) A severe drought/famine (the Madlathule famine) made competition for food and land intense. (3) Ambitious leaders – Dingiswayo, Zwide, Sobhuza and later Tshaka – wanted to dominate others and build large states. (4) Competition to control the ivory and other trade with the Portuguese at Delagoa Bay, which encouraged standing armies. (5) New military tactics and age regiments made warfare more destructive. (6) Desire to acquire cattle through raiding. (7) Pressure from Boer expansion and slave raiding on the frontier.",
+   "rubric": [
+    {
+     "description": "Cause 1 identified",
+     "marks": 1
+    },
+    {
+     "description": "Cause 1 explained",
+     "marks": 1
+    },
+    {
+     "description": "Cause 2 identified",
+     "marks": 1
+    },
+    {
+     "description": "Cause 2 explained",
+     "marks": 1
+    },
+    {
+     "description": "Cause 3 identified",
+     "marks": 1
+    },
+    {
+     "description": "Cause 3 explained",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes date the Madlathule drought to 1795; most historians place the Madlathule famine around 1800-1803, so no exact year is required in the answer."
+  },
+  {
+   "question_text": "Which leader took his followers, the Kololo, northwards during the Mfecane and settled in what is now Zambia?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Mfecane",
+   "subtopic": "Groups displaced",
+   "source_pages": [
+    56,
+    57
+   ],
+   "reference_answer": "B — Sebetwane led the Kololo to the upper Zambezi (Zambia). Zwangendaba led the Ngoni across the Zambezi, Soshangane founded Gaza in Mozambique and Moshoeshoe built the Sotho kingdom in Lesotho.",
+   "rubric": [],
+   "options": {
+    "A": "Zwangendaba",
+    "B": "Sebetwane",
+    "C": "Soshangane",
+    "D": "Moshoeshoe"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "Explain four ways in which Dingiswayo of the Mthethwa contributed to Tshaka's rise to power.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu State under Tshaka",
+   "subtopic": "Rise of Tshaka",
+   "source_pages": [
+    61,
+    62
+   ],
+   "reference_answer": "Tshaka was recruited into Dingiswayo's army (about 1810) and promoted to regimental commander, gaining military experience; he advised Dingiswayo on military matters and developed his innovations in that army; when Senzangakhona died (1816) Dingiswayo had Tshaka's half-brother Sigujana killed and installed Tshaka as Zulu chief; Tshaka learned from Dingiswayo's ideas (regiments, large state-building); when Dingiswayo was killed by Zwide's Ndwandwe (1818) Tshaka took over the leaderless Mthethwa confederacy and combined it with the Zulu.",
+   "rubric": [
+    {
+     "description": "Recruitment and promotion in Mthethwa army",
+     "marks": 1
+    },
+    {
+     "description": "Helped install him as Zulu chief (removal of Sigujana)",
+     "marks": 1
+    },
+    {
+     "description": "Learned military/state-building ideas from Dingiswayo",
+     "marks": 1
+    },
+    {
+     "description": "Took over Mthethwa after Dingiswayo's death",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Identify three military reforms associated with Tshaka and explain the advantage each gave the Zulu army.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu State under Tshaka",
+   "subtopic": "Military reforms",
+   "source_pages": [
+    66,
+    67
+   ],
+   "reference_answer": "Any three with advantages: short stabbing spear (iklwa/assegai) – forced close combat in which the enemy's throwing spears were useless; large shield – protected the body and could hook the enemy's shield aside; fighting barefoot – greater speed and mobility; cow-horn formation – surrounded and trapped the enemy; age regiments and a standing army – permanent, trained, loyal force always ready; baggage boys – carried supplies so warriors moved fast; spies and smoke signals – surprise and communication; strict discipline (cowards executed) – soldiers fought to the death; total warfare/absorbing defeated people – destroyed rivals and increased Zulu numbers.",
+   "rubric": [
+    {
+     "description": "Reform 1",
+     "marks": 1
+    },
+    {
+     "description": "Advantage of reform 1",
+     "marks": 1
+    },
+    {
+     "description": "Reform 2",
+     "marks": 1
+    },
+    {
+     "description": "Advantage of reform 2",
+     "marks": 1
+    },
+    {
+     "description": "Reform 3",
+     "marks": 1
+    },
+    {
+     "description": "Advantage of reform 3",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"Tshaka was not a military genius; he merely copied the ideas of others.\" Discuss.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu State under Tshaka",
+   "subtopic": "Originality of Tshaka's reforms",
+   "source_pages": [
+    66,
+    67
+   ],
+   "reference_answer": "Borrowed: age regiments were already used by Nguni states; Dingiswayo had already used regiments, a standing army, the long shield, the cow-horn formation and abolished circumcision schools; Zwide and Sobhuza also had similar innovations.\nTshaka's own contribution: introduced the short stabbing assegai and close-combat fighting; total warfare – destroying enemy rulers and absorbing their people; scorched earth; use of spies and smoke signals; female regiments; uniforms/headgear; mock battles; very strict discipline; he combined and perfected all these into a far more effective, permanent military machine and used it on a bigger scale.\nConclusion: he borrowed many ideas, but his genius lay in refining, combining and ruthlessly applying them.",
+   "rubric": [
+    {
+     "description": "Borrowed idea 1 with source (e.g. regiments – Dingiswayo)",
+     "marks": 1
+    },
+    {
+     "description": "Borrowed idea 2 with source (e.g. cow-horn/long shield)",
+     "marks": 1
+    },
+    {
+     "description": "Others (Zwide, Sobhuza) also innovated",
+     "marks": 1
+    },
+    {
+     "description": "Own innovation 1 (e.g. stabbing spear)",
+     "marks": 1
+    },
+    {
+     "description": "Own innovation 2 (e.g. total warfare)",
+     "marks": 1
+    },
+    {
+     "description": "Own innovation 3 (e.g. spies, female regiments, discipline)",
+     "marks": 1
+    },
+    {
+     "description": "Argument that he combined/perfected ideas",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned conclusion",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "List three features of Tshaka's policy of 'total warfare'.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu State under Tshaka",
+   "subtopic": "Total warfare",
+   "source_pages": [
+    66,
+    67
+   ],
+   "reference_answer": "Any three: killing members of the enemy's ruling family; burning homesteads; capturing enemy cattle; destroying enemy food reserves (scorched earth); absorbing enemy women and children/young men into the Zulu state; poisoning water sources.",
+   "rubric": [
+    {
+     "description": "Killing enemy royal family",
+     "marks": 1
+    },
+    {
+     "description": "Burning homesteads",
+     "marks": 1
+    },
+    {
+     "description": "Capturing livestock",
+     "marks": 1
+    },
+    {
+     "description": "Destroying food reserves",
+     "marks": 1
+    },
+    {
+     "description": "Absorbing women/children/defeated people",
+     "marks": 1
+    },
+    {
+     "description": "Poisoning water sources",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Tshaka was assassinated in 1828. Name two of the people involved in the plot and give three reasons why opposition to him had grown.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Zulu State under Tshaka",
+   "subtopic": "Death of Tshaka",
+   "source_pages": [
+    69,
+    71
+   ],
+   "reference_answer": "Plotters (any two): Dingane and Mhlangana (his half-brothers), Mbopha (his servant/induna), Mkabayi (his father's sister/aunt). Reasons (any three): he ruled as a dictator and ignored traditional chiefs; endless military campaigns exhausted soldiers; killing of subjects for minor offences; mass executions after the death of his mother Nandi (1827); men were not allowed to marry until about 40; his relatives were ambitious and jealous of his power.",
+   "rubric": [
+    {
+     "description": "First plotter",
+     "marks": 1
+    },
+    {
+     "description": "Second plotter",
+     "marks": 1
+    },
+    {
+     "description": "Reason 1",
+     "marks": 1
+    },
+    {
+     "description": "Reason 2",
+     "marks": 1
+    },
+    {
+     "description": "Reason 3",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Why did Mzilikazi and his Khumalo followers break away from Tshaka in 1822?",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "Origins of the Ndebele",
+   "source_pages": [
+    71,
+    73
+   ],
+   "reference_answer": "Mzilikazi was sent by Tshaka to raid a Sotho chief; he kept the captured cattle (loot) instead of handing them over to Tshaka, which was an act of defiance; Tshaka sent a force to punish him, which Mzilikazi defeated; Tshaka then sent a larger force (the Umbelebele regiment), so Mzilikazi fled with a few hundred followers. Background: he resented the Zulu overlordship/wanted his own state, and Zululand was unsafe during the Mfecane.",
+   "rubric": [
+    {
+     "description": "Sent on raid against a Sotho chief",
+     "marks": 1
+    },
+    {
+     "description": "Refused to hand over the loot/cattle",
+     "marks": 1
+    },
+    {
+     "description": "Tshaka's punitive attacks",
+     "marks": 1
+    },
+    {
+     "description": "Flight / desire for own independent state",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The Ndebele left their settlement at Mosega in 1837. Give three reasons for this move.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "Migration",
+   "source_pages": [
+    73,
+    78
+   ],
+   "reference_answer": "Any three: attacks by Griqua and Kora raiders who had guns and horses; attacks by the Boers (Voortrekkers under Potgieter) in 1836–7; a combined force of Boers, Griqua, Rolong, Tlokwa and Kora attacked in 1837; earlier attacks by Dingane's Zulu (1836); Mzilikazi felt insecure; Robert Moffat advised him to move further north.",
+   "rubric": [
+    {
+     "description": "Griqua/Kora attacks",
+     "marks": 1
+    },
+    {
+     "description": "Boer attacks (Potgieter)",
+     "marks": 1
+    },
+    {
+     "description": "Combined attack of 1837",
+     "marks": 1
+    },
+    {
+     "description": "Zulu attacks under Dingane",
+     "marks": 1
+    },
+    {
+     "description": "Insecurity/protection of people",
+     "marks": 1
+    },
+    {
+     "description": "Moffat's advice",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "When the Ndebele crossed the Limpopo, Mzilikazi divided them into two groups. Explain what happened during their separation and how Mzilikazi reacted when he rejoined the main group.",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "The Nkulumane crisis",
+   "source_pages": [
+    73,
+    75
+   ],
+   "reference_answer": "One group (old people, women, children, cattle and Mzilikazi's sons Nkulumane and Lobengula) under Gundwane Ndiweni went directly north and settled near the Matopo hills. Mzilikazi led the fighting men through Ngwato territory towards the Zambezi in pursuit of the Kololo, but failed to defeat them. After about two years without news, the main group's indunas assumed Mzilikazi was dead and installed Nkulumane as king. When Mzilikazi returned (about 1840) he treated this as treason: he executed Gundwane and the indunas involved at Ntaba yezinduna (Thabayezinduna); Nkulumane disappeared – either killed or sent back to Zululand.",
+   "rubric": [
+    {
+     "description": "Main group under Gundwane went to Matopo area",
+     "marks": 1
+    },
+    {
+     "description": "Mzilikazi's group went north after the Kololo",
+     "marks": 1
+    },
+    {
+     "description": "Nkulumane installed as king in his absence",
+     "marks": 1
+    },
+    {
+     "description": "Mzilikazi returned c.1840 and saw it as treason",
+     "marks": 1
+    },
+    {
+     "description": "Execution of indunas at Thabayezinduna / fate of Nkulumane",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes (p.73) print the year of Mzilikazi's return as '1940'; this is a typing error for about 1840."
+  },
+  {
+   "question_text": "Ndebele society was divided into three groups (castes). Name each group, state who belonged to it, and state its rank.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "Social organisation",
+   "source_pages": [
+    83
+   ],
+   "reference_answer": "Zansi – the highest group, descendants of the original Nguni/Khumalo who came from Zululand (about 15%). Enhla – the middle group, Sotho, Tswana and other people incorporated south of the Limpopo during the migration (about 25%). Hole – the lowest group, Shona, Kalanga and other people incorporated after settlement in Zimbabwe (the majority, about 60%).",
+   "rubric": [
+    {
+     "description": "Zansi named",
+     "marks": 1
+    },
+    {
+     "description": "Zansi: original Nguni, top rank",
+     "marks": 1
+    },
+    {
+     "description": "Enhla named",
+     "marks": 1
+    },
+    {
+     "description": "Enhla: Sotho/Tswana absorbed on the way, middle rank",
+     "marks": 1
+    },
+    {
+     "description": "Hole named",
+     "marks": 1
+    },
+    {
+     "description": "Hole: Shona/Kalanga absorbed in Zimbabwe, lowest rank",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"Mzilikazi kept the Ndebele state together mainly by military force.\" To what extent is this true?",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "Consolidation of Ndebele rule",
+   "source_pages": [
+    79,
+    83,
+    86
+   ],
+   "reference_answer": "Military methods: the state was organised along military lines with regimental towns under indunas; age regiments and a strong army; raiding of Shona chiefs who resisted; young men from vassal chiefdoms conscripted so chiefs could not build armies; superior tactics; absolute power over life and death.\nOther methods: incorporated cooperative Shona chiefs as tributary vassals; loaned cattle (mafisa) to win loyalty; tribute and redistribution of booty; royal women in military towns acted as informers; regular visits to provinces; homesteads kept within reach of the capital; annual inxwala ceremony unified regiments; Ndebele made the common language; respect for Mwari/Mlimo shrines and Shona mhondoro mediums; marriage to Nyamazana; dealt with the 1840-42 rebels; personal leadership and the shared experience of the long trek.\nConclusion: force was central but backed by economic, religious and administrative measures.",
+   "rubric": [
+    {
+     "description": "Military organisation/regimental towns",
+     "marks": 1
+    },
+    {
+     "description": "Army used for raiding/suppressing resistance",
+     "marks": 1
+    },
+    {
+     "description": "Conscription of Shona youth to weaken chiefs",
+     "marks": 1
+    },
+    {
+     "description": "Non-military: vassal chiefs and tribute",
+     "marks": 1
+    },
+    {
+     "description": "Non-military: mafisa cattle loaning",
+     "marks": 1
+    },
+    {
+     "description": "Non-military: religion/inxwala/Mlimo",
+     "marks": 1
+    },
+    {
+     "description": "Non-military: language, informers or leadership",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned judgement on 'to what extent'",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What name did the Ndebele give to the practice of lending cattle to subjects and vassal chiefs to win their loyalty?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Ndebele State",
+   "subtopic": "Economy",
+   "source_pages": [
+    81,
+    83
+   ],
+   "reference_answer": "B — the Ndebele called cattle loaning mafisa; kuronzera is the Shona term for the same practice, nhimbe is a work party and lobola is bride price.",
+   "rubric": [],
+   "options": {
+    "A": "Kuronzera",
+    "B": "Mafisa",
+    "C": "Nhimbe",
+    "D": "Lobola"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "Name the three social classes of the Gaza state and say who belonged to the lowest class.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Gaza State",
+   "subtopic": "Social organisation",
+   "source_pages": [
+    90,
+    92
+   ],
+   "reference_answer": "The Gaza-Nguni (BaNgoni) – the ruling class of original Nguni; the BaTshangane – absorbed people who adopted Nguni language and customs; the BaThonga (Amabuyandlela) – the lowest class, made up of local Ndau, Chopi, Manyika and others who did not adopt Nguni culture and could not join the regular army. (Award 1 for naming all three classes correctly, 1 for the lowest class name, 1 for its membership.)",
+   "rubric": [
+    {
+     "description": "All three classes named",
+     "marks": 1
+    },
+    {
+     "description": "Lowest class identified as BaThonga/Amabuyandlela",
+     "marks": 1
+    },
+    {
+     "description": "Its members: local Ndau, Chopi, Manyika etc. who kept their own culture",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Soshangane's Gaza state expanded by conquest after he settled in southern Mozambique. In which century did this expansion take place, and describe two ways in which Soshangane extended his power over the Portuguese and his African neighbours.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Gaza State",
+   "subtopic": "Expansion",
+   "source_pages": [
+    87,
+    88
+   ],
+   "reference_answer": "The nineteenth century (mainly the 1830s–1840s, after the Ndwandwe defeat of 1819). Ways (any two): he defeated Portuguese settlements and forced Portuguese prazeros (e.g. around Sofala and the Zambezi) to pay him tribute; he overran the Gorongosa area and the land from Sena to the Zambezi delta; he conquered the Ndau, Manyika, Chopi and other peoples and made them tributaries; he used age regiments and raiding.",
+   "rubric": [
+    {
+     "description": "Nineteenth century / 1830s-1840s",
+     "marks": 1
+    },
+    {
+     "description": "Way 1 (e.g. Portuguese prazeros forced to pay tribute)",
+     "marks": 1
+    },
+    {
+     "description": "Way 2 (e.g. conquest of Ndau/Manyika/Chopi)",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes (p.88) print the dates of Soshangane's victories as 1442, 1444 and 1449, which are impossible for a state founded after 1819; they should be in the 1830s-1840s. The exact years are not required."
+  },
+  {
+   "question_text": "Name the two mission stations opened by the London Missionary Society in Matabeleland in the nineteenth century, with the year each was founded.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionary activities in Zimbabwe 1850-1900",
+   "subtopic": "LMS",
+   "source_pages": [
+    97,
+    99
+   ],
+   "reference_answer": "Inyati, founded in 1859 (by J.S. Moffat and others), and Hope Fountain, founded in 1870.",
+   "rubric": [
+    {
+     "description": "Inyati, 1859",
+     "marks": 1
+    },
+    {
+     "description": "Hope Fountain, 1870",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Describe three problems that early missionaries in Zimbabwe faced between 1850 and 1900 and explain how they tried to overcome each one.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionary activities in Zimbabwe 1850-1900",
+   "subtopic": "Problems of missionaries",
+   "source_pages": [
+    99,
+    101
+   ],
+   "reference_answer": "Possible pairs: language barrier – learned local languages, used interpreters and sign language, used African evangelists; tropical diseases such as malaria – built clinics, used medicine, abandoned unhealthy stations like Pandamatenga; shortage of familiar food and supplies – grew their own crops; hostility and distrust from rulers (e.g. Lobengula delaying permission or expelling Coillard) – built friendships with chiefs, did useful work like repairing guns and writing letters; few converts because people valued their own religion – opened schools and taught literacy and skills; poor roads – built roads; some supported colonisation to make their work easier.",
+   "rubric": [
+    {
+     "description": "Problem 1",
+     "marks": 1
+    },
+    {
+     "description": "Solution to problem 1",
+     "marks": 1
+    },
+    {
+     "description": "Problem 2",
+     "marks": 1
+    },
+    {
+     "description": "Solution to problem 2",
+     "marks": 1
+    },
+    {
+     "description": "Problem 3",
+     "marks": 1
+    },
+    {
+     "description": "Solution to problem 3",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain four reasons why the Ndebele rulers and people were reluctant to accept Christianity before 1890.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionary activities in Zimbabwe 1850-1900",
+   "subtopic": "African resistance to missionaries",
+   "source_pages": [
+    99,
+    102,
+    103
+   ],
+   "reference_answer": "Any four: they did not want to abandon their traditional religion; Christianity condemned practices central to Ndebele society such as raiding, polygamy and the caste system, which threatened the state's economy and power; rulers feared converts would become disloyal and undermine royal authority, so Mzilikazi and Lobengula discouraged conversion; missionaries were suspected of being spies or agents of colonisation; missionaries were blamed for disasters such as drought and cattle disease; mission teaching seemed irrelevant to African life; language and literacy difficulties.",
+   "rubric": [
+    {
+     "description": "Attachment to traditional religion",
+     "marks": 1
+    },
+    {
+     "description": "Condemnation of raiding/polygamy/caste system",
+     "marks": 1
+    },
+    {
+     "description": "Rulers feared loss of loyalty/authority",
+     "marks": 1
+    },
+    {
+     "description": "Suspicion of colonial aims/spying",
+     "marks": 1
+    },
+    {
+     "description": "Blamed for natural disasters",
+     "marks": 1
+    },
+    {
+     "description": "Teaching seemed irrelevant/language difficulties",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "\"Missionaries did more to prepare the way for colonial rule than to spread Christianity in Zimbabwe before 1900.\" Discuss.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionary activities in Zimbabwe 1850-1900",
+   "subtopic": "Missionaries and colonisation",
+   "source_pages": [
+    103,
+    104
+   ],
+   "reference_answer": "For: Robert Moffat's friendship with Mzilikazi opened the way for other whites; J.S. Moffat signed the Moffat Treaty (February 1888) which cancelled the Grobler Treaty; Charles Helm persuaded Lobengula to sign the Rudd Concession (October 1888) and interpreted for the Rudd team; missionaries sent home reports of mineral wealth and 'pagan' practices that encouraged intervention; mission stations hosted concession seekers and hunters; some missionaries welcomed the destruction of the Ndebele state.\nAgainst: they built churches, schools and clinics; translated scriptures and wrote local languages down; taught literacy and skills such as carpentry; made some converts, especially in Mashonaland; their aims were mainly religious and humanitarian; yet before 1890 they made very few converts in Matabeleland.\nConclusion: their religious success was limited before colonisation, while their political role was significant.",
+   "rubric": [
+    {
+     "description": "Moffat friendship/Moffat Treaty role",
+     "marks": 1
+    },
+    {
+     "description": "Helm and the Rudd Concession",
+     "marks": 1
+    },
+    {
+     "description": "Reports encouraging colonisation / hosting whites",
+     "marks": 1
+    },
+    {
+     "description": "Further imperialist role",
+     "marks": 1
+    },
+    {
+     "description": "Religious work: churches/converts",
+     "marks": 1
+    },
+    {
+     "description": "Educational/medical/literacy work",
+     "marks": 1
+    },
+    {
+     "description": "Limited conversion success before 1890",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned conclusion",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which missionary acted as interpreter and helped persuade Lobengula to sign the Rudd Concession in October 1888?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "Missionary activities in Zimbabwe 1850-1900",
+   "subtopic": "Missionaries and the Rudd Concession",
+   "source_pages": [
+    99,
+    104
+   ],
+   "reference_answer": "B — Rev. Charles Helm of the LMS at Hope Fountain interpreted and advised Lobengula to sign the Rudd Concession.",
+   "rubric": [],
+   "options": {
+    "A": "Robert Moffat",
+    "B": "Charles Helm",
+    "C": "Thomas Morgan Thomas",
+    "D": "Francois Coillard"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "Distinguish between the 'scramble' for Africa and the 'partition' of Africa.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Scramble for and partition of Southern Africa",
+   "subtopic": "Key terms",
+   "source_pages": [
+    105
+   ],
+   "reference_answer": "The scramble was the rush/competition among European powers to acquire colonies in Africa (late 19th century). Partition was the actual division of African territory among those powers, with boundaries drawn between their colonies.",
+   "rubric": [
+    {
+     "description": "Scramble: rush/competition for colonies",
+     "marks": 1
+    },
+    {
+     "description": "Partition: division of territory/boundaries among powers",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State five decisions or principles agreed at the Berlin Conference of 1884-85.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Scramble for and partition of Southern Africa",
+   "subtopic": "Berlin Conference",
+   "source_pages": [
+    109,
+    111
+   ],
+   "reference_answer": "Any five: effective occupation was required before a claim was recognised; powers had to notify each other of new claims/protectorates; freedom of navigation on major rivers such as the Congo and Niger; the slave trade and slavery were to be suppressed; King Leopold's claim to the Congo was recognised; existing spheres of influence were recognised; treaties with local rulers were to serve as the legal basis for occupation; disputes were to be settled peacefully; boundaries were to be drawn. (Note: no Africans were invited.)",
+   "rubric": [
+    {
+     "description": "Effective occupation",
+     "marks": 1
+    },
+    {
+     "description": "Notification of claims",
+     "marks": 1
+    },
+    {
+     "description": "Free navigation of Congo/Niger rivers",
+     "marks": 1
+    },
+    {
+     "description": "Suppression of slave trade",
+     "marks": 1
+    },
+    {
+     "description": "Recognition of Leopold's Congo",
+     "marks": 1
+    },
+    {
+     "description": "Recognition of existing spheres",
+     "marks": 1
+    },
+    {
+     "description": "Treaties with local rulers as legal basis",
+     "marks": 1
+    },
+    {
+     "description": "Peaceful settlement of disputes",
+     "marks": 1
+    },
+    {
+     "description": "Drawing boundaries",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain why Britain declared a protectorate over Bechuanaland (Botswana) in 1885.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Scramble for and partition of Southern Africa",
+   "subtopic": "Anglo-German and Anglo-Boer rivalry",
+   "source_pages": [
+    109,
+    114,
+    116
+   ],
+   "reference_answer": "To keep open the 'Missionary Road' (road to the north) from the Cape into the interior; to stop the Boers expanding westwards – they had set up the republics of Stellaland and Goshen; to prevent Germany, which had taken South West Africa (Namibia), from linking up with the Boer Transvaal and blocking British expansion; to protect Rhodes's Cape-to-Cairo plans; Khama of the Ngwato also wanted British protection against Ndebele raids and Boers.",
+   "rubric": [
+    {
+     "description": "Keep Missionary Road open",
+     "marks": 1
+    },
+    {
+     "description": "Stop Boer westward expansion (Stellaland/Goshen)",
+     "marks": 1
+    },
+    {
+     "description": "Prevent German link-up from Namibia",
+     "marks": 1
+    },
+    {
+     "description": "Cape-to-Cairo ambition",
+     "marks": 1
+    },
+    {
+     "description": "Khama's request for protection",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "In which year did Lobengula sign a treaty of friendship with Piet Grobler, a representative of the Transvaal (South African Republic)?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Treaties",
+   "source_pages": [
+    119,
+    121
+   ],
+   "reference_answer": "B — the Grobler Treaty was signed in 1887; it was cancelled by the Moffat Treaty of February 1888.",
+   "rubric": [],
+   "options": {
+    "A": "1870",
+    "B": "1887",
+    "C": "1889",
+    "D": "1893"
+   },
+   "correct_option": "B"
+  },
+  {
+   "question_text": "Give four reasons why John Smith Moffat was in a strong position to persuade Lobengula to sign the Moffat Treaty in 1888.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Moffat Treaty",
+   "source_pages": [
+    123
+   ],
+   "reference_answer": "Moffat had worked among the Ndebele for a long time (he helped found Inyati); Lobengula trusted him as an honest man; his father Robert Moffat had been a close friend of Mzilikazi; Robert Moffat and Mzilikazi had made an earlier agreement, so Lobengula thought he was merely renewing an old friendship; he spoke the language; he represented the British (Queen) whom Lobengula saw as a possible protector against the Boers.",
+   "rubric": [
+    {
+     "description": "Long work among the Ndebele",
+     "marks": 1
+    },
+    {
+     "description": "Lobengula trusted him",
+     "marks": 1
+    },
+    {
+     "description": "Father Robert Moffat friend of Mzilikazi",
+     "marks": 1
+    },
+    {
+     "description": "Seen as renewing an old agreement",
+     "marks": 1
+    },
+    {
+     "description": "Spoke the language",
+     "marks": 1
+    },
+    {
+     "description": "Represented the British/protection",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Distinguish between the written terms and the verbal promises of the Rudd Concession of 1888. Give three of each.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Rudd Concession",
+   "source_pages": [
+    124
+   ],
+   "reference_answer": "Written terms (any three): exclusive rights to all minerals in Lobengula's kingdom granted to Rudd, Maguire and Thompson (for Rhodes); power to do all things necessary to win the minerals (and to exclude rivals); Lobengula to receive £100 a month; 1,000 rifles and 100,000 rounds of ammunition; a gunboat on the Zambezi or £500 instead. Verbal promises (any three): no more than ten white men would come to dig; they would dig in one place/hole only and not near towns; they would surrender their weapons and obey Lobengula's laws; they would fight in defence of the Ndebele state if needed; the whites would not stay permanently.",
+   "rubric": [
+    {
+     "description": "Written term 1",
+     "marks": 1
+    },
+    {
+     "description": "Written term 2",
+     "marks": 1
+    },
+    {
+     "description": "Written term 3",
+     "marks": 1
+    },
+    {
+     "description": "Verbal promise 1",
+     "marks": 1
+    },
+    {
+     "description": "Verbal promise 2",
+     "marks": 1
+    },
+    {
+     "description": "Verbal promise 3",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"Lobengula was tricked into signing the Rudd Concession.\" Assess the evidence for and against this view.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 10,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Was Lobengula cheated?",
+   "source_pages": [
+    124,
+    125,
+    129
+   ],
+   "reference_answer": "Evidence that he was tricked: the verbal promises (ten men, one hole, no permanent settlement) were never written into the document; instead a whole pioneer column came in 1890; Lobengula was illiterate and could not read the legal wording; the Rudd team were experienced negotiators and used the Queen's name; his trusted indunas (Lotshe) were bribed; the missionary interpreter Helm was biased; promised items such as the gunboat were never delivered; Lobengula later sent envoys (Babayane and Mshete) to London and wrote to the Queen to protest, and executed Lotshe; the version shown in Britain differed from his understanding.\nEvidence against: he gained money (£100 a month) and rifles he wanted; he hoped for British protection against Boers and others and thought he was keeping rival concession seekers out; he was an experienced diplomat who had dealt with many concession seekers; he later signed the Lippert Concession himself; some argue he claimed to be cheated only after his diplomacy failed.\nJudgement required.",
+   "rubric": [
+    {
+     "description": "Verbal promises omitted from written text",
+     "marks": 1
+    },
+    {
+     "description": "Illiteracy/reliance on interpreters",
+     "marks": 1
+    },
+    {
+     "description": "Bribery of indunas (Lotshe)",
+     "marks": 1
+    },
+    {
+     "description": "Promised items not delivered / column instead of ten men",
+     "marks": 1
+    },
+    {
+     "description": "His protests afterwards (envoys to London, letters)",
+     "marks": 1
+    },
+    {
+     "description": "Against: he wanted money/rifles",
+     "marks": 1
+    },
+    {
+     "description": "Against: sought British protection / keep rivals out",
+     "marks": 1
+    },
+    {
+     "description": "Against: experienced diplomat / signed Lippert concession later",
+     "marks": 1
+    },
+    {
+     "description": "Balanced use of evidence",
+     "marks": 1
+    },
+    {
+     "description": "Reasoned judgement",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State four powers or duties given to the British South Africa Company by the Royal Charter of 1889.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "Royal Charter",
+   "source_pages": [
+    128,
+    129
+   ],
+   "reference_answer": "Any four: to govern and maintain peace and order; to set up a police force; to make roads, railways, telegraphs and harbours; to grant mining concessions and land; to establish banks; to promote trade and commerce; to respect local customs, laws and religion; to abolish the slave trade; to ban the sale of liquor to Africans.",
+   "rubric": [
+    {
+     "description": "Maintain peace/order and govern",
+     "marks": 1
+    },
+    {
+     "description": "Police force",
+     "marks": 1
+    },
+    {
+     "description": "Roads/railways/telegraphs/harbours",
+     "marks": 1
+    },
+    {
+     "description": "Grant mining concessions/land",
+     "marks": 1
+    },
+    {
+     "description": "Establish banks",
+     "marks": 1
+    },
+    {
+     "description": "Promote trade",
+     "marks": 1
+    },
+    {
+     "description": "Respect local customs and religion",
+     "marks": 1
+    },
+    {
+     "description": "Abolish slave trade",
+     "marks": 1
+    },
+    {
+     "description": "Ban sale of liquor to Africans",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Describe the journey of the Pioneer Column into Mashonaland in 1890, naming the forts it built in order and stating three security precautions it took.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The colonisation of Zimbabwe",
+   "subtopic": "The Pioneer Column",
+   "source_pages": [
+    130,
+    132
+   ],
+   "reference_answer": "The column of about 200 pioneers and 500 BSA Company police, guided by the hunter F.C. Selous, set out from the Macloutsie River in Bechuanaland in June 1890 and avoided the heart of Matabeleland. Forts in order: Fort Tuli (on the Shashe), Fort Victoria (August 1890), Fort Charter, and Fort Salisbury, where the Union Jack was raised in September 1890. Precautions (any three): armed and trained men with police escort; Maxim guns and seven-pounders; nightly laagers of wagons; a searchlight/lamps at night; mounted scouts and patrols ahead; forts along the route; Ngwato auxiliaries; deliberately avoided Ndebele territory.",
+   "rubric": [
+    {
+     "description": "Composition/guide (pioneers, police, Selous)",
+     "marks": 1
+    },
+    {
+     "description": "Forts Tuli and Victoria in correct order",
+     "marks": 1
+    },
+    {
+     "description": "Forts Charter and Salisbury in correct order",
+     "marks": 1
+    },
+    {
+     "description": "Precaution 1",
+     "marks": 1
+    },
+    {
+     "description": "Precaution 2",
+     "marks": 1
+    },
+    {
+     "description": "Precaution 3",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes (p.132) give 21 September 1890 as the date the column reached Fort Salisbury; the standard date for raising the flag at Fort Salisbury is 12 September 1890 (now commemorated as Pioneer/Occupation Day). Only the month is required."
+  },
+  {
+   "question_text": "Explain how events around Fort Victoria in 1893 helped to bring about the Anglo-Ndebele War.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Anglo-Ndebele War 1893-4",
+   "subtopic": "Causes - the Victoria incident",
+   "source_pages": [
+    137,
+    138
+   ],
+   "reference_answer": "Shona chiefs near Fort Victoria stopped paying tribute to Lobengula and some (e.g. Gomala) cut the Company's telegraph wire, while others raided cattle belonging to the king; in July 1893 Lobengula sent an impi to punish them, and Ndebele warriors killed Shona people, including servants working for whites, in and around Fort Victoria; the whites saw this as a challenge to Company authority and the boundary between Mashonaland and Matabeleland; Captain Lendy's men fired on the withdrawing Ndebele under Mgandani; Jameson used the incident as an excuse to prepare for war.",
+   "rubric": [
+    {
+     "description": "Shona refusal of tribute / telegraph wire cutting / cattle",
+     "marks": 1
+    },
+    {
+     "description": "Ndebele punitive raid near Fort Victoria",
+     "marks": 1
+    },
+    {
+     "description": "Lendy-Mgandani clash",
+     "marks": 1
+    },
+    {
+     "description": "Jameson/Company used it as a pretext for war",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain six reasons why the Ndebele were defeated in the war of 1893-4.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Anglo-Ndebele War 1893-4",
+   "subtopic": "Reasons for Ndebele defeat",
+   "source_pages": [
+    140,
+    141
+   ],
+   "reference_answer": "Any six: the Company forces had Maxim guns and seven-pounder field guns, which caused heavy losses at the Shangani and Bembesi (Mbembesi) battles; the Ndebele relied on mass frontal (conventional) attacks instead of guerrilla tactics; the whites fought from laagers which were hard to penetrate; the whites were mounted and used wagons, so were more mobile; they received supplies and reinforcements from the south; Shona and Tswana (Khama's) auxiliaries helped the Company; many Ndebele warriors were away raiding across the Zambezi; not all Ndebele took part/lack of unity; Lobengula's flight from Bulawayo demoralised the warriors; smallpox; the Ndebele and Shona did not unite against the common enemy.",
+   "rubric": [
+    {
+     "description": "Maxim guns/field guns",
+     "marks": 1
+    },
+    {
+     "description": "Conventional frontal attacks",
+     "marks": 1
+    },
+    {
+     "description": "Laagers",
+     "marks": 1
+    },
+    {
+     "description": "Horses and wagons - mobility",
+     "marks": 1
+    },
+    {
+     "description": "Supplies from the south",
+     "marks": 1
+    },
+    {
+     "description": "African auxiliaries for the Company",
+     "marks": 1
+    },
+    {
+     "description": "Warriors away raiding",
+     "marks": 1
+    },
+    {
+     "description": "Disunity/not all took part",
+     "marks": 1
+    },
+    {
+     "description": "Lobengula's flight demoralised",
+     "marks": 1
+    },
+    {
+     "description": "Smallpox",
+     "marks": 1
+    },
+    {
+     "description": "No Ndebele-Shona cooperation",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Briefly describe what happened to the Shangani Patrol led by Major Allan Wilson in December 1893.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The Anglo-Ndebele War 1893-4",
+   "subtopic": "The Shangani Patrol",
+   "source_pages": [
+    140
+   ],
+   "reference_answer": "After Bulawayo fell, Forbes's column pursued the fleeing Lobengula. Wilson crossed the Shangani River with a small patrol and caught up with Lobengula's party; a message of surrender (and gold) sent by Lobengula had not been passed on by troopers. Wilson asked for reinforcements, but only Captain Borrow and about 20 men joined him; the river then flooded, cutting them off from Forbes. The Ndebele attacked and killed Wilson's and Borrow's men (about 34), except for a few scouts who escaped; Lobengula was never captured and is said to have died soon afterwards (reportedly of smallpox).",
+   "rubric": [
+    {
+     "description": "Pursuit of Lobengula across the Shangani",
+     "marks": 1
+    },
+    {
+     "description": "Only Borrow with about 20 men as reinforcement",
+     "marks": 1
+    },
+    {
+     "description": "River flooded – cut off from Forbes",
+     "marks": 1
+    },
+    {
+     "description": "Patrol wiped out; Lobengula not captured",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State three grievances that were shared by both the Ndebele and the Shona before the risings of 1896.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Causes",
+   "source_pages": [
+    143,
+    144
+   ],
+   "reference_answer": "Any three: loss of land to settlers; loss of cattle (seizure of cattle after 1893, and cattle killed in rinderpest control); forced labour on farms and mines; heavy taxes such as hut tax; brutal African police during tax collection; settler abuse of African women; unjust justice system favouring whites; natural disasters (rinderpest, drought, locusts) blamed on whites; spirit mediums urging resistance.",
+   "rubric": [
+    {
+     "description": "Land loss",
+     "marks": 1
+    },
+    {
+     "description": "Cattle loss",
+     "marks": 1
+    },
+    {
+     "description": "Forced labour",
+     "marks": 1
+    },
+    {
+     "description": "Taxes (hut tax)",
+     "marks": 1
+    },
+    {
+     "description": "Police brutality",
+     "marks": 1
+    },
+    {
+     "description": "Abuse of women",
+     "marks": 1
+    },
+    {
+     "description": "Unjust courts",
+     "marks": 1
+    },
+    {
+     "description": "Natural disasters blamed on whites",
+     "marks": 1
+    },
+    {
+     "description": "Influence of spirit mediums",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain how the Jameson Raid of 1895-6 influenced the timing of the Ndebele rising of March 1896.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Jameson Raid",
+   "source_pages": [
+    143,
+    144
+   ],
+   "reference_answer": "Jameson took most of the Company's police from Rhodesia for his raid into the Transvaal (December 1895–January 1896); the raid failed and Jameson and his men were captured by the Boers; this left the settlers in Matabeleland with very few armed police, and showed that the whites could be defeated, so the Ndebele seized the opportunity to rise in March 1896.",
+   "rubric": [
+    {
+     "description": "Police taken from the colony for the raid into Transvaal",
+     "marks": 1
+    },
+    {
+     "description": "Raid failed / Jameson captured by Boers",
+     "marks": 1
+    },
+    {
+     "description": "Colony left weakly defended – Ndebele seized the chance",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "\"The Shona resisted the settlers for longer than the Ndebele did in 1896-7.\" Explain why the Shona were able to hold out for so long.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Shona resistance",
+   "source_pages": [
+    150,
+    152
+   ],
+   "reference_answer": "Reasons: Shona chiefs fought separately in many small centres, so the settlers had to defeat each one in turn; they used guerrilla tactics – ambushes, night attacks, hit-and-run; they used fortified hills and caves (e.g. Makoni's Gwindingwi, Mangwende's stronghold) and had stored food there; they knew the hilly terrain; spirit mediums such as Nehanda and Kaguvi coordinated and encouraged resistance; they had some guns obtained through Portuguese trade and captured rifles; whole communities including women took part. Settler weaknesses: the rising surprised the whites, who thought the Shona peaceful; many police had been lost in the Jameson Raid; Company resources were stretched by the Matabeleland fighting and finances were weak; imperial troops (e.g. under Alderson) had to be brought in. Settlers eventually won with dynamite, scorched earth and the capture of leaders (Mashayamombe, Kaguvi, Nehanda).",
+   "rubric": [
+    {
+     "description": "Decentralised resistance by separate chiefs",
+     "marks": 1
+    },
+    {
+     "description": "Guerrilla tactics",
+     "marks": 1
+    },
+    {
+     "description": "Fortified hills/caves with stored food",
+     "marks": 1
+    },
+    {
+     "description": "Knowledge of terrain",
+     "marks": 1
+    },
+    {
+     "description": "Role of spirit mediums in coordination",
+     "marks": 1
+    },
+    {
+     "description": "Guns from Portuguese trade/captured",
+     "marks": 1
+    },
+    {
+     "description": "Settler weaknesses (surprise, Jameson Raid losses, stretched resources)",
+     "marks": 1
+    },
+    {
+     "description": "Explains eventual end (dynamite, scorched earth, capture of leaders)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Rhodes negotiated with Ndebele leaders in the Matopo hills in 1896. Give three reasons why he chose to negotiate and two things the Ndebele were promised.",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 5,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Matopo Indaba",
+   "source_pages": [
+    146,
+    148
+   ],
+   "reference_answer": "Reasons (any three): the Ndebele were fighting from the Matopo hills using guerrilla methods that were hard to defeat; the war was very costly to the BSA Company and farms and mines had stopped producing; the British government was unwilling to keep paying for troops; there were calls in Britain to withdraw the Company's charter; the settlers were losing men and resources. Promises (any two): settler forces would be withdrawn and replaced by a regular police force; Ndebele chiefs/indunas would be recognised and some given Company jobs/salaries; no Shona police would serve in Matabeleland without Ndebele agreement; grain/food and seed would be given; grievances would be looked into.",
+   "rubric": [
+    {
+     "description": "Reason 1",
+     "marks": 1
+    },
+    {
+     "description": "Reason 2",
+     "marks": 1
+    },
+    {
+     "description": "Reason 3",
+     "marks": 1
+    },
+    {
+     "description": "Promise 1",
+     "marks": 1
+    },
+    {
+     "description": "Promise 2",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The spirit medium of Nehanda (Charwe) was captured after the 1896-7 rising and executed. In which year did the execution take place?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Results",
+   "source_pages": [
+    151,
+    153
+   ],
+   "reference_answer": "C — Charwe, the Nehanda medium, and Kaguvi were tried and hanged in Salisbury in April 1898.",
+   "rubric": [],
+   "options": {
+    "A": "1896",
+    "B": "1897",
+    "C": "1898",
+    "D": "1903"
+   },
+   "correct_option": "C",
+   "uncertain": true,
+   "uncertainty_reason": "The notes (p.151) say Nehanda was executed in April 1897. Historical records show she was captured in late 1897 and hanged on 27 April 1898; the answer follows the records."
+  },
+  {
+   "question_text": "Explain three ways in which spirit mediums contributed to the First Chimurenga in Mashonaland.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "History",
+   "form": "Form 1-2",
+   "topic": "The First Chimurenga 1896-7",
+   "subtopic": "Role of religious leaders",
+   "source_pages": [
+    150,
+    151,
+    152
+   ],
+   "reference_answer": "Any three: they explained disasters (rinderpest, drought, locusts) as caused by the whites and said they would end if the whites were driven out; they spread the call to rise and coordinated separate chiefdoms (e.g. through messengers and fire signals); mediums such as Kaguvi and Nehanda directly organised fighting in areas like Mazowe and Chishawasha; they promised protection/immunity from bullets and victory, boosting morale; they provided medicines and advised on strategy.",
+   "rubric": [
+    {
+     "description": "Blamed disasters on whites",
+     "marks": 1
+    },
+    {
+     "description": "Spread the call/coordinated chiefdoms",
+     "marks": 1
+    },
+    {
+     "description": "Kaguvi/Nehanda organised fighting",
+     "marks": 1
+    },
+    {
+     "description": "Promised victory/immunity – morale",
+     "marks": 1
+    },
+    {
+     "description": "Medicine and strategy advice",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  }
+ ]
+}
