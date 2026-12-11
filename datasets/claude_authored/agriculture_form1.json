@@ -1,0 +1,1379 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from Form_1_Agriculture_Notes (1).pdf, pp. 1-37)",
+  "default_document": "Form_1_Agriculture_Notes (1).pdf",
+  "note": "Original questions across the whole Form 1 notes (land use and tenure, climate factors, natural regions, forests and wildlife, soil formation, texture, structure and nutrients, erosion and water conservation, crop husbandry, pests, diseases and weeds, livestock, broiler brooding, implements, fencing, yokes, records and co-operatives); book errors noted: p. 14 gives gravel as 2.0-200 mm (should be 2-20 mm, since stones are over 20 mm), p. 22 lists cassava as biennial and p. 27 lists thorn apple as perennial (it is an annual), so no questions rely on those entries.",
+  "questions": [
+    {
+      "question_text": "Chinhoyi Caves and Hwange are both protected areas in Zimbabwe. What makes an area 'protected', and which category of protected area does each belong to?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Land use",
+      "subtopic": "Protected areas",
+      "source_pages": [
+        1
+      ],
+      "reference_answer": "A protected area is land chosen by national authorities as a reserve, protected by law with limited public access. Chinhoyi Caves is a natural monument; Hwange is a national park.",
+      "rubric": [
+        {
+          "description": "Protected by law/limited access, set aside by national authorities",
+          "marks": 1
+        },
+        {
+          "description": "Chinhoyi Caves - natural monument",
+          "marks": 1
+        },
+        {
+          "description": "Hwange - national park",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare freehold tenure and communal tenure in terms of who owns the land and what rights the user has.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Land tenure",
+      "subtopic": "Forms of land tenure",
+      "source_pages": [
+        2
+      ],
+      "reference_answer": "Freehold: land is owned by an individual, group or company with full property rights and control, proved by title deeds. Communal: land belongs to the state and is administered for the community by the district council and traditional leaders; users have only user rights and no title deeds.",
+      "rubric": [
+        {
+          "description": "Freehold: owned by individual/group/company",
+          "marks": 1
+        },
+        {
+          "description": "Freehold: full control, title deeds",
+          "marks": 1
+        },
+        {
+          "description": "Communal: state land under council/chiefs",
+          "marks": 1
+        },
+        {
+          "description": "Communal: user rights only, no title deeds",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe how farming in what is now Zimbabwe changed from nomadic life to settled farming before colonisation.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Land tenure",
+      "subtopic": "Pre-colonial land tenure",
+      "source_pages": [
+        2,
+        3
+      ],
+      "reference_answer": "People first lived as nomads, gathering fruit and hunting, then domesticated animals and moved around herding them. They became semi-sedentary, practising shifting cultivation: clearing bush, growing crops such as finger and pearl millet, then moving on when fertility dropped. Finally they settled permanently in homesteads (sedentary farming), growing crops and keeping animals at subsistence level.",
+      "rubric": [
+        {
+          "description": "Nomadic gathering/hunting then herding domesticated animals",
+          "marks": 1
+        },
+        {
+          "description": "Shifting cultivation described",
+          "marks": 1
+        },
+        {
+          "description": "Moved on when soil fertility was lost",
+          "marks": 1
+        },
+        {
+          "description": "Permanent settlement/sedentary subsistence farming",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Contrast the A1 and A2 resettlement models used in the land reform programme from 2000.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Land tenure",
+      "subtopic": "Resettlement models",
+      "source_pages": [
+        4
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "A1: small-scale plots of about 12-15 acres; farmers live in villages under a village chairman with shared grazing land; held under government permits. A2: large-scale commercial farms; held on 99-year leases with rent paid; owners pay rural district council levies; a 5-year development plan must be submitted before the lease is granted.",
+      "rubric": [
+        {
+          "description": "A1 small plots (about 12-15 acres)",
+          "marks": 1
+        },
+        {
+          "description": "A1 villages/communal grazing/permits",
+          "marks": 1
+        },
+        {
+          "description": "A2 large-scale commercial",
+          "marks": 1
+        },
+        {
+          "description": "A2 99-year lease/rent/development plan",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Two maize plants wilt on a hot afternoon. By evening one has recovered while the other stays limp even after watering. Name the type of wilting each plant shows and explain what causes wilting.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Wilting",
+      "source_pages": [
+        5
+      ],
+      "reference_answer": "The plant that recovered showed temporary wilting; the one that did not recover showed permanent wilting. Wilting is loss of turgidity in plant cells, which happens when water is lost by transpiration faster than the roots can absorb it.",
+      "rubric": [
+        {
+          "description": "Recovered plant - temporary wilting",
+          "marks": 1
+        },
+        {
+          "description": "Unrecovered plant - permanent wilting",
+          "marks": 1
+        },
+        {
+          "description": "Cause: transpiration rate exceeds water uptake, loss of turgidity",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain one benefit and one danger of a long spell of very humid weather for a tomato grower.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Humidity",
+      "source_pages": [
+        6
+      ],
+      "reference_answer": "Benefit: high humidity slows evaporation and transpiration, so soil holds moisture longer and plants are less likely to wilt. Danger: it encourages fungal diseases such as early and late blight of tomatoes.",
+      "rubric": [
+        {
+          "description": "Benefit: reduced evaporation/transpiration, less wilting",
+          "marks": 1
+        },
+        {
+          "description": "Danger: fungal diseases e.g. blight",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give two benefits and two harmful effects of wind in crop production.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Wind",
+      "source_pages": [
+        6
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Benefits (any two): pollinates wind-pollinated crops such as maize; disperses seeds; cools crops by increasing transpiration. Harmful effects (any two): breaks branches, damages flowers and causes lodging; increases evapotranspiration and wilting; spreads pests and diseases; causes soil erosion.",
+      "rubric": [
+        {
+          "description": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 2",
+          "marks": 1
+        },
+        {
+          "description": "Harmful effect 1",
+          "marks": 1
+        },
+        {
+          "description": "Harmful effect 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the water cycle, naming the processes by which water returns to the atmosphere and the processes by which it comes back to the ground.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Water cycle",
+      "source_pages": [
+        7
+      ],
+      "reference_answer": "Water vapour enters the atmosphere by evaporation from water bodies and soil, transpiration from plants and perspiration from animals. The vapour rises and cools, condensing into clouds. It then falls as precipitation (rain), refilling rivers, dams and soil water, which is used by plants and animals, and the cycle repeats.",
+      "rubric": [
+        {
+          "description": "Evaporation",
+          "marks": 1
+        },
+        {
+          "description": "Transpiration (and perspiration)",
+          "marks": 1
+        },
+        {
+          "description": "Condensation to form clouds",
+          "marks": 1
+        },
+        {
+          "description": "Precipitation returns water to the earth",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer wants to start a commercial tea and dairy enterprise. In which natural farming region should the farm be, and why would natural region V be unsuitable for this plan?",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Natural farming regions",
+      "source_pages": [
+        8,
+        9
+      ],
+      "reference_answer": "Region I, which has the highest rainfall (over 1 000 mm) and cool temperatures suitable for tea, dairy, forestry and fruit. Region V has very low and erratic rainfall and high temperatures, making it unsuitable for dryland crops such as tea; it is suited only to extensive cattle, goat and game ranching.",
+      "rubric": [
+        {
+          "description": "Region I",
+          "marks": 1
+        },
+        {
+          "description": "Reason: high rainfall/cool temperatures",
+          "marks": 1
+        },
+        {
+          "description": "Region V too dry/hot and erratic, only extensive ranching",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which natural farming region is described as suited to intensive crop and livestock production, including tobacco, maize and cotton, with irrigated wheat in winter?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Environmental factors",
+      "subtopic": "Natural farming regions",
+      "source_pages": [
+        9
+      ],
+      "options": {
+        "A": "Region I",
+        "B": "Region II",
+        "C": "Region IV",
+        "D": "Region V"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — Region II, with reliable rainfall of about 750-1 000 mm, supports intensive farming.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain three ecological benefits of forests.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Forestry",
+      "subtopic": "Importance of forests",
+      "source_pages": [
+        10
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any three: tree cover reduces surface run-off and soil erosion; forests act as windbreaks; they provide habitat for wildlife and endangered species; transpiration releases water vapour that contributes to rainfall; trees absorb carbon dioxide from the air; they offer recreation and tourism.",
+      "rubric": [
+        {
+          "description": "Benefit 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 3 explained",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between grazers and browsers, giving one wild example of each.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Wildlife",
+      "subtopic": "Feeding habits",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "Grazers mainly eat grass, e.g. zebra, wildebeest, buffalo. Browsers mainly eat parts of trees and shrubs (leaves, twigs, flowers, fruit), e.g. giraffe, kudu, impala, elephant.",
+      "rubric": [
+        {
+          "description": "Grazers eat mainly grass",
+          "marks": 1
+        },
+        {
+          "description": "Correct grazer example",
+          "marks": 1
+        },
+        {
+          "description": "Browsers eat mainly tree/shrub parts",
+          "marks": 1
+        },
+        {
+          "description": "Correct browser example",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of the following animals is NOT one of Africa's 'big five'?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Wildlife",
+      "subtopic": "The big five",
+      "source_pages": [
+        12
+      ],
+      "options": {
+        "A": "Leopard",
+        "B": "Buffalo",
+        "C": "Giraffe",
+        "D": "Rhinoceros"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — the big five are lion, elephant, buffalo, leopard and rhinoceros.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain how energy captured by grass ends up in a lion, naming the feeding group of each organism involved.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Wildlife",
+      "subtopic": "Feeding habits",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "Grass is a producer (autotroph) that makes its own food by photosynthesis and stores energy. A herbivore such as a zebra eats the grass and converts the energy into its body tissue. The lion, a carnivore, kills and eats the zebra, obtaining that energy.",
+      "rubric": [
+        {
+          "description": "Grass = producer/autotroph making its own food",
+          "marks": 1
+        },
+        {
+          "description": "Herbivore (e.g. zebra) eats grass",
+          "marks": 1
+        },
+        {
+          "description": "Lion = carnivore eats herbivore",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What is weathering, and name the three types of weathering?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil formation",
+      "subtopic": "Weathering",
+      "source_pages": [
+        13
+      ],
+      "reference_answer": "Weathering is the breaking down of rocks into smaller particles that form soil. The types are physical, chemical and biological weathering.",
+      "rubric": [
+        {
+          "description": "Definition: breakdown of rock into small particles",
+          "marks": 1
+        },
+        {
+          "description": "Physical, chemical and biological",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A soil particle has a diameter of 0.01 mm. Which soil fraction does it belong to?",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil properties",
+      "subtopic": "Soil texture",
+      "source_pages": [
+        14
+      ],
+      "options": {
+        "A": "Clay",
+        "B": "Silt",
+        "C": "Sand",
+        "D": "Gravel"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — silt particles are 0.002-0.02 mm; clay is below 0.002 mm and sand 0.02-2 mm.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain why a farmer on a light sandy soil should (a) split fertilizer applications and (b) avoid surface (flood or furrow) irrigation, and why groundnuts are suited to such a soil.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil properties",
+      "subtopic": "Significance of soil texture",
+      "source_pages": [
+        14
+      ],
+      "reference_answer": "(a) Sandy soils drain freely and nutrients are leached quickly, so splitting applications keeps nutrients available rather than losing them all at once. (b) Water drains away too fast near the inlet and cannot spread evenly across the field. Groundnuts are easy to pull out of light soil at harvest.",
+      "rubric": [
+        {
+          "description": "Leaching in sandy soil, so split applications",
+          "marks": 1
+        },
+        {
+          "description": "Rapid drainage prevents even water distribution",
+          "marks": 1
+        },
+        {
+          "description": "Groundnuts are easy to lift from light soil",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Maize leaves on a plot are uniformly pale yellow and the plants are stunted. Which major nutrient is most likely deficient, and explain why the deficiency causes yellowing.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil fertility",
+      "subtopic": "Major nutrients",
+      "source_pages": [
+        15
+      ],
+      "reference_answer": "Nitrogen. Nitrogen is part of chlorophyll, so without enough of it the plant makes less chlorophyll, leaves turn yellow (chlorosis) and photosynthesis falls, slowing growth.",
+      "rubric": [
+        {
+          "description": "Nitrogen",
+          "marks": 1
+        },
+        {
+          "description": "Nitrogen is part of chlorophyll",
+          "marks": 1
+        },
+        {
+          "description": "Less chlorophyll causes yellowing/reduced photosynthesis",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give two functions of phosphorus in plants and one visible symptom of phosphorus deficiency.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil fertility",
+      "subtopic": "Major nutrients",
+      "source_pages": [
+        15
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Functions (any two): stimulates root development; encourages flowering; promotes uniform maturity; normal seed development; involved in photosynthesis, respiration and cell division. Symptom (any one): purpling of leaves; stunted roots; poor flowering; delayed ripening; poor nodulation in legumes; few small tubers.",
+      "rubric": [
+        {
+          "description": "Function 1",
+          "marks": 1
+        },
+        {
+          "description": "Function 2",
+          "marks": 1
+        },
+        {
+          "description": "Deficiency symptom",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A groundnut crop produces many empty pods ('pops'). Which nutrient is lacking, and what is its role in the plant?",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil fertility",
+      "subtopic": "Major nutrients",
+      "source_pages": [
+        15
+      ],
+      "reference_answer": "Calcium. It is needed for cell wall formation and cell division and for seed, fruit and pod formation.",
+      "rubric": [
+        {
+          "description": "Calcium",
+          "marks": 1
+        },
+        {
+          "description": "Role: cell walls/cell division/pod and seed formation",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Why is too much nitrogen fertilizer harmful to a maize or barley crop? Give two effects.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil fertility",
+      "subtopic": "Nutrient toxicity",
+      "source_pages": [
+        15
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any two: lush (rank) growth causes lodging; delayed maturity and ripening; lower quality, e.g. too much protein in malting barley; scorching of leaves.",
+      "rubric": [
+        {
+          "description": "Effect 1",
+          "marks": 1
+        },
+        {
+          "description": "Effect 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Match each deficiency symptom to the micronutrient: (a) whip tail in cauliflower; (b) poorly filled maize cobs and hollow sunflower heads; (c) death of plant tips.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil fertility",
+      "subtopic": "Minor nutrients",
+      "source_pages": [
+        16
+      ],
+      "reference_answer": "(a) Molybdenum; (b) Boron; (c) Copper.",
+      "rubric": [
+        {
+          "description": "Molybdenum",
+          "marks": 1
+        },
+        {
+          "description": "Boron",
+          "marks": 1
+        },
+        {
+          "description": "Copper",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how sheet erosion can develop into gully erosion on an unprotected field.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil and water conservation",
+      "subtopic": "Types of soil erosion",
+      "source_pages": [
+        17
+      ],
+      "reference_answer": "Sheet erosion removes a thin even layer of topsoil by runoff. Runoff then concentrates into small channels (rills), often along tillage marks between crop rows. If rills are not checked they collect more water, cutting deeper, wider and longer until they become gullies that cut into the subsoil.",
+      "rubric": [
+        {
+          "description": "Sheet erosion: uniform removal of thin topsoil",
+          "marks": 1
+        },
+        {
+          "description": "Water concentrates into rills",
+          "marks": 1
+        },
+        {
+          "description": "Unchecked rills deepen and widen into gullies",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how each of these practices leads to soil erosion: (a) overstocking, (b) ploughing up and down a slope, (c) cultivating right up to a stream bank.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil and water conservation",
+      "subtopic": "Causes of soil erosion",
+      "source_pages": [
+        17,
+        18
+      ],
+      "reference_answer": "(a) Too many animals overgraze, destroying the grass whose roots bind the soil, and hooves loosen the soil. (b) Furrows run downhill, channelling run-off which speeds up and carries loosened soil away. (c) Soil loosened within about 30 m of a stream is easily washed into the stream during storms.",
+      "rubric": [
+        {
+          "description": "Overgrazing removes grass cover/hooves loosen soil",
+          "marks": 1
+        },
+        {
+          "description": "Furrows channel run-off downhill",
+          "marks": 1
+        },
+        {
+          "description": "Loose soil near stream washed into it",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how soil eroded from farmland can reduce the amount of water available from a nearby dam and harm aquatic life.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil and water conservation",
+      "subtopic": "Effects of soil erosion",
+      "source_pages": [
+        18,
+        19
+      ],
+      "reference_answer": "Eroded soil is deposited in the dam (siltation), reducing the volume of water it can hold. Run-off also carries dissolved fertilizers that encourage aquatic weeds such as water hyacinth (eutrophication), and agro-chemicals that can kill fish and other aquatic life.",
+      "rubric": [
+        {
+          "description": "Siltation reduces storage volume",
+          "marks": 1
+        },
+        {
+          "description": "Fertilizer run-off causes weed growth/eutrophication",
+          "marks": 1
+        },
+        {
+          "description": "Agro-chemicals kill aquatic life",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Suggest four practices a farmer on a gently sloping field could use to reduce soil erosion, including at least one mechanical and one cultural method.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil and water conservation",
+      "subtopic": "Control of soil erosion",
+      "source_pages": [
+        19
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any four, with at least one of each type: mechanical - contour ploughing, contour ridges and storm drains, terraces, tied ridges, windbreaks, minimum tillage; cultural/biological - mulching, adding organic matter or lime to improve structure, crop rotation, strip cropping, intercropping, early planting, keeping optimum plant populations, avoiding veld fires.",
+      "rubric": [
+        {
+          "description": "Practice 1",
+          "marks": 1
+        },
+        {
+          "description": "Practice 2",
+          "marks": 1
+        },
+        {
+          "description": "Practice 3",
+          "marks": 1
+        },
+        {
+          "description": "Practice 4 (with at least one mechanical and one cultural overall)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe how leaving maize stalks on the field after harvest conserves soil water.",
+      "question_type": "explanation",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Soil and water conservation",
+      "subtopic": "Water conservation",
+      "source_pages": [
+        20
+      ],
+      "reference_answer": "The stalks act as mulch, shading the soil and reducing evaporation. They also slow run-off, so more water infiltrates and is stored in the soil.",
+      "rubric": [
+        {
+          "description": "Mulch reduces evaporation",
+          "marks": 1
+        },
+        {
+          "description": "Reduces run-off/increases infiltration",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "State two functions of the stem and two functions of the leaves of a flowering plant.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop husbandry",
+      "subtopic": "Parts of flowering plants",
+      "source_pages": [
+        21
+      ],
+      "reference_answer": "Stem: transports water and mineral salts from roots to leaves and food (glucose) to the rest of the plant; supports branches, leaves and flowers. Leaves: trap sunlight and make food by photosynthesis; release excess water by transpiration.",
+      "rubric": [
+        {
+          "description": "Stem: transport",
+          "marks": 1
+        },
+        {
+          "description": "Stem: support",
+          "marks": 1
+        },
+        {
+          "description": "Leaves: photosynthesis",
+          "marks": 1
+        },
+        {
+          "description": "Leaves: transpiration",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Classify each crop by its edible part: (a) carrot, (b) Irish potato, (c) onion, (d) lettuce.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop husbandry",
+      "subtopic": "Classification by edible parts",
+      "source_pages": [
+        22
+      ],
+      "reference_answer": "(a) Root crop; (b) tuber crop (swollen underground stem); (c) bulb crop (swollen leaves); (d) leaf crop.",
+      "rubric": [
+        {
+          "description": "Carrot - root",
+          "marks": 1
+        },
+        {
+          "description": "Potato - tuber",
+          "marks": 1
+        },
+        {
+          "description": "Onion - bulb",
+          "marks": 1
+        },
+        {
+          "description": "Lettuce - leaf",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the branch of horticulture concerned with each activity: (a) growing mangoes and oranges, (b) producing cabbages and tomatoes, (c) growing roses for export.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop husbandry",
+      "subtopic": "Horticulture",
+      "source_pages": [
+        23
+      ],
+      "reference_answer": "(a) Pomology; (b) Olericulture; (c) Floriculture.",
+      "rubric": [
+        {
+          "description": "Pomology",
+          "marks": 1
+        },
+        {
+          "description": "Olericulture",
+          "marks": 1
+        },
+        {
+          "description": "Floriculture",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give four reasons why land is prepared before a crop is planted.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop husbandry",
+      "subtopic": "Land preparation",
+      "source_pages": [
+        24
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any four: destroy weeds; improve aeration and water infiltration; break soil pans and surface crusts; level the land; prepare a fine seedbed for good germination; incorporate manure and lime; expose pests to the sun; make irrigation easier; avoid damage to equipment.",
+      "rubric": [
+        {
+          "description": "Reason 1",
+          "marks": 1
+        },
+        {
+          "description": "Reason 2",
+          "marks": 1
+        },
+        {
+          "description": "Reason 3",
+          "marks": 1
+        },
+        {
+          "description": "Reason 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Aphids cause little visible damage when they feed, yet they are among the most harmful pests of groundnuts and potatoes. Explain why, and name the mouthparts they use.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop protection",
+      "subtopic": "Classification of pests",
+      "source_pages": [
+        25
+      ],
+      "reference_answer": "Aphids are piercing and sucking pests with needle-like stylets. Their feeding wounds are tiny, but they suck sap, weakening the plant, and their saliva can carry viruses, such as groundnut rosette and potato leaf roll, from infected to healthy plants.",
+      "rubric": [
+        {
+          "description": "Stylets (piercing/sucking)",
+          "marks": 1
+        },
+        {
+          "description": "Damage is through sucking sap",
+          "marks": 1
+        },
+        {
+          "description": "Saliva transmits viruses (e.g. rosette, leaf roll)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Classify each pest by its type of damage: (a) maize stalk borer, (b) locust, (c) red spider mite.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop protection",
+      "subtopic": "Classification of pests",
+      "source_pages": [
+        25
+      ],
+      "reference_answer": "(a) Boring pest; (b) biting and chewing pest; (c) piercing and sucking pest.",
+      "rubric": [
+        {
+          "description": "Stalk borer - boring",
+          "marks": 1
+        },
+        {
+          "description": "Locust - biting and chewing",
+          "marks": 1
+        },
+        {
+          "description": "Red spider mite - piercing and sucking",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare fungi, bacteria and viruses as causes of plant disease in terms of size or nature and how they spread, giving one example disease of each.",
+      "question_type": "structured",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop protection",
+      "subtopic": "Plant diseases",
+      "source_pages": [
+        26
+      ],
+      "reference_answer": "Fungi: simple organisms without chlorophyll, microscopic to large, spreading by spores that enter through stomata or wounds; e.g. late blight of potatoes, damping-off, powdery mildew. Bacteria: microscopic single cells smaller than fungi, spread by rain splash, insects, people and machinery; e.g. bacterial wilt of tomatoes, black arm of cotton. Viruses: extremely small, seen only with an electron microscope, spread by vectors (aphids, leafhoppers, thrips, whiteflies), infected planting material and tools/hands; e.g. maize streak virus, groundnut rosette, tobacco mosaic.",
+      "rubric": [
+        {
+          "description": "Fungi nature and spore spread",
+          "marks": 1
+        },
+        {
+          "description": "Fungal disease example",
+          "marks": 1
+        },
+        {
+          "description": "Bacteria nature and spread",
+          "marks": 1
+        },
+        {
+          "description": "Bacterial disease example",
+          "marks": 1
+        },
+        {
+          "description": "Virus nature and vector spread",
+          "marks": 1
+        },
+        {
+          "description": "Viral disease example",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain three ways weeds reduce a farmer's income, apart from competing with the crop.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Crop protection",
+      "subtopic": "Effects of weeds",
+      "source_pages": [
+        27
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any three: they raise production costs because money is spent on control; weed seeds and burs (e.g. black jack in cotton) lower crop quality and can cause seed lots to be rejected; they interfere with operations and block machinery; some poison livestock (e.g. Lantana camara); they harbour rodents, pests and diseases (e.g. wild hibiscus hosting cotton bollworm); hairy weeds such as Shamva grass irritate workers.",
+      "rubric": [
+        {
+          "description": "Way 1",
+          "marks": 1
+        },
+        {
+          "description": "Way 2",
+          "marks": 1
+        },
+        {
+          "description": "Way 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the four compartments of a ruminant's stomach and explain what happens when a cow chews the cud.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Animal husbandry",
+      "subtopic": "Ruminants",
+      "source_pages": [
+        28
+      ],
+      "reference_answer": "Rumen, reticulum, omasum and abomasum. While grazing, the cow swallows grass quickly into the first stomach; later the food is brought back up to the mouth (regurgitated) and chewed again before being swallowed for further digestion.",
+      "rubric": [
+        {
+          "description": "Names all four compartments (2 or 3 correct = 0)",
+          "marks": 1
+        },
+        {
+          "description": "Food stored first in the rumen",
+          "marks": 1
+        },
+        {
+          "description": "Regurgitated back to the mouth and re-chewed",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "When inspecting a pen of goats, list four signs that would tell you an animal is unwell.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Animal health",
+      "subtopic": "Signs of ill health",
+      "source_pages": [
+        29
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any four: lying down, dull eyes and a running nose; walking with difficulty or unsteady, irregular steps; loss of appetite; abnormal colour of urine or dung; abnormal breathing or persistent coughing; very hard or watery dung.",
+      "rubric": [
+        {
+          "description": "Sign 1",
+          "marks": 1
+        },
+        {
+          "description": "Sign 2",
+          "marks": 1
+        },
+        {
+          "description": "Sign 3",
+          "marks": 1
+        },
+        {
+          "description": "Sign 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer checks a brooder and finds all the chicks huddled tightly under an infra-red lamp. What does this tell her, and state two things she can do about it.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Small livestock production",
+      "subtopic": "Brooder temperature management",
+      "source_pages": [
+        30
+      ],
+      "reference_answer": "The chicks are cold; the brooder is not warm enough. She can lower the lamp closer to the chicks, or add an extra lamp (heat source).",
+      "rubric": [
+        {
+          "description": "Chicks are cold/temperature too low",
+          "marks": 1
+        },
+        {
+          "description": "Lower the lamp/move it closer",
+          "marks": 1
+        },
+        {
+          "description": "Add another heat source",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Broiler chicks are started at 35 degrees C, and the brooder temperature is reduced by 2 degrees C each week. What temperature should the brooder be at during the third week?",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Small livestock production",
+      "subtopic": "Brooder temperature management",
+      "source_pages": [
+        30
+      ],
+      "working": "Week 1 = 35; week 2 = 35 - 2 = 33; week 3 = 33 - 2 = 31 degrees C",
+      "numeric_answer": 31,
+      "unit": "degrees C",
+      "reference_answer": "Week 1: 35 degrees C; week 2: 33 degrees C; week 3: 31 degrees C.",
+      "rubric": [
+        {
+          "description": "Correct method (subtract 2 degrees per week after week 1)",
+          "marks": 1
+        },
+        {
+          "description": "31 degrees C",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "29 degrees C if the student reduces at the start of every week including week 1, with clear working"
+      ]
+    },
+    {
+      "question_text": "Distinguish between primary and secondary tillage, and classify each implement: (a) ripper, (b) disc harrow, (c) chisel plough, (d) roller.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Farm machinery",
+      "subtopic": "Tillage implements",
+      "source_pages": [
+        32
+      ],
+      "reference_answer": "Primary tillage is the first, heavy-duty cultivation that leaves the soil rough and unsuitable for planting. Secondary tillage is lighter work that breaks clods left by primary tillage, leaving a level, fine tilth ready for planting. (a) Ripper - primary; (b) disc harrow - secondary; (c) chisel plough - primary; (d) roller - secondary.",
+      "rubric": [
+        {
+          "description": "Primary: initial heavy cultivation, leaves soil rough",
+          "marks": 1
+        },
+        {
+          "description": "Secondary: light work giving fine tilth",
+          "marks": 1
+        },
+        {
+          "description": "Ripper - primary",
+          "marks": 1
+        },
+        {
+          "description": "Disc harrow - secondary",
+          "marks": 1
+        },
+        {
+          "description": "Chisel plough - primary",
+          "marks": 1
+        },
+        {
+          "description": "Roller - secondary",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "State the function of each part of a mouldboard plough: (a) share, (b) mouldboard, (c) landside.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Farm machinery",
+      "subtopic": "Mouldboard plough",
+      "source_pages": [
+        33
+      ],
+      "reference_answer": "(a) The share penetrates and cuts the soil horizontally below the surface. (b) The mouldboard receives the furrow slice and turns it over. (c) The landside presses against the furrow wall to keep the plough stable.",
+      "rubric": [
+        {
+          "description": "Share cuts soil horizontally",
+          "marks": 1
+        },
+        {
+          "description": "Mouldboard turns furrow slice",
+          "marks": 1
+        },
+        {
+          "description": "Landside stabilises plough against furrow wall",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how fencing a farm into paddocks helps a cattle farmer manage grazing and breeding.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Farm structures",
+      "subtopic": "Reasons for fencing",
+      "source_pages": [
+        33
+      ],
+      "reference_answer": "Paddocks allow rotational grazing, so each paddock rests and regrows while others are grazed. Different classes of animals (bulls, cows, heifers, steers) can be kept apart, which makes feeding easier and allows a controlled breeding system. Fences also control animal movement and keep cattle out of crop fields.",
+      "rubric": [
+        {
+          "description": "Rotational grazing",
+          "marks": 1
+        },
+        {
+          "description": "Separating classes of animals/controlled breeding",
+          "marks": 1
+        },
+        {
+          "description": "Control movement/protect crops",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Why is a cultivator yoke much longer than a plough yoke?",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Farm structures",
+      "subtopic": "Types of yokes",
+      "source_pages": [
+        35
+      ],
+      "reference_answer": "When cultivating a growing crop the oxen must walk between crop rows, one on each side of the row being cultivated, so they must be spaced wider apart (about 180 cm compared with about 90 cm for ploughing) to avoid trampling the crop.",
+      "rubric": [
+        {
+          "description": "Animals walk in separate inter-rows on either side of the crop row",
+          "marks": 1
+        },
+        {
+          "description": "Wider spacing (about 180 cm vs 90 cm) avoids trampling the crop",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book gives the spacings but not the reason; the explanation is from general practice."
+    },
+    {
+      "question_text": "Distinguish between physical and financial farm records, giving two examples of each.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Agri-business",
+      "subtopic": "Farm records",
+      "source_pages": [
+        36
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Physical (production) records show farm activities and quantities, e.g. breeding records (mating, birth and weaning dates), planting and fertilizer dates, inventory of tools and assets, rainfall records. Financial records show money values of inputs and outputs, e.g. income and expenditure account, profit and loss account.",
+      "rubric": [
+        {
+          "description": "Physical records show activities/quantities",
+          "marks": 1
+        },
+        {
+          "description": "Physical example 1",
+          "marks": 1
+        },
+        {
+          "description": "Physical example 2",
+          "marks": 1
+        },
+        {
+          "description": "Financial records show monetary values/income and expenditure",
+          "marks": 1
+        },
+        {
+          "description": "Financial example 1",
+          "marks": 1
+        },
+        {
+          "description": "Financial example 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer wants a bank loan to expand his piggery. Explain how keeping good farm records would help him, giving three ways.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Agri-business",
+      "subtopic": "Importance of farm records",
+      "source_pages": [
+        36
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any three: banks require records when deciding on loans; records allow profit or loss to be calculated, showing the enterprise is viable; they guide budgeting for the expansion; they help evaluate individual animals' performance and breeding; they show farm history and track equipment and losses.",
+      "rubric": [
+        {
+          "description": "Way 1",
+          "marks": 1
+        },
+        {
+          "description": "Way 2",
+          "marks": 1
+        },
+        {
+          "description": "Way 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the difference between a producer co-operative and a marketing co-operative, and state two principles that co-operatives follow.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Agri-business",
+      "subtopic": "Agricultural co-operatives",
+      "source_pages": [
+        37
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "In a producer co-operative, members grow crops or raise livestock together, contributing equal effort and time. In a marketing co-operative, members sell their produce together to get better prices and supply what the market needs. Principles (any two): open membership; democratic control of assets and decisions; profits shared in agreed ratios, usually by contribution; members must know how the co-operative works and its benefits.",
+      "rubric": [
+        {
+          "description": "Producer co-operative: produce together",
+          "marks": 1
+        },
+        {
+          "description": "Marketing co-operative: sell together for better prices",
+          "marks": 1
+        },
+        {
+          "description": "Principle 1",
+          "marks": 1
+        },
+        {
+          "description": "Principle 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "According to the notes, what is the minimum number of members needed to form a co-operative in Zimbabwe?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 1",
+      "topic": "Agri-business",
+      "subtopic": "Agricultural co-operatives",
+      "source_pages": [
+        37
+      ],
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "10",
+        "D": "25"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — the notes give a minimum of 10 members.",
+      "rubric": []
+    }
+  ]
+}
