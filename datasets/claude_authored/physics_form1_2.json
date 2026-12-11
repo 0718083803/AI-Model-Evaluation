@@ -1,0 +1,224 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from form_1-2_physics-1.pdf, pp. 3-41)",
+  "default_document": "form_1-2_physics-1.pdf",
+  "note": "Original questions on Form 1-2 physics (data presentation, measurement, force, mechanical systems, energy, magnetism, electricity); the notes contain errors (both data types called 'qualitative', 1 h = 360 s, one seed volume 12/50 = 2 cm3, a spring balance said to read mass, the Moon listed as a light source, and a garbled sentence on the Earth's magnetic poles) and the answers here follow accepted physics, flagged as uncertain where relevant.",
+  "questions": [
+    {"question_text": "Explain the difference between qualitative data and quantitative data, giving one example of each from a science experiment.", "question_type": "explanation", "difficulty": "easy", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Data presentation", "subtopic": "Types of data", "source_pages": [3],
+     "reference_answer": "Qualitative data are descriptive observations that are not numbers, e.g. the colour of a flame or whether a bulb lights. Quantitative data are numerical measurements, e.g. the temperature of water in degrees Celsius or the mass of a stone in grams.",
+     "rubric": [{"description": "Qualitative = descriptive / non-numerical observations", "marks": 1}, {"description": "Valid example of qualitative data", "marks": 1}, {"description": "Quantitative = numerical / measured values", "marks": 1}, {"description": "Valid example of quantitative data", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "The notes label both kinds of data 'qualitative' (the second should be quantitative); the answer gives the standard definitions."},
+
+    {"question_text": "A class recorded how its learners travel to school using tally marks. The 'walk' row shows three complete bundles of five strokes plus four single strokes, and the 'bus' row shows two complete bundles of five plus one single stroke. No other method was used. Calculate the percentage of the class that walks to school.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Data presentation", "subtopic": "Tallies", "source_pages": [3],
+     "reference_answer": "Walk = 3 x 5 + 4 = 19 learners; bus = 2 x 5 + 1 = 11 learners; total = 30. Percentage walking = 19/30 x 100% = 63.3% (about 63%).",
+     "working": "Walk: 3 x 5 + 4 = 19. Bus: 2 x 5 + 1 = 11. Total = 19 + 11 = 30. Percentage = 19/30 x 100 = 63.3%.",
+     "numeric_answer": 63.3, "unit": "%",
+     "rubric": [{"description": "Converts tallies correctly (19 and 11)", "marks": 1}, {"description": "Finds total of 30 and sets up 19/30 x 100", "marks": 1}, {"description": "Answer 63.3% (accept 63%)", "marks": 1}]},
+
+    {"question_text": "Which of the following sets of results would be best displayed as a bar graph rather than as a line graph?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "Form 1-2", "topic": "Data presentation", "subtopic": "Bar graphs", "source_pages": [4, 5],
+     "options": {"A": "The temperature of a beaker of water recorded every minute while it is heated", "B": "The number of learners in a class who prefer each of four different sports", "C": "The extension of a spring recorded for loads of 1 N, 2 N, 3 N and 4 N", "D": "The distance travelled by a cyclist recorded every 10 seconds"},
+     "correct_option": "B", "reference_answer": "B — the sports are separate categories, so a bar graph suits them; the other sets are continuous quantities that change with another variable and suit a line graph.", "rubric": []},
+
+    {"question_text": "A trolley moving along a track was timed. At 0 s it had travelled 0 m, at 2 s it had travelled 8 m, at 4 s 16 m, at 6 s 24 m and at 8 s 32 m. (a) Describe the relationship between distance and time shown by these results. (b) Predict the distance travelled after 5 s. (c) Calculate the speed of the trolley.", "question_type": "structured", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Data presentation", "subtopic": "Straight line graphs", "source_pages": [5, 6],
+     "reference_answer": "(a) Distance is directly proportional to time: equal increases of time give equal increases of distance, so a graph is a straight line through the origin. (b) 20 m. (c) Speed = distance / time = 32 m / 8 s = 4 m/s.",
+     "rubric": [{"description": "(a) Directly proportional / straight line through origin", "marks": 1}, {"description": "(b) 20 m", "marks": 1}, {"description": "(c) Uses distance divided by time", "marks": 1}, {"description": "(c) 4 m/s with unit", "marks": 1}]},
+
+    {"question_text": "Give two reasons why tally marks are normally drawn in bundles of five when recording results during a survey.", "question_type": "short_answer", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Data presentation", "subtopic": "Tallies", "source_pages": [3],
+     "reference_answer": "Any two: groups of five are easy to see and count at a glance (legible); totals are quickly found by counting in fives, which converts easily to ordinary numbers; it reduces counting errors because a group of five is recognised more reliably than a longer row; results can be added as they happen without erasing anything.",
+     "rubric": [{"description": "Easy to read / recognise a group at a glance", "marks": 1}, {"description": "Easy to total by counting in fives / converts easily to numbers", "marks": 1}, {"description": "Reduces errors in counting", "marks": 1}, {"description": "Results can be added continuously without erasing", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "A learner reads the water level in a measuring cylinder while looking down at it from above the surface. Name the error this causes and describe how the learner should position the eye to avoid it.", "question_type": "short_answer", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Errors in measurement", "source_pages": [7, 8],
+     "reference_answer": "Parallax error. The eye should be level with the liquid surface (bottom of the meniscus), looking perpendicularly at the scale so the line of sight is in line with the mark being read.",
+     "rubric": [{"description": "Parallax error", "marks": 1}, {"description": "Eye level with the surface / line of sight perpendicular to the scale", "marks": 1}]},
+
+    {"question_text": "Before any object is attached, a forcemeter already reads 0.2 N. A stone is then hung from it and the reading becomes 3.5 N. (a) Name the type of error shown by the forcemeter. (b) Calculate the true weight of the stone. (c) State how the error could have been avoided.", "question_type": "structured", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Zero error", "source_pages": [8, 16],
+     "reference_answer": "(a) Zero error. (b) True weight = 3.5 N - 0.2 N = 3.3 N. (c) Adjust the pointer to zero before use (or subtract the zero reading from every reading).",
+     "rubric": [{"description": "(a) Zero error", "marks": 1}, {"description": "(b) 3.3 N", "marks": 1}, {"description": "(c) Reset the pointer to zero before measuring / correct for it", "marks": 1}]},
+
+    {"question_text": "Which one of the following is the SI unit of temperature?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "SI units", "source_pages": [9, 10],
+     "options": {"A": "Degree Celsius", "B": "Kelvin", "C": "Degree Fahrenheit", "D": "Joule"},
+     "correct_option": "B", "reference_answer": "B — the kelvin (K) is the SI unit of temperature.", "rubric": []},
+
+    {"question_text": "A school sports day lasted 2.5 hours. Convert this time into seconds, showing your working.", "question_type": "calculation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Converting units of time", "source_pages": [10],
+     "reference_answer": "1 h = 60 min = 3600 s, so 2.5 h = 2.5 x 3600 = 9000 s.",
+     "working": "2.5 h x 60 = 150 min; 150 min x 60 = 9000 s.",
+     "numeric_answer": 9000, "unit": "s",
+     "rubric": [{"description": "Uses 1 h = 3600 s (or converts via 150 min)", "marks": 1}, {"description": "9000 s", "marks": 1}],
+     "common_misconceptions": ["Using 1 h = 360 s, which gives 900 s"],
+     "uncertain": true, "uncertainty_reason": "The notes state 1 h = 360 s; the correct value is 3600 s."},
+
+    {"question_text": "Normal human body temperature is about 37 degrees Celsius. Express this temperature in kelvin.", "question_type": "calculation", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Converting units of temperature", "source_pages": [10],
+     "reference_answer": "T(K) = T(degrees C) + 273 = 37 + 273 = 310 K.",
+     "working": "37 + 273 = 310",
+     "numeric_answer": 310, "unit": "K",
+     "rubric": [{"description": "Adds 273", "marks": 1}, {"description": "310 K", "marks": 1}]},
+
+    {"question_text": "An empty beaker has a mass of 85 g. After 50 cm3 of cooking oil is poured into it from a measuring cylinder, the beaker and oil together have a mass of 131 g. Calculate the density of the oil in g/cm3.", "question_type": "calculation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Mass of a liquid and density", "source_pages": [11, 14],
+     "reference_answer": "Mass of oil = 131 g - 85 g = 46 g. Density = mass / volume = 46 g / 50 cm3 = 0.92 g/cm3.",
+     "working": "m = 131 - 85 = 46 g; D = 46 / 50 = 0.92 g/cm3",
+     "numeric_answer": 0.92, "unit": "g/cm3",
+     "rubric": [{"description": "Mass of oil found by subtraction (46 g)", "marks": 1}, {"description": "Density = mass / volume", "marks": 1}, {"description": "Correct substitution 46/50", "marks": 1}, {"description": "0.92 g/cm3 with unit", "marks": 1}]},
+
+    {"question_text": "A learner has a small irregular stone, a measuring cylinder and water, but no overflow can. Describe how the learner can find the volume of the stone.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Volume of irregular objects", "source_pages": [11, 12],
+     "reference_answer": "Partly fill the measuring cylinder with water (enough to cover the stone) and record this initial volume. Tie the stone to a thread and lower it gently until it is completely under water. Record the new (final) volume. Volume of stone = final reading - initial reading. Read at eye level with the bottom of the meniscus.",
+     "rubric": [{"description": "Record initial volume of water in the cylinder", "marks": 1}, {"description": "Lower stone in gently so it is fully submerged", "marks": 1}, {"description": "Record final volume", "marks": 1}, {"description": "Volume = final - initial", "marks": 1}]},
+
+    {"question_text": "Forty bean seeds have a total mass of 12.0 g. When the 40 seeds are placed in a measuring cylinder containing 30.0 cm3 of water, the level rises to 39.6 cm3. Calculate (a) the volume of one seed, (b) the mass of one seed and (c) the density of the seeds.", "question_type": "calculation", "difficulty": "hard", "marks": 5, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Mass and volume of small objects; density", "source_pages": [12, 13, 14],
+     "reference_answer": "(a) Volume of 40 seeds = 39.6 - 30.0 = 9.6 cm3; one seed = 9.6 / 40 = 0.24 cm3. (b) One seed = 12.0 g / 40 = 0.30 g. (c) Density = 0.30 g / 0.24 cm3 = 1.25 g/cm3 (same result as 12.0 / 9.6).",
+     "working": "V(40) = 39.6 - 30.0 = 9.6 cm3; V(1) = 9.6/40 = 0.24 cm3; m(1) = 12.0/40 = 0.30 g; D = 0.30/0.24 = 1.25 g/cm3",
+     "numeric_answer": 1.25, "unit": "g/cm3",
+     "rubric": [{"description": "Volume of 40 seeds by subtraction (9.6 cm3)", "marks": 1}, {"description": "Volume of one seed 0.24 cm3", "marks": 1}, {"description": "Mass of one seed 0.30 g", "marks": 1}, {"description": "Density = mass / volume used", "marks": 1}, {"description": "1.25 g/cm3", "marks": 1}],
+     "common_misconceptions": ["Dividing the wrong way (40 / 9.6)", "Forgetting to subtract the initial water volume"]},
+
+    {"question_text": "A ream of 250 sheets of paper, squeezed together, is 2.5 cm thick. (a) Calculate the thickness of one sheet in millimetres. (b) Explain why measuring many sheets gives a better result than trying to measure one sheet with a ruler.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Thickness of small objects", "source_pages": [13, 14],
+     "reference_answer": "(a) 2.5 cm = 25 mm; thickness of one sheet = 25 mm / 250 = 0.1 mm. (b) One sheet is far thinner than the smallest division on a ruler (1 mm), so it cannot be measured directly; measuring many sheets gives a length large enough to read accurately, and dividing spreads the reading error over all the sheets.",
+     "working": "25 mm / 250 = 0.1 mm",
+     "numeric_answer": 0.1, "unit": "mm",
+     "rubric": [{"description": "Converts 2.5 cm to 25 mm and divides by 250", "marks": 1}, {"description": "0.1 mm", "marks": 1}, {"description": "Reason: one sheet is smaller than the ruler's smallest division / reduces percentage error", "marks": 1}]},
+
+    {"question_text": "A solid metal cylinder has a radius of 5.0 cm, a height of 10.0 cm and a mass of 2.12 kg. Calculate the density of the metal in g/cm3. (Take pi = 3.14.)", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Density", "source_pages": [14],
+     "reference_answer": "Volume = pi r^2 h = 3.14 x 5.0^2 x 10.0 = 785 cm3. Mass = 2.12 kg = 2120 g. Density = 2120 / 785 = 2.70 g/cm3 (about 2700 kg/m3).",
+     "working": "V = 3.14 x 25 x 10 = 785 cm3; m = 2120 g; D = 2120 / 785 = 2.70 g/cm3",
+     "numeric_answer": 2.7, "unit": "g/cm3",
+     "acceptable_alternatives": ["2700 kg/m3"],
+     "rubric": [{"description": "Volume = pi r^2 h = 785 cm3", "marks": 1}, {"description": "Mass converted to 2120 g", "marks": 1}, {"description": "Density = mass / volume", "marks": 1}, {"description": "2.70 g/cm3 (accept 2.7)", "marks": 1}]},
+
+    {"question_text": "A rectangular iron block has a volume of 200 cm3 and a mass of 1580 g. Calculate its density in g/cm3 and state the value in kg/m3.", "question_type": "calculation", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Measurement", "subtopic": "Density", "source_pages": [14],
+     "reference_answer": "Density = 1580 g / 200 cm3 = 7.9 g/cm3, which is 7900 kg/m3 (multiply g/cm3 by 1000).",
+     "working": "1580 / 200 = 7.9 g/cm3; 7.9 x 1000 = 7900 kg/m3",
+     "numeric_answer": 7.9, "unit": "g/cm3",
+     "acceptable_alternatives": ["7900 kg/m3"],
+     "rubric": [{"description": "Uses mass / volume", "marks": 1}, {"description": "7.9 g/cm3", "marks": 1}, {"description": "7900 kg/m3", "marks": 1}]},
+
+    {"question_text": "State three different effects that a force can have on an object, and for each effect give an everyday example.", "question_type": "short_answer", "difficulty": "easy", "marks": 6, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Effects of forces", "source_pages": [15],
+     "reference_answer": "Any three, each with a matching example: change of shape (squashing a tin can, stretching a spring); change of speed (pedalling harder makes a bicycle go faster, brakes slow a car); change of direction (a racket or bat sends a ball back); making a stationary object move / change position (kicking a ball that was at rest).",
+     "rubric": [{"description": "First correct effect", "marks": 1}, {"description": "Matching example for first effect", "marks": 1}, {"description": "Second correct effect", "marks": 1}, {"description": "Matching example for second effect", "marks": 1}, {"description": "Third correct effect", "marks": 1}, {"description": "Matching example for third effect", "marks": 1}]},
+
+    {"question_text": "A bag of maize meal of mass 2.5 kg is hung from a spring balance. (a) State which quantity a spring balance actually measures and explain why. (b) Calculate the reading in newtons on Earth, where g = 10 N/kg. (c) What would the reading be on the Moon, where g = 1.6 N/kg, and what would the mass of the bag be there?", "question_type": "structured", "difficulty": "medium", "marks": 5, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Measuring force; mass and weight", "source_pages": [16],
+     "reference_answer": "(a) Weight (a force): the spring stretches because of the downward pull of gravity on the object, so the reading depends on gravity; the scale is in newtons. (b) W = mg = 2.5 x 10 = 25 N. (c) W = 2.5 x 1.6 = 4.0 N; the mass is still 2.5 kg because mass (amount of matter) does not change with location.",
+     "rubric": [{"description": "(a) Weight / force", "marks": 1}, {"description": "(a) Reason: stretch caused by gravitational pull, which varies", "marks": 1}, {"description": "(b) 25 N", "marks": 1}, {"description": "(c) 4.0 N", "marks": 1}, {"description": "(c) Mass remains 2.5 kg", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "The notes say the stretch of a spring balance gives the object's mass; strictly it measures weight, which can be converted to mass only if g is known."},
+
+    {"question_text": "Three learners push a broken-down car forwards with forces of 150 N, 180 N and 120 N. Friction opposing the motion totals 300 N. Calculate the size and direction of the resultant force on the car.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Resultant force", "source_pages": [16, 17],
+     "reference_answer": "Total forward force = 150 + 180 + 120 = 450 N. Resultant = 450 - 300 = 150 N, acting forwards (in the direction of pushing).",
+     "working": "450 N - 300 N = 150 N forwards",
+     "numeric_answer": 150, "unit": "N",
+     "rubric": [{"description": "Adds forces in the same direction (450 N)", "marks": 1}, {"description": "Subtracts opposing friction: 150 N", "marks": 1}, {"description": "Direction: forwards", "marks": 1}]},
+
+    {"question_text": "In a tug-of-war, team A has four members each pulling with 200 N and team B has five members each pulling with 170 N. Calculate the resultant force on the rope and state which way the rope moves.", "question_type": "calculation", "difficulty": "hard", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Balanced and unbalanced forces", "source_pages": [16, 17],
+     "reference_answer": "Team A: 4 x 200 = 800 N. Team B: 5 x 170 = 850 N. The forces act in opposite directions, so resultant = 850 - 800 = 50 N towards team B; the rope moves towards team B.",
+     "working": "850 N - 800 N = 50 N towards B",
+     "numeric_answer": 50, "unit": "N",
+     "rubric": [{"description": "Total for each team (800 N and 850 N)", "marks": 1}, {"description": "Resultant 50 N", "marks": 1}, {"description": "Moves towards team B", "marks": 1}]},
+
+    {"question_text": "A mechanic applies a force of 40 N at right angles to the end of a spanner, 0.25 m from the centre of a nut. (a) Calculate the moment of the force about the nut. (b) What force would produce the same moment if a longer spanner, gripped 0.40 m from the nut, were used?", "question_type": "calculation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Moment of a force", "source_pages": [18],
+     "reference_answer": "(a) Moment = force x perpendicular distance = 40 x 0.25 = 10 N m. (b) F = 10 / 0.40 = 25 N.",
+     "working": "M = 40 x 0.25 = 10 N m; F = 10 / 0.40 = 25 N",
+     "numeric_answer": 25, "unit": "N",
+     "rubric": [{"description": "Moment = F x d", "marks": 1}, {"description": "10 N m", "marks": 1}, {"description": "Rearranges F = M / d", "marks": 1}, {"description": "25 N", "marks": 1}]},
+
+    {"question_text": "A see-saw 4.0 m long is pivoted at its centre. Tendai, of mass 30 kg, sits 1.8 m from the pivot. How far from the pivot, on the other side, must Rudo, of mass 45 kg, sit for the see-saw to balance? (Take g = 10 N/kg.)", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Principle of moments", "source_pages": [19],
+     "reference_answer": "Weights: Tendai 300 N, Rudo 450 N. Clockwise moments = anticlockwise moments: 300 x 1.8 = 450 x d, so d = 540 / 450 = 1.2 m from the pivot.",
+     "working": "300 x 1.8 = 540 N m; d = 540 / 450 = 1.2 m",
+     "numeric_answer": 1.2, "unit": "m",
+     "rubric": [{"description": "States/uses clockwise moment = anticlockwise moment", "marks": 1}, {"description": "Correct moment for Tendai (540 N m, or 30 x 1.8 = 54 if masses used)", "marks": 1}, {"description": "Rearranges for d", "marks": 1}, {"description": "1.2 m", "marks": 1}]},
+
+    {"question_text": "A uniform metre rule balances on a pivot at its 50 cm mark. A 2 N weight is hung at the 20 cm mark. At which mark must a 3 N weight be hung on the other side so that the rule balances again?", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Principle of moments", "source_pages": [18, 19],
+     "reference_answer": "The 2 N weight is 50 - 20 = 30 cm from the pivot, giving a moment of 2 x 30 = 60 N cm. For balance 3 x d = 60, so d = 20 cm. The 3 N weight must hang 20 cm on the other side of the pivot, at the 70 cm mark.",
+     "working": "2 x 30 = 3 x d; d = 20 cm; 50 + 20 = 70 cm mark",
+     "numeric_answer": 70, "unit": "cm mark",
+     "rubric": [{"description": "Distance of 2 N weight from pivot = 30 cm", "marks": 1}, {"description": "Equates moments 2 x 30 = 3 x d", "marks": 1}, {"description": "d = 20 cm", "marks": 1}, {"description": "Position: 70 cm mark", "marks": 1}],
+     "common_misconceptions": ["Giving the distance (20 cm) instead of the scale mark", "Using the 20 cm mark reading as the distance from the pivot"]},
+
+    {"question_text": "A brick on a bench is pulled with a forcemeter. The reading rises steadily to 6 N before the brick suddenly starts to slide, and then a reading of only 4 N keeps it sliding at a steady speed. Explain these observations.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Friction", "source_pages": [19, 20],
+     "reference_answer": "While the brick is still, friction between the brick and the bench grows to match the pull, so it does not move. Static friction has a maximum value (here 6 N); once the pull exceeds it, the brick starts moving. Friction on a moving (sliding) object is smaller than the maximum static friction, so only 4 N is needed to keep it moving steadily (balanced forces at constant speed).",
+     "rubric": [{"description": "Friction opposes the pull and matches it while the brick is stationary", "marks": 1}, {"description": "6 N is the maximum (limiting) static friction", "marks": 1}, {"description": "Sliding friction is smaller, so 4 N keeps it moving at steady speed", "marks": 1}]},
+
+    {"question_text": "Explain why a car with smooth, worn-out tyres is more dangerous to drive on a wet road than one with tyres that have deep treads.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Force", "subtopic": "Applications of friction", "source_pages": [20, 21],
+     "reference_answer": "Treads give a rough surface that increases friction (grip) between tyre and road and channel water away. Smooth tyres give less friction, especially with a water layer between tyre and road, so the car is more likely to skid, takes longer to stop when braking and is harder to steer.",
+     "rubric": [{"description": "Treads increase friction / grip with the road", "marks": 1}, {"description": "Smooth tyres (with water) give less friction", "marks": 1}, {"description": "Consequence: skidding / longer stopping distance / poor control", "marks": 1}]},
+
+    {"question_text": "Which of the following is a second-class lever, with the load placed between the fulcrum and the effort?", "question_type": "multiple_choice", "difficulty": "medium", "marks": 1, "subject": "Physics", "form": "Form 1-2", "topic": "Mechanical systems", "subtopic": "Classes of lever", "source_pages": [22],
+     "options": {"A": "A pair of scissors", "B": "A wheelbarrow", "C": "A fishing rod", "D": "A crowbar"},
+     "correct_option": "B", "reference_answer": "B — in a wheelbarrow the wheel is the fulcrum, the load is in the middle and the effort is at the handles.", "rubric": []},
+
+    {"question_text": "Sort the following energy sources into renewable and non-renewable: coal, wind, firewood from planted trees, uranium used in nuclear power, sunlight, petrol.", "question_type": "short_answer", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Sources of energy", "source_pages": [23],
+     "reference_answer": "Renewable: wind, firewood from planted trees (biofuel), sunlight. Non-renewable: coal, uranium (nuclear), petrol (fossil fuel).",
+     "rubric": [{"description": "Any two items classified correctly", "marks": 1}, {"description": "Four items classified correctly", "marks": 1}, {"description": "All six classified correctly", "marks": 1}]},
+
+    {"question_text": "Distinguish between gravitational potential energy and elastic potential energy, giving one example of an object that stores each type.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Potential energy", "source_pages": [24, 25],
+     "reference_answer": "Gravitational potential energy is energy stored because of an object's height (position) above the ground, e.g. water held behind a dam or a rock on a cliff. Elastic potential energy is energy stored in an object that has been stretched, squashed or bent, e.g. a stretched catapult rubber, a drawn bow or a wound watch spring.",
+     "rubric": [{"description": "GPE: due to position/height in Earth's gravity", "marks": 1}, {"description": "Valid GPE example", "marks": 1}, {"description": "Elastic PE: due to being stretched/compressed/deformed", "marks": 1}, {"description": "Valid elastic PE example", "marks": 1}]},
+
+    {"question_text": "A bicycle lamp is lit by a small dynamo that is turned by the moving wheel. Write the energy chain for this system, starting from the energy of the moving wheel.", "question_type": "short_answer", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Energy chains", "source_pages": [28, 29],
+     "reference_answer": "Kinetic energy (of the wheel and dynamo) -> electrical energy -> light energy (+ heat energy) in the lamp.",
+     "rubric": [{"description": "Starts with kinetic energy", "marks": 1}, {"description": "Electrical energy in the middle", "marks": 1}, {"description": "Ends with light (and heat) energy", "marks": 1}]},
+
+    {"question_text": "An electric bell is hung by thin wires inside a glass jar connected to a vacuum pump. The bell is switched on and the air is gradually pumped out, then let back in. Describe what is heard and seen at each stage, explain what this shows about sound, and give one reason for hanging the bell on thin wires.", "question_type": "explanation", "difficulty": "hard", "marks": 5, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Transmission of sound", "source_pages": [27, 28],
+     "reference_answer": "At first the bell is heard clearly. As air is removed the sound gets fainter until it can hardly be heard, although the hammer is still seen striking the gong. When air is let back in the sound is heard again. This shows sound needs a material medium (it cannot travel through a vacuum), whereas light can. Thin wires (and keeping the bell off the glass) stop vibrations travelling through solids to the outside, so the test is fair.",
+     "rubric": [{"description": "Sound fades as air is removed", "marks": 1}, {"description": "Hammer still seen striking (light still passes)", "marks": 1}, {"description": "Sound returns when air is let in", "marks": 1}, {"description": "Conclusion: sound needs a medium / cannot cross a vacuum", "marks": 1}, {"description": "Thin wires stop sound being conducted through solid supports", "marks": 1}]},
+
+    {"question_text": "A builder lifts 12 bricks, each weighing 25 N, from the ground onto a platform 1.2 m high. Calculate the total work done against gravity.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Work", "source_pages": [29],
+     "reference_answer": "Total force = 12 x 25 = 300 N. Work = force x distance = 300 N x 1.2 m = 360 J.",
+     "working": "F = 12 x 25 = 300 N; W = 300 x 1.2 = 360 J",
+     "numeric_answer": 360, "unit": "J",
+     "rubric": [{"description": "Total weight 300 N", "marks": 1}, {"description": "Work = force x distance", "marks": 1}, {"description": "360 J", "marks": 1}]},
+
+    {"question_text": "A worker pushes a 20 kg crate 6.0 m across a level floor using a steady horizontal force of 80 N, and then lifts it straight up by 0.90 m onto a shelf. Calculate the total work done by the worker. (Take g = 10 N/kg.)", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Work", "source_pages": [29],
+     "reference_answer": "Pushing: W = 80 N x 6.0 m = 480 J. Lifting: weight = 20 x 10 = 200 N, W = 200 N x 0.90 m = 180 J. Total = 480 + 180 = 660 J.",
+     "working": "80 x 6.0 = 480 J; 200 x 0.90 = 180 J; 480 + 180 = 660 J",
+     "numeric_answer": 660, "unit": "J",
+     "rubric": [{"description": "Work pushing = 480 J", "marks": 1}, {"description": "Weight of crate = 200 N", "marks": 1}, {"description": "Work lifting = 180 J", "marks": 1}, {"description": "Total 660 J", "marks": 1}]},
+
+    {"question_text": "Which of the following does NOT produce its own light, but is only seen because it reflects light from another source?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Light energy", "source_pages": [25],
+     "options": {"A": "The Sun", "B": "A candle flame", "C": "The Moon", "D": "A light-emitting diode (LED)"},
+     "correct_option": "C", "reference_answer": "C — the Moon is not luminous; it reflects sunlight.", "rubric": [],
+     "uncertain": true, "uncertainty_reason": "The notes list the Moon among sources of light; it only reflects light from the Sun."},
+
+    {"question_text": "State the law of conservation of energy. Use it to explain why a dropped tennis ball never bounces back up to the height from which it was released.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Energy", "subtopic": "Conservation of energy", "source_pages": [28],
+     "reference_answer": "Energy cannot be created or destroyed; it is only changed from one form to another (total energy of a closed system stays constant). Some of the ball's energy is converted to heat (in the ball and floor, and by air resistance) and sound at each bounce, so less kinetic energy is left to turn back into gravitational potential energy; it therefore rises less high. The total energy is still conserved.",
+     "rubric": [{"description": "Correct statement of the law", "marks": 1}, {"description": "Some energy converted to heat/sound at impact and by air resistance", "marks": 1}, {"description": "So less energy available as GPE; total energy unchanged", "marks": 1}]},
+
+    {"question_text": "A learner says that a metal rod must be a magnet because it is attracted to one end of a suspended bar magnet. Explain why this test is not enough, and describe the test that proves the rod is a magnet.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Magnetism", "subtopic": "Testing for a magnet", "source_pages": [33],
+     "reference_answer": "Attraction also happens between a magnet and any unmagnetised magnetic material (e.g. soft iron), so it does not prove the rod is a magnet. Bring each end of the rod near each pole of the suspended magnet: if one end repels a pole, the rod is a magnet, because repulsion only occurs between like poles.",
+     "rubric": [{"description": "Magnetic materials are attracted even when not magnets", "marks": 1}, {"description": "Test: look for repulsion with the suspended magnet", "marks": 1}, {"description": "Reason: repulsion only between like poles", "marks": 1}]},
+
+    {"question_text": "Describe how iron filings can be used to show the magnetic field pattern around a bar magnet, and state what the pattern tells you about where the field is strongest.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Magnetism", "subtopic": "Magnetic fields", "source_pages": [33, 34],
+     "reference_answer": "Place a sheet of paper (or card) over the bar magnet. Sprinkle iron filings thinly and evenly on the paper. Tap the paper gently so the filings line up along the field lines. The filings crowd most closely at the poles, showing the field is strongest there and weakens with distance from the magnet.",
+     "rubric": [{"description": "Paper/card placed over magnet", "marks": 1}, {"description": "Filings sprinkled lightly and evenly", "marks": 1}, {"description": "Paper tapped so filings align with field", "marks": 1}, {"description": "Field strongest at the poles (lines closest)", "marks": 1}]},
+
+    {"question_text": "The north-seeking pole of a compass needle points towards the Earth's geographic North Pole. Using the law of magnetic poles, explain what type of magnetic pole must be located near the geographic North Pole.", "question_type": "explanation", "difficulty": "hard", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Magnetism", "subtopic": "The Earth as a magnet", "source_pages": [31, 33],
+     "reference_answer": "Unlike poles attract. The compass's north pole is attracted towards the geographic North, so the Earth's magnetic pole there must be a magnetic south pole. (Likewise a magnetic north pole lies near the geographic South Pole, and the Earth's field lines run from south geographically to north.)",
+     "rubric": [{"description": "Unlike poles attract", "marks": 1}, {"description": "Compass N pole is attracted to that region", "marks": 1}, {"description": "So it is a magnetic south pole", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "The relevant sentence in the notes is garbled (it repeats 'magnetic south pole ... geographical north pole' twice); the answer gives the standard physics."},
+
+    {"question_text": "An electromagnet is made by winding insulated wire around a core and passing a current through the wire. Which material is the best choice for the core if the magnet must switch off as soon as the current stops?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "Form 1-2", "topic": "Magnetism", "subtopic": "Electromagnets", "source_pages": [31],
+     "options": {"A": "Copper", "B": "Soft iron", "C": "Aluminium", "D": "Plastic"},
+     "correct_option": "B", "reference_answer": "B — soft iron is easily magnetised and loses its magnetism when the current is switched off.", "rubric": []},
+
+    {"question_text": "A polythene strip becomes negatively charged when it is rubbed with a dry cloth. Explain how it gets its charge, state the charge left on the cloth, and say why protons play no part.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "Form 1-2", "topic": "Electricity", "subtopic": "Static electricity", "source_pages": [35, 36],
+     "reference_answer": "Rubbing transfers electrons from the cloth to the polythene, so the polythene has extra electrons and is negative. The cloth has lost electrons and is left positively charged (with an equal amount of charge). Protons are held fixed in the nuclei of atoms and do not move; only electrons are transferred.",
+     "rubric": [{"description": "Electrons transferred from cloth to polythene", "marks": 1}, {"description": "Cloth becomes positive", "marks": 1}, {"description": "Protons fixed in nucleus; only electrons move", "marks": 1}]},
+
+    {"question_text": "Explain why an ammeter must be connected in series and have a very low resistance, whereas a voltmeter must be connected in parallel and have a very high resistance.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Electricity", "subtopic": "Measuring current and voltage", "source_pages": [39, 40],
+     "reference_answer": "An ammeter is placed in series so that all the current being measured flows through it; its resistance must be low so it does not reduce the current it is measuring. A voltmeter is placed in parallel across the component so it measures the potential difference across that component; its resistance must be high so it draws very little current and hardly disturbs the circuit.",
+     "rubric": [{"description": "Ammeter in series so the same current passes through it", "marks": 1}, {"description": "Low resistance so it does not change the current", "marks": 1}, {"description": "Voltmeter in parallel to measure p.d. across the component", "marks": 1}, {"description": "High resistance so it takes negligible current", "marks": 1}]},
+
+    {"question_text": "An electric kettle connected to a 240 V supply draws a current of 9.0 A. Calculate its power.", "question_type": "calculation", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Electricity", "subtopic": "Electrical power", "source_pages": [40],
+     "reference_answer": "P = VI = 240 V x 9.0 A = 2160 W (2.16 kW).",
+     "working": "P = 240 x 9.0 = 2160 W",
+     "numeric_answer": 2160, "unit": "W",
+     "acceptable_alternatives": ["2.16 kW"],
+     "rubric": [{"description": "P = VI", "marks": 1}, {"description": "2160 W", "marks": 1}]},
+
+    {"question_text": "A 2.4 kW heater is used on a 240 V supply. (a) Calculate the current it draws. (b) Fuses rated 3 A, 5 A and 13 A are available. Choose the most suitable fuse and explain your choice.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "Form 1-2", "topic": "Electricity", "subtopic": "Electrical power", "source_pages": [37, 40, 41],
+     "reference_answer": "(a) I = P / V = 2400 W / 240 V = 10 A. (b) 13 A: the fuse rating must be just above the normal working current so that it does not blow in normal use; the 3 A and 5 A fuses would blow at once, while 13 A will melt if a fault makes the current rise well above normal.",
+     "working": "I = 2400 / 240 = 10 A",
+     "numeric_answer": 10, "unit": "A",
+     "rubric": [{"description": "Converts 2.4 kW to 2400 W and uses I = P/V", "marks": 1}, {"description": "10 A", "marks": 1}, {"description": "Chooses 13 A fuse", "marks": 1}, {"description": "Reason: rating just above normal current; smaller fuses would blow", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "Choosing a fuse rating goes slightly beyond these notes, which only say a fuse protects appliances and users."},
+
+    {"question_text": "Electrical cables used in homes have a copper core covered with a plastic coating. Explain the purpose of each material.", "question_type": "short_answer", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "Form 1-2", "topic": "Electricity", "subtopic": "Conductors and insulators", "source_pages": [38],
+     "reference_answer": "Copper is a good conductor, so it carries the current easily. Plastic is an insulator, so it stops current passing to anyone who touches the cable, protecting against electric shock (and short circuits).",
+     "rubric": [{"description": "Copper: good conductor, carries current", "marks": 1}, {"description": "Plastic: insulator, prevents shock", "marks": 1}]}
+  ]
+}

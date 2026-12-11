@@ -1,0 +1,102 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from O Level Physics Quick Revision.pdf, pp. 2-11)",
+  "default_document": "O Level Physics Quick Revision.pdf",
+  "note": "Original questions on the quick-revision notes (waves and sound, light, heat, motion, moments, pendulum, circuits, electromagnetic spectrum, transformers, radioactivity safety); the notes contain errors (the parallel-resistor formula is written as if the sum of reciprocals were the total resistance, 'constant speed' is said to mean zero resultant force, and resistance thermometers are said to depend on resistance changing 'with time') and answers follow accepted physics.",
+  "questions": [
+    {"question_text": "Which one of the following is an example of a longitudinal wave, in which the particles of the medium vibrate parallel to the direction the wave travels?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Transverse and longitudinal waves", "source_pages": [2, 11],
+     "options": {"A": "A ripple on a pond", "B": "Light from a lamp", "C": "Sound travelling through air", "D": "Radio waves from a transmitter"},
+     "correct_option": "C", "reference_answer": "C — sound in air is longitudinal (compressions and rarefactions); the others are transverse.", "rubric": []},
+
+    {"question_text": "A vibrator in a ripple tank produces 50 waves every second, and the distance between neighbouring crests is 0.40 m. Calculate the speed of the waves and their period.", "question_type": "calculation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Wave speed, frequency and wavelength", "source_pages": [2],
+     "reference_answer": "Frequency = 50 Hz, wavelength = 0.40 m. Speed v = f x wavelength = 50 x 0.40 = 20 m/s. Period T = 1/f = 1/50 = 0.02 s.",
+     "working": "v = 50 x 0.40 = 20 m/s; T = 1/50 = 0.02 s",
+     "numeric_answer": 20, "unit": "m/s",
+     "rubric": [{"description": "v = f x wavelength", "marks": 1}, {"description": "20 m/s", "marks": 1}, {"description": "T = 1/f", "marks": 1}, {"description": "0.02 s", "marks": 1}]},
+
+    {"question_text": "Water waves pass from a deep part of a ripple tank into a shallow part. State what happens to their speed, wavelength and frequency, and explain why the frequency behaves as it does.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Refraction of water waves", "source_pages": [3],
+     "reference_answer": "Speed decreases; wavelength becomes shorter; frequency stays the same. The frequency is fixed by the source (vibrator): the same number of waves must arrive at the boundary and leave it each second, so only speed and wavelength change (v = f x wavelength).",
+     "rubric": [{"description": "Speed decreases", "marks": 1}, {"description": "Wavelength decreases", "marks": 1}, {"description": "Frequency unchanged", "marks": 1}, {"description": "Reason: frequency set by the source / same waves per second", "marks": 1}]},
+
+    {"question_text": "State two factors that affect the speed of sound, and arrange solids, liquids and gases in order of the speed at which sound travels through them, fastest first.", "question_type": "short_answer", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Speed of sound", "source_pages": [3],
+     "reference_answer": "Factors (any two): the medium it travels through; temperature (faster when warmer); humidity (faster in moist air). Order: solids, then liquids, then gases.",
+     "rubric": [{"description": "First valid factor", "marks": 1}, {"description": "Second valid factor", "marks": 1}, {"description": "Order solid > liquid > gas", "marks": 1}]},
+
+    {"question_text": "A learner stands 85 m from a high, flat wall and claps once. She hears the echo 0.50 s later. Calculate the speed of sound in air from these results.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Echoes", "source_pages": [2],
+     "reference_answer": "The sound travels to the wall and back: distance = 2 x 85 = 170 m. Speed = distance / time = 170 / 0.50 = 340 m/s.",
+     "working": "d = 170 m; v = 170 / 0.50 = 340 m/s",
+     "numeric_answer": 340, "unit": "m/s",
+     "rubric": [{"description": "Doubles the distance (170 m)", "marks": 1}, {"description": "Speed = distance / time", "marks": 1}, {"description": "340 m/s", "marks": 1}],
+     "common_misconceptions": ["Using 85 m instead of the return distance, giving 170 m/s"]},
+
+    {"question_text": "A guitar string is first plucked more strongly, and later the string is tightened so that it vibrates more times per second. Which property of the sound wave changes in each case, and how does the sound heard change?", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Pitch, loudness and quality", "source_pages": [10],
+     "reference_answer": "Plucking harder increases the amplitude, so the sound is louder. Tightening the string increases the frequency, so the pitch is higher.",
+     "rubric": [{"description": "Harder pluck: amplitude increases", "marks": 1}, {"description": "Sound louder", "marks": 1}, {"description": "Tighter string: frequency increases", "marks": 1}, {"description": "Pitch higher", "marks": 1}]},
+
+    {"question_text": "A learner stands in front of a plane mirror. State three properties of the image she sees.", "question_type": "short_answer", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Light", "subtopic": "Plane mirrors", "source_pages": [4, 10],
+     "reference_answer": "Any three: same size as the object; virtual (cannot be formed on a screen); laterally inverted (left and right swapped); upright; as far behind the mirror as the object is in front.",
+     "rubric": [{"description": "Same size", "marks": 1}, {"description": "Virtual", "marks": 1}, {"description": "Laterally inverted", "marks": 1}, {"description": "Upright", "marks": 1}, {"description": "Same distance behind mirror", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "A ray of light strikes one face of a rectangular glass block at an angle and passes out through the opposite face. Describe how the ray changes direction on entering and on leaving the block, explain why, and state what happens instead to a ray that meets the surface along the normal.", "question_type": "explanation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Light", "subtopic": "Refraction", "source_pages": [2, 8, 9],
+     "reference_answer": "On entering the glass it bends towards the normal; on leaving into air it bends away from the normal (emerging parallel to its original direction). This happens because light slows down in glass and speeds up again in air. A ray travelling along the normal (at 90 degrees to the surface) passes straight through without changing direction, although its speed still changes.",
+     "rubric": [{"description": "Bends towards normal entering glass", "marks": 1}, {"description": "Bends away from normal leaving glass", "marks": 1}, {"description": "Cause: change of speed between media", "marks": 1}, {"description": "Ray along normal not deviated", "marks": 1}]},
+
+    {"question_text": "Which of these parts of the electromagnetic spectrum has the longest wavelength?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Electromagnetic spectrum", "source_pages": [5],
+     "options": {"A": "Gamma rays", "B": "Ultraviolet", "C": "Infrared", "D": "Radio waves"},
+     "correct_option": "D", "reference_answer": "D — radio waves have the longest wavelength (lowest frequency); gamma rays have the shortest.", "rubric": []},
+
+    {"question_text": "Give one practical use each for X-rays, infrared radiation and microwaves.", "question_type": "short_answer", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Waves", "subtopic": "Uses of electromagnetic waves", "source_pages": [5],
+     "reference_answer": "X-rays: imaging bones/medical photographs (or airport baggage checks). Infrared: TV remote controls (or heaters, night-vision). Microwaves: cooking food (or satellite/mobile phone communication).",
+     "rubric": [{"description": "Valid use of X-rays", "marks": 1}, {"description": "Valid use of infrared", "marks": 1}, {"description": "Valid use of microwaves", "marks": 1}]},
+
+    {"question_text": "A car drives round a circular track at a steady speed of 15 m/s. A learner claims that because the speed is constant, the car is not accelerating and no resultant force acts on it. Explain whether the learner is correct.", "question_type": "explanation", "difficulty": "hard", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Motion", "subtopic": "Speed, velocity and acceleration", "source_pages": [2, 5],
+     "reference_answer": "The learner is wrong. Velocity has both magnitude and direction; on a circle the direction keeps changing, so the velocity changes even though the speed is constant. A changing velocity means the car is accelerating, so there must be a resultant force (directed towards the centre of the circle). Zero resultant force means constant velocity (constant speed in a straight line), not just constant speed.",
+     "rubric": [{"description": "Velocity is a vector; direction changes on a circle", "marks": 1}, {"description": "Therefore the car is accelerating", "marks": 1}, {"description": "So a resultant force acts (towards the centre)", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "The notes state that constant speed means zero resultant force; this is only true for constant velocity (straight-line motion), as the notes themselves show with the circular example."},
+
+    {"question_text": "While a block of ice is melting, its temperature stays at 0 degrees Celsius even though heat is still being supplied. Explain what happens to the energy supplied.", "question_type": "explanation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Thermal physics", "subtopic": "Melting and latent heat", "source_pages": [4, 10],
+     "reference_answer": "The energy is used to weaken/break the forces of attraction holding the particles in fixed positions in the solid, so they can slide past one another as a liquid. It does not increase the particles' average kinetic energy, so the temperature does not rise (latent heat of fusion).",
+     "rubric": [{"description": "Energy weakens/breaks attractions between particles", "marks": 1}, {"description": "Kinetic energy (temperature) not increased", "marks": 1}]},
+
+    {"question_text": "Give three differences between evaporation and boiling.", "question_type": "short_answer", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Thermal physics", "subtopic": "Evaporation and boiling", "source_pages": [10],
+     "reference_answer": "Any three: evaporation happens only at the surface, boiling happens throughout the liquid (bubbles form inside); evaporation happens at any temperature, boiling only at the boiling point; during boiling the temperature stays constant, while evaporation can lower the liquid's temperature (cooling effect); boiling is fast and needs a heat supply, evaporation is slow and can occur without heating.",
+     "rubric": [{"description": "Surface only vs throughout liquid", "marks": 1}, {"description": "Any temperature vs fixed boiling point", "marks": 1}, {"description": "Temperature may change (cooling) vs stays constant", "marks": 1}, {"description": "Slow/no heating needed vs fast/needs heat supply", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "A piece of ice is held at the bottom of a test tube of water, and the water near the top of the tube is heated with a flame until it boils. Explain why the ice at the bottom hardly melts.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Thermal physics", "subtopic": "Convection and conduction", "source_pages": [6, 10],
+     "reference_answer": "Hot water is less dense, so it stays at the top where it is heated; the cooler, denser water stays at the bottom, so no convection current carries heat downwards. Water is also a poor conductor of heat, so very little heat is conducted down to the ice.",
+     "rubric": [{"description": "Hot, less dense water stays at the top", "marks": 1}, {"description": "No convection current forms", "marks": 1}, {"description": "Water is a poor conductor", "marks": 1}]},
+
+    {"question_text": "Explain the purpose of the narrow constriction just above the bulb of a clinical thermometer.", "question_type": "explanation", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Thermal physics", "subtopic": "Clinical thermometer", "source_pages": [7],
+     "reference_answer": "When the thermometer is taken out of the patient's mouth or armpit, the mercury in the bulb cools and contracts; the constriction breaks the mercury thread so the mercury in the tube cannot run back into the bulb. The reading stays fixed so it can be read after removal (it is reset by shaking).",
+     "rubric": [{"description": "Stops mercury returning to the bulb when it cools", "marks": 1}, {"description": "So the maximum reading is kept for reading after removal", "marks": 1}]},
+
+    {"question_text": "A learner times 20 complete swings of a simple pendulum and records 32.0 s. (a) Calculate the period and the frequency of the pendulum. (b) Explain why timing 20 swings is better than timing just one.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Motion", "subtopic": "Period of a pendulum", "source_pages": [6],
+     "reference_answer": "(a) Period T = 32.0 / 20 = 1.6 s; frequency f = 1/T = 1/1.6 = 0.625 Hz. (b) One swing is very short, so the reaction time in starting and stopping the stopwatch is a large fraction of it; over 20 swings this error is shared out, so the percentage error in the period is much smaller.",
+     "working": "T = 32.0/20 = 1.6 s; f = 1/1.6 = 0.625 Hz",
+     "numeric_answer": 1.6, "unit": "s",
+     "rubric": [{"description": "T = 1.6 s", "marks": 1}, {"description": "f = 1/T", "marks": 1}, {"description": "0.625 Hz (accept 0.63 Hz)", "marks": 1}, {"description": "Reaction-time error reduced / smaller percentage error", "marks": 1}]},
+
+    {"question_text": "Define the centre of gravity of an object, and describe a simple way to check whether a marked point on a flat metal sheet is its centre of gravity.", "question_type": "explanation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Moments", "subtopic": "Centre of gravity", "source_pages": [4, 6],
+     "reference_answer": "The centre of gravity is the point through which the whole weight of the object appears to act. Check: try to balance the sheet horizontally on a fingertip (or pencil point) placed directly under the marked point; if it balances there, the point is the centre of gravity.",
+     "rubric": [{"description": "Point where the whole weight appears to act", "marks": 1}, {"description": "Balance the sheet on a point directly beneath it", "marks": 1}]},
+
+    {"question_text": "Resistors of 6 ohms, 3 ohms and 2 ohms are connected in parallel across a 12 V supply. Calculate the combined resistance of the three resistors and the total current from the supply.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Resistors in parallel", "source_pages": [7],
+     "reference_answer": "1/R = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 6/6 = 1, so R = 1 ohm. Current I = V/R = 12 / 1 = 12 A.",
+     "working": "1/R = 1/6 + 1/3 + 1/2 = 1; R = 1 ohm; I = 12/1 = 12 A",
+     "numeric_answer": 1, "unit": "ohm",
+     "rubric": [{"description": "Uses 1/R = 1/R1 + 1/R2 + 1/R3", "marks": 1}, {"description": "R = 1 ohm (takes the reciprocal)", "marks": 1}, {"description": "I = V/R", "marks": 1}, {"description": "12 A", "marks": 1}],
+     "common_misconceptions": ["Treating the sum of reciprocals itself as the total resistance", "Adding the resistances as if in series (11 ohms)"],
+     "uncertain": true, "uncertainty_reason": "The notes write the parallel formula as 1/R1 + 1/R2 + 1/R3 = total resistance; the sum of reciprocals equals 1/R(total). Here the sum is 1, so both give 1 ohm, but the method in the notes is wrong in general."},
+
+    {"question_text": "Explain how a transformer produces a voltage in its secondary coil, and why it will not work if a steady direct current is connected to the primary coil.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electromagnetism", "subtopic": "Transformers", "source_pages": [2, 5],
+     "reference_answer": "Alternating current in the primary coil magnetises the soft-iron core and produces a magnetic field that keeps changing in size and direction. The core links this changing field to the secondary coil, so an e.m.f. is induced in the secondary by electromagnetic induction. A steady d.c. gives a constant magnetic field; with no change in the field, no e.m.f. is induced (except briefly when switching on or off).",
+     "rubric": [{"description": "a.c. in primary produces a changing magnetic field in the core", "marks": 1}, {"description": "Core links the field to the secondary", "marks": 1}, {"description": "Changing field induces e.m.f. in secondary", "marks": 1}, {"description": "d.c. gives a constant field, so no induced e.m.f.", "marks": 1}]},
+
+    {"question_text": "State two safety precautions that should be taken when handling radioactive sources in a laboratory.", "question_type": "short_answer", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Radioactivity", "subtopic": "Safety precautions", "source_pages": [4],
+     "reference_answer": "Any two: never touch the source with bare hands (use tongs); never point the source at anyone; wear a film/photosensitive badge to monitor exposure; keep sources in lead-lined containers when not in use; keep exposure time short and distance large.",
+     "rubric": [{"description": "Use tongs / do not touch", "marks": 1}, {"description": "Do not point at people", "marks": 1}, {"description": "Wear a monitoring badge", "marks": 1}, {"description": "Store in lead-lined box / minimise time, maximise distance", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "When a filament lamp is switched on, its filament heats up quickly but then stays at a steady temperature. Explain why the temperature stops rising.", "question_type": "explanation", "difficulty": "hard", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Energy in circuits", "source_pages": [8],
+     "reference_answer": "As the filament gets hotter it loses energy (by radiation, as light and heat) faster. The temperature stops rising when the rate of energy loss equals the rate at which electrical energy is supplied (the power dissipated), so there is no net gain of energy.",
+     "rubric": [{"description": "Energy loss rate increases with temperature", "marks": 1}, {"description": "Steady when rate of loss equals electrical power supplied", "marks": 1}]}
+  ]
+}

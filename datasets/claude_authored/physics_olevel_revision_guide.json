@@ -1,0 +1,202 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from 4003-Physics-Section-Revision-guide (1).pdf, pp. 2-31)",
+  "default_document": "4003-Physics-Section-Revision-guide (1).pdf",
+  "note": "New questions (not copies of the guide's past-paper items) on the physics section of O Level combined science: data presentation, measurement, force, mechanical systems, energy, electromagnetism and electricity; the guide's model answers contain errors (momentum given in kg/s, a 'manometer' named for the unit of energy, a ruler or tape suggested for the diameter of very thin objects, density written in kg m^-2, electrical power defined as the rate of 'power' conversion) and the answers here follow accepted physics.",
+  "questions": [
+    {"question_text": "In a pie chart showing how households in a village cook their food, the sector for solar cookers has an angle of 72 degrees. What percentage of households use solar cookers?", "question_type": "calculation", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Data presentation", "subtopic": "Pie charts", "source_pages": [2],
+     "reference_answer": "Percentage = 72/360 x 100% = 20%.",
+     "working": "72 / 360 x 100 = 20",
+     "numeric_answer": 20, "unit": "%",
+     "rubric": [{"description": "Uses angle / 360 x 100", "marks": 1}, {"description": "20%", "marks": 1}]},
+
+    {"question_text": "A survey of 50 households found that 20 cook with electricity, 15 with firewood, 10 with gas and 5 with paraffin. Calculate the angle of the firewood sector if the data are drawn as a pie chart.", "question_type": "calculation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Data presentation", "subtopic": "Pie charts", "source_pages": [2, 3],
+     "reference_answer": "Angle = 15/50 x 360 degrees = 108 degrees.",
+     "working": "15 / 50 x 360 = 108",
+     "numeric_answer": 108, "unit": "degrees",
+     "rubric": [{"description": "Fraction 15/50 multiplied by 360", "marks": 1}, {"description": "108 degrees", "marks": 1}]},
+
+    {"question_text": "Which instrument is the most suitable for measuring the diameter of a thin copper wire to the nearest 0.01 mm?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Measurements", "subtopic": "Measuring instruments", "source_pages": [3, 4],
+     "options": {"A": "Metre rule", "B": "Tape measure", "C": "Vernier callipers", "D": "Micrometer screw gauge"},
+     "correct_option": "D", "reference_answer": "D — a micrometer screw gauge reads to 0.01 mm, suitable for very thin wires; a vernier reads only to 0.1 mm and rulers/tapes to 1 mm.", "rubric": [],
+     "uncertain": true, "uncertainty_reason": "One model answer in the guide suggests a tape measure or metre rule for the diameter of very thin objects, which is not suitable; another correctly gives the micrometer screw gauge."},
+
+    {"question_text": "Work done equals force multiplied by distance. Use this to express the joule in terms of the SI base units kilogram, metre and second.", "question_type": "short_answer", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Measurements", "subtopic": "SI units", "source_pages": [4, 23],
+     "reference_answer": "1 J = 1 N x 1 m, and 1 N = 1 kg m/s^2, so 1 J = 1 kg m^2/s^2 (kg m^2 s^-2).",
+     "rubric": [{"description": "Uses J = N m with N = kg m/s^2", "marks": 1}, {"description": "kg m^2 s^-2", "marks": 1}]},
+
+    {"question_text": "A rectangular block measures 4.0 cm by 2.5 cm by 3.0 cm and has a mass of 81 g. Calculate the density of the material.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Measurements", "subtopic": "Volume and density", "source_pages": [5],
+     "reference_answer": "Volume = 4.0 x 2.5 x 3.0 = 30 cm3. Density = 81 g / 30 cm3 = 2.7 g/cm3 (2700 kg/m3).",
+     "working": "V = 30 cm3; D = 81/30 = 2.7 g/cm3",
+     "numeric_answer": 2.7, "unit": "g/cm3",
+     "acceptable_alternatives": ["2700 kg/m3"],
+     "rubric": [{"description": "Volume 30 cm3", "marks": 1}, {"description": "Density = mass / volume", "marks": 1}, {"description": "2.7 g/cm3", "marks": 1}]},
+
+    {"question_text": "An astronaut takes a 5 kg toolbox from Earth to the Moon. Give two ways in which the mass of the toolbox differs from its weight.", "question_type": "short_answer", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Force", "subtopic": "Mass and weight", "source_pages": [5, 6],
+     "reference_answer": "Any two: mass stays 5 kg everywhere while weight is smaller on the Moon (weight depends on gravitational field strength); mass is the amount of matter whereas weight is the gravitational force on it; mass is measured in kilograms, weight in newtons; mass is a scalar while weight is a vector (has direction, downwards).",
+     "rubric": [{"description": "Mass constant / weight changes with gravity", "marks": 1}, {"description": "Mass = amount of matter; weight = force of gravity", "marks": 1}, {"description": "kg vs N", "marks": 1}, {"description": "Scalar vs vector", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "A car of mass 1200 kg has a forward driving force of 3000 N while resistive forces of 600 N act against it. Calculate the resultant force on the car and its acceleration.", "question_type": "calculation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Force", "subtopic": "Newton's second law", "source_pages": [5, 6],
+     "reference_answer": "Resultant force = 3000 - 600 = 2400 N forwards. a = F/m = 2400 / 1200 = 2.0 m/s^2.",
+     "working": "F = 3000 - 600 = 2400 N; a = 2400 / 1200 = 2.0 m/s^2",
+     "numeric_answer": 2.0, "unit": "m/s^2",
+     "rubric": [{"description": "Resultant force 2400 N", "marks": 1}, {"description": "a = F/m", "marks": 1}, {"description": "Substitution 2400/1200", "marks": 1}, {"description": "2.0 m/s^2", "marks": 1}],
+     "common_misconceptions": ["Using the driving force (3000 N) instead of the resultant force"]},
+
+    {"question_text": "A cricket ball of mass 0.15 kg is bowled at 20 m/s. Calculate its momentum, giving the correct unit.", "question_type": "calculation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Force", "subtopic": "Momentum", "source_pages": [5, 7],
+     "reference_answer": "Momentum = mass x velocity = 0.15 x 20 = 3.0 kg m/s (in the direction of motion).",
+     "working": "p = 0.15 x 20 = 3.0 kg m/s",
+     "numeric_answer": 3.0, "unit": "kg m/s",
+     "acceptable_alternatives": ["3.0 N s"],
+     "rubric": [{"description": "p = mv with correct substitution", "marks": 1}, {"description": "3.0 kg m/s (unit required)", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "A worked answer in the guide gives the unit of momentum as kg/s; the correct unit is kg m/s."},
+
+    {"question_text": "Standing passengers in a minibus lurch forwards when the driver brakes suddenly. Explain this using Newton's first law and the idea of inertia.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Force", "subtopic": "Newton's first law and inertia", "source_pages": [6],
+     "reference_answer": "Newton's first law: a body stays at rest or keeps moving at constant velocity unless a resultant force acts on it. The brakes exert a force on the bus, which slows down, but no equal force acts at once on the passengers' bodies. Because of inertia (their resistance to a change in motion) they continue moving forward at the original speed, so they lurch forward relative to the bus.",
+     "rubric": [{"description": "Statement of Newton's first law", "marks": 1}, {"description": "Braking force acts on the bus, not directly on passengers", "marks": 1}, {"description": "Inertia: passengers keep moving forward", "marks": 1}]},
+
+    {"question_text": "A swimmer pushes backwards against the wall of a pool and glides forwards. Use Newton's third law to identify the pair of forces involved, and explain why these two forces do not cancel each other out.", "question_type": "explanation", "difficulty": "hard", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Force", "subtopic": "Newton's third law", "source_pages": [5],
+     "reference_answer": "The swimmer exerts a backward force on the wall; the wall exerts an equal and opposite (forward) force on the swimmer. The two forces act on different bodies (one on the wall, one on the swimmer), so they cannot cancel; the forward force on the swimmer is unbalanced and accelerates them.",
+     "rubric": [{"description": "Swimmer pushes wall backwards", "marks": 1}, {"description": "Wall pushes swimmer forwards with equal force", "marks": 1}, {"description": "Forces act on different bodies so do not cancel", "marks": 1}]},
+
+    {"question_text": "A pulley system with a velocity ratio of 4 lifts a load of 600 N when an effort of 200 N is applied. Calculate (a) the mechanical advantage and (b) the efficiency of the system.", "question_type": "calculation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Pulleys", "source_pages": [7, 8],
+     "reference_answer": "(a) MA = load / effort = 600 / 200 = 3. (b) Efficiency = MA / VR x 100% = 3/4 x 100% = 75%.",
+     "working": "MA = 600/200 = 3; efficiency = 3/4 x 100 = 75%",
+     "numeric_answer": 75, "unit": "%",
+     "rubric": [{"description": "MA = load/effort", "marks": 1}, {"description": "MA = 3", "marks": 1}, {"description": "Efficiency = MA/VR x 100%", "marks": 1}, {"description": "75%", "marks": 1}]},
+
+    {"question_text": "A ramp 5.0 m long rises through a vertical height of 1.25 m. A drum of weight 800 N is pushed up the ramp with a force of 250 N parallel to the slope. Calculate the velocity ratio, the mechanical advantage and the efficiency of the ramp.", "question_type": "calculation", "difficulty": "hard", "marks": 5, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Inclined plane", "source_pages": [9, 11],
+     "reference_answer": "VR = length / height = 5.0 / 1.25 = 4. MA = load / effort = 800 / 250 = 3.2. Efficiency = MA / VR x 100% = 3.2 / 4 x 100% = 80%.",
+     "working": "VR = 4; MA = 3.2; efficiency = 0.8 x 100 = 80%",
+     "numeric_answer": 80, "unit": "%",
+     "rubric": [{"description": "VR = length/height", "marks": 1}, {"description": "VR = 4", "marks": 1}, {"description": "MA = 3.2", "marks": 1}, {"description": "Efficiency formula", "marks": 1}, {"description": "80%", "marks": 1}]},
+
+    {"question_text": "In a gear system the driving gear has 12 teeth and the driven gear has 48 teeth. (a) Calculate the velocity ratio. (b) If the driving gear makes 20 complete turns, how many turns does the driven gear make?", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Gears", "source_pages": [12],
+     "reference_answer": "(a) VR = teeth on driven gear / teeth on driving gear = 48 / 12 = 4. (b) The driven gear turns 4 times more slowly: 20 / 4 = 5 turns.",
+     "working": "VR = 48/12 = 4; turns = 20/4 = 5",
+     "numeric_answer": 5, "unit": "turns",
+     "rubric": [{"description": "VR = driven teeth / driving teeth", "marks": 1}, {"description": "VR = 4", "marks": 1}, {"description": "5 turns", "marks": 1}]},
+
+    {"question_text": "Explain why the efficiency of a real machine is always less than 100%, and suggest two practical ways of making a machine more efficient.", "question_type": "explanation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Efficiency of machines", "source_pages": [8, 10, 12],
+     "reference_answer": "Some of the work put in is wasted: friction between moving parts turns energy into heat (and sound), and work must be done lifting the moving parts themselves (e.g. the lower pulley block), so the useful work output is always less than the work input. Improvements (any two): lubricate moving parts; use ball bearings; make moving parts from lighter materials; keep surfaces smooth/polished.",
+     "rubric": [{"description": "Friction wastes energy as heat", "marks": 1}, {"description": "Energy used to move/lift the machine's own parts", "marks": 1}, {"description": "First valid improvement", "marks": 1}, {"description": "Second valid improvement", "marks": 1}]},
+
+    {"question_text": "A crate of mass 50 kg rests on a floor on a face measuring 0.50 m by 0.40 m. (a) Calculate the pressure it exerts on the floor. (Take g = 10 N/kg.) (b) Explain how the pressure would change if the crate were turned onto a smaller face.", "question_type": "calculation", "difficulty": "medium", "marks": 5, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Pressure in solids", "source_pages": [8, 9, 12, 13],
+     "reference_answer": "(a) Weight = 50 x 10 = 500 N; area = 0.50 x 0.40 = 0.20 m^2; pressure = 500 / 0.20 = 2500 Pa. (b) The pressure would increase, because the same force (weight) would act on a smaller area and pressure = force / area.",
+     "working": "F = 500 N; A = 0.20 m^2; P = 500/0.20 = 2500 Pa",
+     "numeric_answer": 2500, "unit": "Pa",
+     "rubric": [{"description": "Weight 500 N", "marks": 1}, {"description": "Area 0.20 m^2", "marks": 1}, {"description": "2500 Pa (N/m^2)", "marks": 1}, {"description": "Pressure increases", "marks": 1}, {"description": "Same force on smaller area (P = F/A)", "marks": 1}]},
+
+    {"question_text": "Calculate the pressure due to the water on a diver 12 m below the surface of a dam. (Density of water = 1000 kg/m3, g = 10 N/kg; ignore atmospheric pressure.)", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Pressure in liquids", "source_pages": [10],
+     "reference_answer": "P = h x density x g = 12 x 1000 x 10 = 120 000 Pa (120 kPa).",
+     "working": "P = 1000 x 10 x 12 = 120000 Pa",
+     "numeric_answer": 120000, "unit": "Pa",
+     "acceptable_alternatives": ["120 kPa"],
+     "rubric": [{"description": "P = rho g h", "marks": 1}, {"description": "Correct substitution", "marks": 1}, {"description": "120 000 Pa", "marks": 1}]},
+
+    {"question_text": "A lever is used to lift a load of 300 N placed 0.20 m from the pivot. The effort is applied at the other end, 1.2 m from the pivot. (a) Calculate the smallest effort needed. (b) State what happens to the effort needed if the effort arm is made shorter.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Levers and the principle of moments", "source_pages": [11],
+     "reference_answer": "(a) Moments balance: 300 x 0.20 = E x 1.2, so E = 60 / 1.2 = 50 N. (b) A larger effort would be needed, because the effort's moment arm is smaller.",
+     "working": "300 x 0.20 = 60 N m; E = 60 / 1.2 = 50 N",
+     "numeric_answer": 50, "unit": "N",
+     "rubric": [{"description": "Principle of moments applied", "marks": 1}, {"description": "Load moment 60 N m", "marks": 1}, {"description": "50 N", "marks": 1}, {"description": "Effort increases", "marks": 1}]},
+
+    {"question_text": "A farmer uses a rubber tube as a siphon to empty a water drum into a trough. State three conditions that must be met for the siphon to keep flowing.", "question_type": "short_answer", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Siphon", "source_pages": [10],
+     "reference_answer": "Any three: the tube must first be completely filled with water (no air gaps); the inlet end must stay below the water surface in the drum; the outlet must be lower than the water surface in the drum; atmospheric pressure acting on the surface in the drum pushes water up into the tube; the highest point of the tube must not be too high above the surface (less than about 10 m for water).",
+     "rubric": [{"description": "Tube full of liquid", "marks": 1}, {"description": "Inlet kept below the surface", "marks": 1}, {"description": "Outlet below the level of the liquid surface in the drum", "marks": 1}, {"description": "Atmospheric pressure pushes liquid into the tube", "marks": 1}, {"description": "Top of tube not too high above the surface", "marks": 1}], "rubric_mode": "pool",
+     "uncertain": true, "uncertainty_reason": "The outlet-height and maximum-height conditions are standard physics but are not stated in the guide."},
+
+    {"question_text": "Which expression correctly gives the efficiency of a machine?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Mechanical systems", "subtopic": "Efficiency of machines", "source_pages": [8, 12],
+     "options": {"A": "(velocity ratio / mechanical advantage) x 100%", "B": "(mechanical advantage / velocity ratio) x 100%", "C": "(effort / load) x 100%", "D": "(distance moved by load / distance moved by effort) x 100%"},
+     "correct_option": "B", "reference_answer": "B — efficiency = MA / VR x 100% (equivalently useful work output / work input x 100%).", "rubric": []},
+
+    {"question_text": "Name the four strokes of a four-stroke petrol engine in the correct order, and describe what happens to the valves, the piston and the fuel-air mixture during the compression stroke.", "question_type": "structured", "difficulty": "medium", "marks": 5, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Internal combustion engines", "source_pages": [14, 16, 19],
+     "reference_answer": "Order: intake (induction), compression, power (expansion/ignition), exhaust. During compression both inlet and exhaust valves are closed and the piston moves upwards, squeezing the petrol-air mixture into a small volume so its pressure and temperature rise, ready for ignition by the spark plug.",
+     "rubric": [{"description": "Correct four strokes in order", "marks": 1}, {"description": "Both valves closed", "marks": 1}, {"description": "Piston moves up", "marks": 1}, {"description": "Mixture compressed (volume decreases)", "marks": 1}, {"description": "Pressure/temperature rise ready for ignition", "marks": 1}],
+     "uncertain": true, "uncertainty_reason": "The guide describes the intake and power strokes but not the compression stroke; the answer gives standard detail."},
+
+    {"question_text": "A diesel engine has no spark plug. Explain how the fuel in a diesel engine is ignited.", "question_type": "explanation", "difficulty": "medium", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Internal combustion engines", "source_pages": [14],
+     "reference_answer": "Air alone is compressed very strongly (high compression ratio), which raises its temperature greatly. Diesel is then injected into this very hot air and ignites by itself without a spark.",
+     "rubric": [{"description": "Air highly compressed so it becomes very hot", "marks": 1}, {"description": "Injected fuel ignites spontaneously in the hot air", "marks": 1}]},
+
+    {"question_text": "Name two gases present in car exhaust fumes and state one harmful effect of each.", "question_type": "short_answer", "difficulty": "easy", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Engines and the environment", "source_pages": [19],
+     "reference_answer": "Carbon monoxide: poisonous, it reduces the blood's ability to carry oxygen. Carbon dioxide: a greenhouse gas that contributes to global warming. (Also accept nitrogen oxides or sulfur dioxide: cause acid rain/breathing problems.)",
+     "rubric": [{"description": "First gas named", "marks": 1}, {"description": "Correct harmful effect of first gas", "marks": 1}, {"description": "Second gas named", "marks": 1}, {"description": "Correct harmful effect of second gas", "marks": 1}]},
+
+    {"question_text": "A solar water heater on a roof has a black-painted metal absorber plate, thin copper pipes carrying water, and an insulated storage tank. Explain the purpose of each of these three features.", "question_type": "explanation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Solar energy devices", "source_pages": [16],
+     "reference_answer": "Black paint: dull black surfaces are good absorbers of radiation from the sun. Thin copper pipes: copper is a good conductor and thin walls let heat pass quickly to the water. Insulated tank: reduces heat loss from the hot water to the surroundings.",
+     "rubric": [{"description": "Black: good absorber of radiation", "marks": 1}, {"description": "Thin copper: good conductor, transfers heat to water quickly", "marks": 1}, {"description": "Insulation reduces heat loss", "marks": 1}]},
+
+    {"question_text": "A pot of water is heated on an electric hot plate. Describe how heat reaches the water at the bottom of the pot and then spreads through all the water, using the kinetic theory of matter.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Heat transfer", "source_pages": [18, 20],
+     "reference_answer": "Conduction: heat passes through the metal base as vibrating particles (and free electrons) pass energy to neighbouring particles. Convection: the water at the bottom gains kinetic energy, its particles move further apart, so it expands and becomes less dense and rises; cooler, denser water sinks to take its place, setting up convection currents that spread heat through the water.",
+     "rubric": [{"description": "Conduction through the pot base", "marks": 1}, {"description": "Heated water particles gain kinetic energy, water expands", "marks": 1}, {"description": "Less dense hot water rises", "marks": 1}, {"description": "Cooler, denser water sinks, forming convection currents", "marks": 1}]},
+
+    {"question_text": "A 1500 W electric kettle is switched on for 4 minutes. Calculate the electrical energy it uses.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Electrical energy", "source_pages": [27],
+     "reference_answer": "t = 4 x 60 = 240 s. E = P x t = 1500 W x 240 s = 360 000 J (360 kJ).",
+     "working": "E = 1500 x 240 = 360000 J",
+     "numeric_answer": 360000, "unit": "J",
+     "acceptable_alternatives": ["360 kJ", "0.1 kWh"],
+     "rubric": [{"description": "Time converted to 240 s", "marks": 1}, {"description": "E = Pt", "marks": 1}, {"description": "360 000 J", "marks": 1}]},
+
+    {"question_text": "A 3 kW electric geyser is switched on for 2 hours every day for 30 days. Electricity costs 12 cents per kilowatt-hour. Calculate the number of units used and the cost in dollars.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Cost of electricity", "source_pages": [27, 28, 29],
+     "reference_answer": "Total time = 2 x 30 = 60 h. Energy = 3 kW x 60 h = 180 kWh (units). Cost = 180 x 12 cents = 2160 cents = $21.60.",
+     "working": "180 kWh x 12 c = 2160 c = $21.60",
+     "numeric_answer": 21.6, "unit": "$",
+     "rubric": [{"description": "Total time 60 h", "marks": 1}, {"description": "180 kWh", "marks": 1}, {"description": "Cost = units x price", "marks": 1}, {"description": "$21.60", "marks": 1}]},
+
+    {"question_text": "Name two media used to carry telecommunication signals, and for one of them describe the form in which the signal travels.", "question_type": "short_answer", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Telecommunications", "source_pages": [15, 17],
+     "reference_answer": "Any two of: optical fibre, coaxial cable, twisted-pair / sheathed-pair cable, radio waves (e.g. Wi-Fi). Description: optical fibre carries the signal as pulses of light; coaxial and twisted-pair cables carry electrical signals along a conductor; Wi-Fi/radio sends the signal as radio waves through the air.",
+     "rubric": [{"description": "First correct medium", "marks": 1}, {"description": "Second correct medium", "marks": 1}, {"description": "Correct description of signal form for one medium", "marks": 1}]},
+
+    {"question_text": "In a hydroelectric power station, which energy change takes place in the generator?", "question_type": "multiple_choice", "difficulty": "easy", "marks": 1, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Energy", "subtopic": "Generating electricity", "source_pages": [23, 26],
+     "options": {"A": "Gravitational potential energy to kinetic energy", "B": "Kinetic energy to electrical energy", "C": "Chemical energy to heat energy", "D": "Electrical energy to kinetic energy"},
+     "correct_option": "B", "reference_answer": "B — the turbine turns the generator, which converts kinetic energy into electrical energy (A happens as the water falls, before the generator).", "rubric": []},
+
+    {"question_text": "Explain how an alternating current generator produces an e.m.f., and why the output changes direction.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Magnetism", "subtopic": "a.c. generator", "source_pages": [22, 23],
+     "reference_answer": "A coil is turned in the magnetic field between magnets. As it rotates, its sides cut the magnetic field lines, so an e.m.f. (and current, if the circuit is complete) is induced by electromagnetic induction; kinetic energy is changed to electrical energy. Every half turn each side of the coil moves through the field in the opposite direction, so the induced e.m.f. reverses, giving alternating current. Slip rings and brushes connect the rotating coil to the external circuit.",
+     "rubric": [{"description": "Coil rotates in a magnetic field", "marks": 1}, {"description": "Cutting field lines induces e.m.f./current", "marks": 1}, {"description": "Direction reverses every half rotation", "marks": 1}, {"description": "Slip rings/brushes connect coil to circuit, or kinetic -> electrical", "marks": 1}]},
+
+    {"question_text": "A straight wire between the poles of a magnet moves upwards when a current is switched on. Predict how the wire moves if (a) the current direction is reversed, and (b) both the current and the magnetic poles are reversed. Give a reason for each answer.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Magnetism", "subtopic": "Motor effect", "source_pages": [24, 25],
+     "reference_answer": "(a) It moves downwards: reversing the current reverses the magnetic field around the wire, so the interaction with the magnet's field (and the force) reverses. (b) It moves upwards again: reversing both the current and the field reverses the force twice, so the direction is unchanged.",
+     "rubric": [{"description": "(a) Downwards", "marks": 1}, {"description": "(a) Reason: wire's field reversed, so force reverses", "marks": 1}, {"description": "(b) Upwards", "marks": 1}, {"description": "(b) Reason: two reversals cancel", "marks": 1}]},
+
+    {"question_text": "Describe how electricity is generated in a coal-fired thermal power station, and give two environmental disadvantages of using coal.", "question_type": "explanation", "difficulty": "hard", "marks": 5, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Magnetism", "subtopic": "Power stations", "source_pages": [23],
+     "reference_answer": "Coal is burned to heat water in a boiler, making high-pressure steam. The steam turns a turbine, which turns the generator coil in a magnetic field, so a current is induced (chemical -> heat -> kinetic -> electrical energy). Disadvantages (any two): burning coal releases carbon dioxide, contributing to global warming; it produces smoke/ash and sulfur dioxide (air pollution, acid rain); coal is non-renewable; mining damages land.",
+     "rubric": [{"description": "Coal burned to boil water into steam", "marks": 1}, {"description": "Steam turns turbine", "marks": 1}, {"description": "Turbine turns generator; current induced", "marks": 1}, {"description": "First environmental disadvantage", "marks": 1}, {"description": "Second environmental disadvantage", "marks": 1}]},
+
+    {"question_text": "State three changes that would make a simple d.c. electric motor turn faster.", "question_type": "short_answer", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Magnetism", "subtopic": "d.c. motor", "source_pages": [25],
+     "reference_answer": "Any three: increase the current (use a higher voltage); use stronger magnets; increase the number of turns on the coil; reduce friction at the axle.",
+     "rubric": [{"description": "Increase current", "marks": 1}, {"description": "Stronger magnets", "marks": 1}, {"description": "More turns on the coil", "marks": 1}, {"description": "Reduce friction", "marks": 1}], "rubric_mode": "pool"},
+
+    {"question_text": "A gold-leaf electroscope is given a negative charge, so its leaf rises. Describe what you would observe when a charged rod is brought near the cap if the rod is (a) negatively charged and (b) positively charged, and explain each observation.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Electroscope", "source_pages": [26],
+     "reference_answer": "(a) The leaf rises further (divergence increases): the negative rod repels more electrons down from the cap to the leaf and stem, increasing the like-charge repulsion. (b) The leaf falls (divergence decreases): the positive rod attracts electrons up towards the cap, so less negative charge is left on the leaf and stem.",
+     "rubric": [{"description": "(a) Leaf diverges more", "marks": 1}, {"description": "(a) Like charges repel; more electrons pushed to the leaf", "marks": 1}, {"description": "(b) Leaf collapses / diverges less", "marks": 1}, {"description": "(b) Electrons attracted towards the cap", "marks": 1}]},
+
+    {"question_text": "Explain how a lightning conductor protects a tall building, and give two precautions a person caught outside in a thunderstorm should take.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Lightning", "source_pages": [26, 27, 28],
+     "reference_answer": "The conductor is a thick metal strip with pointed spikes fixed above the highest point of the building and connected to a metal plate buried in the ground. It provides an easy, low-resistance path so charge from a strike flows safely to earth instead of through the building. Precautions (any two): do not shelter under isolated trees; keep away from metal objects such as fences; keep out of water; crouch low in open ground / seek shelter in a building or car.",
+     "rubric": [{"description": "Metal conductor higher than the building, connected to earth", "marks": 1}, {"description": "Provides a safe path for charge to earth", "marks": 1}, {"description": "First valid precaution", "marks": 1}, {"description": "Second valid precaution", "marks": 1}]},
+
+    {"question_text": "A 4 ohm resistor and a 12 ohm resistor are connected in parallel across a 6 V battery. Calculate the combined resistance and the total current drawn from the battery.", "question_type": "calculation", "difficulty": "hard", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Resistors in parallel", "source_pages": [29, 30],
+     "reference_answer": "1/R = 1/4 + 1/12 = 3/12 + 1/12 = 4/12, so R = 3 ohms. I = V/R = 6 / 3 = 2 A.",
+     "working": "1/R = 1/4 + 1/12 = 1/3; R = 3 ohm; I = 6/3 = 2 A",
+     "numeric_answer": 2, "unit": "A",
+     "rubric": [{"description": "Parallel formula 1/R = 1/R1 + 1/R2", "marks": 1}, {"description": "R = 3 ohms", "marks": 1}, {"description": "I = V/R", "marks": 1}, {"description": "2 A", "marks": 1}],
+     "common_misconceptions": ["Adding the resistances (16 ohms) as if in series"]},
+
+    {"question_text": "A potential difference of 12 V across a resistor produces a current of 0.5 A. Calculate the resistance, and state one condition needed for this resistor to obey Ohm's law.", "question_type": "calculation", "difficulty": "medium", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Ohm's law", "source_pages": [27, 29],
+     "reference_answer": "R = V / I = 12 / 0.5 = 24 ohms. Ohm's law holds only if the temperature (and other physical conditions) of the resistor stays constant.",
+     "working": "R = 12 / 0.5 = 24 ohm",
+     "numeric_answer": 24, "unit": "ohm",
+     "rubric": [{"description": "R = V/I", "marks": 1}, {"description": "24 ohms", "marks": 1}, {"description": "Temperature kept constant", "marks": 1}]},
+
+    {"question_text": "State the colour of the insulation on the live, neutral and earth wires in a correctly wired three-pin plug.", "question_type": "short_answer", "difficulty": "easy", "marks": 3, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Domestic wiring", "source_pages": [30, 31],
+     "reference_answer": "Live: brown. Neutral: blue. Earth: green and yellow stripes.",
+     "rubric": [{"description": "Live brown", "marks": 1}, {"description": "Neutral blue", "marks": 1}, {"description": "Earth green/yellow", "marks": 1}]},
+
+    {"question_text": "A rural clinic uses solar panels to run both a d.c. fridge and a.c. lights. Explain how the energy from the panels reaches each type of appliance, including any extra equipment needed.", "question_type": "explanation", "difficulty": "medium", "marks": 4, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Photovoltaic cells", "source_pages": [31],
+     "reference_answer": "Photovoltaic cells convert light energy into d.c. electrical energy. This charges a battery, which stores the energy (as chemical energy) for use when there is no sunlight. The d.c. fridge is run directly from the battery. An inverter converts the d.c. into a.c. for the a.c. lights.",
+     "rubric": [{"description": "PV cells convert light to (d.c.) electricity", "marks": 1}, {"description": "Battery stores the energy", "marks": 1}, {"description": "d.c. appliance runs directly from the battery", "marks": 1}, {"description": "Inverter changes d.c. to a.c. for a.c. appliances", "marks": 1}]},
+
+    {"question_text": "Some appliances, such as a radio with a plastic casing, are fitted with a two-pin plug that has no earth wire. Explain why this is safe.", "question_type": "explanation", "difficulty": "easy", "marks": 2, "subject": "Physics", "form": "O Level (Forms 3-4)", "topic": "Electricity", "subtopic": "Electrical safety", "source_pages": [28],
+     "reference_answer": "The casing is plastic, an insulator (the appliance is double insulated), so even if a live wire came loose inside, the outer case could not become live and give a shock; an earth wire is therefore not needed.",
+     "rubric": [{"description": "Plastic casing is an insulator / double insulation", "marks": 1}, {"description": "Case cannot become live, so no shock risk", "marks": 1}]}
+  ]
+}
