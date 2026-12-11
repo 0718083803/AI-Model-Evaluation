@@ -1,0 +1,2909 @@
+{
+ "generated_by": "Claude Opus 5.5 (written in a Claude Code session from Heritage-notes-form-1-4-2.pdf, pp. 1-96)",
+ "default_document": "Heritage-notes-form-1-4-2.pdf",
+ "note": "Original Heritage Studies questions (Form 1-4) covering socialisation, identity, cultural heritage, national history from the San to independence, national symbols and resources, the Constitution, rights, production and global issues; the book's own exercise pages (pp. 97-122) were not reused. Book errors found and corrected (flagged uncertain where used): Pioneer Column arrival given as 21 Sept 1890 (actually 12 Sept), Nehanda's execution given as 1897 (actually 1898), Jameson Raid listed as a cause of the 1893 war, BSAC named as grantee of the 1888 Rudd Concession before it existed, presidential run-off threshold given as 51%; the notes also list Ian Smith among Ubuntu statesmen, attribute the founding of Rastafarianism to Marcus Garvey, state presidents may be re-elected for unlimited further terms (limited to two), and garble the Senate composition - these were not used.",
+ "questions": [
+  {
+   "question_text": "In a community, children are expected to greet elders and men are expected to remove their hats before eating. Such expected standards of behaviour are best described as:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "Key terms",
+   "source_pages": [
+    1
+   ],
+   "reference_answer": "B — norms are the accepted standards of behaviour or expectations that guide how members of a society behave.",
+   "options": {
+    "A": "Beliefs",
+    "B": "Norms",
+    "C": "Rituals",
+    "D": "Media"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain why socialisation is described as a process that lasts a person's whole life rather than something that ends in childhood.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "Meaning of socialisation",
+   "source_pages": [
+    1,
+    2
+   ],
+   "reference_answer": "Socialisation is the process through which a person learns the beliefs, culture and social expectations of their society. It begins even before birth (the foetus responds to voices and noise) and continues in infancy as the child learns to talk, walk and play. It carries on through childhood, adolescence (peer influence), adulthood (marriage, work, community roles) and old age, because at each new stage and in each new setting a person must learn new roles, expectations and ways of interacting with others.",
+   "rubric": [
+    {
+     "description": "States that socialisation is learning a society's culture, beliefs and expectations",
+     "marks": 1
+    },
+    {
+     "description": "Notes that it starts very early (in the womb/infancy)",
+     "marks": 1
+    },
+    {
+     "description": "Shows that new roles are learned at later stages such as adolescence, adulthood or old age",
+     "marks": 1
+    },
+    {
+     "description": "Explains that new settings (school, work, community) require continued learning of expectations",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State three ways in which religion helps to socialise members of a community.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "Religion and socialisation",
+   "source_pages": [
+    3
+   ],
+   "reference_answer": "Any three of: it binds people together; it shapes their beliefs into a shared/collective identity; religious gatherings build solidarity and unity; it encourages people to share experiences; it acts as a form of social control; it teaches moral (good) behaviour; it provides comfort in difficult times.",
+   "rubric": [
+    {
+     "description": "Binds people together",
+     "marks": 1
+    },
+    {
+     "description": "Shapes a collective identity/shared beliefs",
+     "marks": 1
+    },
+    {
+     "description": "Gatherings build solidarity and unity",
+     "marks": 1
+    },
+    {
+     "description": "Encourages sharing of experiences",
+     "marks": 1
+    },
+    {
+     "description": "Provides social control",
+     "marks": 1
+    },
+    {
+     "description": "Teaches good morals/behaviour",
+     "marks": 1
+    },
+    {
+     "description": "Provides comfort",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "(a) Distinguish between print media and electronic media, giving two examples of each. (4 marks)\n(b) Explain two ways in which uncontrolled use of media can harm the socialisation of secondary school learners. (4 marks)",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 8,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "Media as an agent of socialisation",
+   "source_pages": [
+    3,
+    4
+   ],
+   "reference_answer": "(a) Print media are printed/paper-based means of communication, e.g. newspapers (Herald, Sunday Mail), magazines, textbooks, pamphlets, flyers, billboards. Electronic media use electronic devices to send information, e.g. radio, television, the internet, WhatsApp, Facebook, Twitter, Instagram. (b) Any two explained: learners may be exposed to pornographic or violent material, which can encourage deviant or aggressive behaviour; time spent on movies, games and social media interrupts study and reduces productive work; it can promote cyber-bullying; it can give a false sense of beauty and erode local dress and language; it may lead to spending too much money on phones and data, or to theft of phones; it can be used as a dating platform, exposing learners to risky relationships.",
+   "rubric": [
+    {
+     "description": "(a) Correct description of print media",
+     "marks": 1
+    },
+    {
+     "description": "(a) Two correct examples of print media",
+     "marks": 1
+    },
+    {
+     "description": "(a) Correct description of electronic media",
+     "marks": 1
+    },
+    {
+     "description": "(a) Two correct examples of electronic media",
+     "marks": 1
+    },
+    {
+     "description": "(b) First harmful effect identified",
+     "marks": 1
+    },
+    {
+     "description": "(b) First effect explained in relation to learners' behaviour or learning",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second harmful effect identified",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second effect explained",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A school board is debating whether Form 3 learners should be allowed to bring smartphones to school. Using your knowledge of the media as an agent of socialisation, write a reasoned recommendation that considers both the benefits and the dangers.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "Media as an agent of socialisation",
+   "source_pages": [
+    3,
+    4
+   ],
+   "reference_answer": "A good answer weighs both sides and reaches a justified recommendation. Benefits: easy access to learning and research (e.g. searching online); connecting people and sharing culture; raising awareness of dangers such as drug abuse and trafficking; promoting free debate; reaching many people quickly. Dangers: interruption of studies through games and movies; exposure to pornography and violent content; cyber-bullying; misbehaviour and deviance; money wasted on data and phone upgrades; increased theft of phones; online dating risks; spreading unverified or false information. Recommendation: e.g. allow phones only under clear rules (use for learning in supervised times, no use during lessons, filtering of harmful sites, teaching responsible use such as not sharing unverified information), or ban them, provided the choice is justified by the points raised.",
+   "rubric": [
+    {
+     "description": "Identifies a learning/research benefit",
+     "marks": 1
+    },
+    {
+     "description": "Identifies a communication/connection or cultural-sharing benefit",
+     "marks": 1
+    },
+    {
+     "description": "Identifies an awareness-raising benefit (e.g. drugs, trafficking)",
+     "marks": 1
+    },
+    {
+     "description": "Identifies interruption of studies as a danger",
+     "marks": 1
+    },
+    {
+     "description": "Identifies exposure to pornographic or violent content",
+     "marks": 1
+    },
+    {
+     "description": "Identifies cyber-bullying or misbehaviour",
+     "marks": 1
+    },
+    {
+     "description": "Identifies cost of data/phones or theft of phones",
+     "marks": 1
+    },
+    {
+     "description": "Mentions qualities of a responsible media user (e.g. not sharing unverified information, avoiding harmful sites)",
+     "marks": 1
+    },
+    {
+     "description": "Gives a clear recommendation",
+     "marks": 1
+    },
+    {
+     "description": "Justifies the recommendation by weighing benefits against dangers",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State three roles a father plays in the socialisation and upbringing of his children.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Socialisation",
+   "subtopic": "The family as an agent of socialisation",
+   "source_pages": [
+    5
+   ],
+   "reference_answer": "Any three of: nurtures and guides the children; provides moral and logistical support; acts as a role model of discipline, guidance and culture; gives the family a sense of security; resolves family disputes; provides food, shelter and money; makes important family decisions.",
+   "rubric": [
+    {
+     "description": "Nurtures and guides children",
+     "marks": 1
+    },
+    {
+     "description": "Provides moral and logistical support",
+     "marks": 1
+    },
+    {
+     "description": "Role model of discipline/culture",
+     "marks": 1
+    },
+    {
+     "description": "Provides security",
+     "marks": 1
+    },
+    {
+     "description": "Resolves disputes",
+     "marks": 1
+    },
+    {
+     "description": "Provides food, shelter or money",
+     "marks": 1
+    },
+    {
+     "description": "Makes important decisions",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Fifteen-year-old Tariro has been caring for her two younger brothers since both parents died of an AIDS-related illness. Identify two problems Tariro's household is likely to face and suggest two ways the household could be helped.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Types of families",
+   "source_pages": [
+    7,
+    8
+   ],
+   "reference_answer": "Problems (any two): she carries adult family responsibilities; she may drop out of school for lack of fees; lack of money to buy food; poor accommodation; poor access to health care. Help (any two): support from relatives, neighbours and friends; assistance from charity organisations; help from non-governmental organisations; help from United Nations agencies such as UNICEF; (also acceptable) government assistance such as BEAM for school fees.",
+   "rubric": [
+    {
+     "description": "First valid problem",
+     "marks": 1
+    },
+    {
+     "description": "Second valid problem",
+     "marks": 1
+    },
+    {
+     "description": "First valid source of help",
+     "marks": 1
+    },
+    {
+     "description": "Second valid source of help",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "According to Erik Erikson's stages of identity development as presented in the notes, a 15-year-old who is experimenting and may be tempted into bad habits is in which stage?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Identity development theory",
+   "source_pages": [
+    9
+   ],
+   "reference_answer": "B — the adolescence stage (about 13-17 years) is described as an experimental stage when young people may fall into bad habits.",
+   "options": {
+    "A": "School-aged child",
+    "B": "Adolescence",
+    "C": "Young adult",
+    "D": "Pre-schooler"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "The Constitution of Zimbabwe recognises sixteen languages. Apart from Shona, Ndebele and English, name any four of them.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Officially recognised languages",
+   "source_pages": [
+    9,
+    10
+   ],
+   "reference_answer": "Any four of: Chewa, Chibarwe, Kalanga, Koisan (Khoisan), Nambya, Ndau, Shangani, sign language, Sotho, Tonga, Tswana, Venda, Xhosa.",
+   "rubric": [
+    {
+     "description": "Chewa",
+     "marks": 1
+    },
+    {
+     "description": "Chibarwe",
+     "marks": 1
+    },
+    {
+     "description": "Kalanga",
+     "marks": 1
+    },
+    {
+     "description": "Koisan/Khoisan",
+     "marks": 1
+    },
+    {
+     "description": "Nambya",
+     "marks": 1
+    },
+    {
+     "description": "Ndau",
+     "marks": 1
+    },
+    {
+     "description": "Shangani",
+     "marks": 1
+    },
+    {
+     "description": "Sign language",
+     "marks": 1
+    },
+    {
+     "description": "Sotho",
+     "marks": 1
+    },
+    {
+     "description": "Tonga",
+     "marks": 1
+    },
+    {
+     "description": "Tswana",
+     "marks": 1
+    },
+    {
+     "description": "Venda",
+     "marks": 1
+    },
+    {
+     "description": "Xhosa",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A villager has a large field of maize ready for harvesting but cannot finish it alone. Describe how a nhimbe (ilima) would be organised to help him and state two ways it benefits the community.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Indigenous community gatherings",
+   "source_pages": [
+    11
+   ],
+   "reference_answer": "Organisation: the owner invites neighbours; people come and work together on the task, often dividing themselves into groups by sex so that the work is easier; traditional songs are sung to boost morale; nobody is paid, but after the work the participants are given food and sweet beer (sometimes beer). Benefits (any two): large tasks are completed quickly; it brings people together and unifies the community; it promotes cooperation and oneness; it helps those who lack labour.",
+   "rubric": [
+    {
+     "description": "Neighbours gather to work together without payment",
+     "marks": 1
+    },
+    {
+     "description": "Mentions division of labour or singing of work songs",
+     "marks": 1
+    },
+    {
+     "description": "Mentions participants being given food/drink afterwards",
+     "marks": 1
+    },
+    {
+     "description": "Gives two valid benefits (unity, quick completion, cooperation)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The main purpose of the mukwerera (ukucela izulu) ceremony is to:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Indigenous community gatherings",
+   "source_pages": [
+    12
+   ],
+   "reference_answer": "B — mukwerera is a rain-making ceremony in which people plead with God and the ancestors for rainfall, for example at Njelele shrine.",
+   "options": {
+    "A": "Welcome a new baby into the family",
+    "B": "Ask God and the ancestors for rain",
+    "C": "Bring home the spirit of a dead relative",
+    "D": "Celebrate a successful harvest for the chief"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "(a) Within what period after a child's birth does the law require parents to register the birth? (1 mark)\n(b) State three occasions on which a Zimbabwean learner may be asked to produce a birth certificate. (3 marks)",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "National identity documents",
+   "source_pages": [
+    14,
+    15
+   ],
+   "reference_answer": "(a) Within six weeks (42 days) of the birth. (b) Any three of: registering for school; sitting Grade 7 examinations; registering for O- and A-level examinations; applying for a national identity card; applying for a passport; applying for a college or university place; seeking employment.",
+   "rubric": [
+    {
+     "description": "(a) Six weeks",
+     "marks": 1
+    },
+    {
+     "description": "(b) First valid occasion",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second valid occasion",
+     "marks": 1
+    },
+    {
+     "description": "(b) Third valid occasion",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The six-week registration period is the figure given in the notes; teachers should confirm it against the current Births and Deaths Registration Act."
+  },
+  {
+   "question_text": "Name two indigenous production tools used in preparing food and state what each was used for.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Identity: local and national identity",
+   "subtopic": "Indigenous production tools",
+   "source_pages": [
+    13,
+    14
+   ],
+   "reference_answer": "Any two, each with its use: grinding stones (guyo nehuyo) - grinding grain into meal/flour; mortar and pestle (duri nemutswi) - pounding grain such as maize or millet to remove husks or crush it; winnowing basket (rutsero) - separating grain from chaff.",
+   "rubric": [
+    {
+     "description": "First tool named",
+     "marks": 1
+    },
+    {
+     "description": "Correct use of first tool",
+     "marks": 1
+    },
+    {
+     "description": "Second tool named",
+     "marks": 1
+    },
+    {
+     "description": "Correct use of second tool",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Briefly explain what is meant by Unhu/Ubuntu/Vumunhu and list three qualities of a person who practises it.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Unhu/Ubuntu/Vumunhu",
+   "source_pages": [
+    16,
+    17
+   ],
+   "reference_answer": "Unhu/Ubuntu/Vumunhu is the African philosophy of humanness: a person is valued through good relations with others, showing African dignity, humanity, reciprocity, shared culture, solidarity and communal living. Qualities (any three): compassion, reciprocity, dignity, humanity, oneness, tolerance, respect, integrity, humility, concern for mutual interests.",
+   "rubric": [
+    {
+     "description": "Explains Unhu as African humanness/dignity shown through relations with others",
+     "marks": 1
+    },
+    {
+     "description": "First valid quality",
+     "marks": 1
+    },
+    {
+     "description": "Second valid quality",
+     "marks": 1
+    },
+    {
+     "description": "Third valid quality",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Two neighbouring families in a village have been quarrelling for months over a boundary and stray cattle. Explain how applying the values of Unhu/Ubuntu could help resolve the conflict and strengthen the community.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Unhu/Ubuntu/Vumunhu",
+   "source_pages": [
+    16,
+    17
+   ],
+   "reference_answer": "Points: respect - each family listens to and honours the other; tolerance - accepting differences and minor wrongs; compassion - understanding the other family's losses; reciprocity - helping each other (e.g. returning stray cattle, sharing labour) for mutual benefit; humility - willingness to admit fault and apologise; integrity/honesty - being truthful about the boundary and the cattle; oneness/solidarity - seeing both families as part of one community; mutual interest - recognising both gain from peace. Results: reduced conflict, improved relations, unity, cooperation in community activities such as nhimbe, and a stronger, more peaceful community; Unhu values also produce well-cultured citizens.",
+   "rubric": [
+    {
+     "description": "Respect",
+     "marks": 1
+    },
+    {
+     "description": "Tolerance",
+     "marks": 1
+    },
+    {
+     "description": "Compassion/empathy",
+     "marks": 1
+    },
+    {
+     "description": "Reciprocity or mutual help",
+     "marks": 1
+    },
+    {
+     "description": "Humility/apology",
+     "marks": 1
+    },
+    {
+     "description": "Integrity/honesty",
+     "marks": 1
+    },
+    {
+     "description": "Oneness/solidarity",
+     "marks": 1
+    },
+    {
+     "description": "Links the values to reduced conflict",
+     "marks": 1
+    },
+    {
+     "description": "Links the values to improved relations/unity",
+     "marks": 1
+    },
+    {
+     "description": "Applies points specifically to the boundary/cattle scenario",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A cashier finds extra money in the till and reports it to the manager even though no one would have noticed. Which value is she showing most clearly?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Norms and values",
+   "source_pages": [
+    17
+   ],
+   "reference_answer": "C — integrity is the quality of being honest and having strong moral principles.",
+   "options": {
+    "A": "Punctuality",
+    "B": "Productivity",
+    "C": "Integrity",
+    "D": "Courtesy"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "After a man dies leaving a will, the person who is responsible for listing his property, preparing its balance sheet and distributing it to beneficiaries is called the:",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Heirship",
+   "source_pages": [
+    18,
+    19
+   ],
+   "reference_answer": "C — an executor administers the estate of a deceased person, listing assets, publishing the estate and distributing it.",
+   "options": {
+    "A": "Heir",
+    "B": "Beneficiary",
+    "C": "Executor",
+    "D": "Testator"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "(a) Describe two ways in which indigenous inheritance practices disadvantaged women. (2 marks)\n(b) Explain two ways in which writing a will can prevent disputes after a parent's death. (4 marks)",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Heirship",
+   "source_pages": [
+    19
+   ],
+   "reference_answer": "(a) Any two: a widow could not become heir to her husband's estate; inheritance went to male children while daughters received nothing; a widow was expected to choose (or be given to) a relative of her husband to look after her rather than controlling the property herself. (b) Any two explained: a will is written evidence of the deceased's wishes so the distribution cannot easily be manipulated; it names the beneficiaries and states how property is to be shared, so relatives do not fight over it; it allows the testator to choose a guardian for children; the estate is handled by an executor under the Master of the High Court, who is less likely to be biased; it ensures every child, including those born outside marriage, receives a share.",
+   "rubric": [
+    {
+     "description": "(a) First valid disadvantage",
+     "marks": 1
+    },
+    {
+     "description": "(a) Second valid disadvantage",
+     "marks": 1
+    },
+    {
+     "description": "(b) First way identified",
+     "marks": 1
+    },
+    {
+     "description": "(b) First way explained",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second way identified",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second way explained",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "What are rites of passage? Explain three reasons why communities perform them.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Rites of passage",
+   "source_pages": [
+    20
+   ],
+   "reference_answer": "Rites of passage are ceremonies marking a person's movement from one stage of life to another (birth, adolescence, adulthood, marriage, death). Reasons (any three): they mark the transition between life phases in a community-approved way; they pass on values, norms, beliefs and culture to the next generation; they help people form identity and feel they belong to a larger group; they assign responsibilities to the next generation; they help prevent or solve conflicts between age groups and in society.",
+   "rubric": [
+    {
+     "description": "Correct definition (ceremonies marking change from one life stage to another)",
+     "marks": 1
+    },
+    {
+     "description": "Marks transition between phases",
+     "marks": 1
+    },
+    {
+     "description": "Transmits values, norms and culture",
+     "marks": 1
+    },
+    {
+     "description": "Builds identity/belonging",
+     "marks": 1
+    },
+    {
+     "description": "Assigns responsibilities to future generations",
+     "marks": 1
+    },
+    {
+     "description": "Prevents/solves social conflicts",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "In Xhosa culture, the ritual in which a goat is slaughtered and relatives are invited to welcome a newborn and give it a name is called:",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Birth rituals",
+   "source_pages": [
+    21,
+    22
+   ],
+   "reference_answer": "C — imbeleko is the Xhosa ritual of welcoming the baby; inkaba is the burying of the umbilical cord and umdlezana refers to the new mother.",
+   "options": {
+    "A": "Sidudu/sidufu",
+    "B": "Inkaba",
+    "C": "Imbeleko",
+    "D": "Umdlezana"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Compare Ndebele and Shona birth rituals by giving two similarities and two differences.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Birth rituals",
+   "source_pages": [
+    20,
+    21
+   ],
+   "reference_answer": "Similarities (any two): in both, the expectant woman goes back to her parents' home to give birth; herbs are used to protect the mother and baby; the umbilical cord is given special attention (buried) and its dropping off is an important moment; the husband is kept away for a period. Differences (any two): among the Ndebele the woman leaves in the ninth month and prepares a room polished with cow dung, whereas the Shona woman goes at about six months for kusungira; the Ndebele baby is made to breathe smoke from burning herbs daily until the cord drops; the Ndebele father buries a piece of the cord and thanks the ancestors, while in Shona practice the cord may be buried or thrown into running water; the Shona practice involves a goat (mbudzi yemasungiro) and the mother stays about three months.",
+   "rubric": [
+    {
+     "description": "First similarity",
+     "marks": 1
+    },
+    {
+     "description": "Second similarity",
+     "marks": 1
+    },
+    {
+     "description": "First difference",
+     "marks": 1
+    },
+    {
+     "description": "Second difference",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "In Shona and Ndebele marriage negotiations, the first payment, often described as 'opening the mouth' so that discussions can start, is called:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Marriage customs",
+   "source_pages": [
+    22
+   ],
+   "reference_answer": "B — vhuramuromo/isivhulamlomo is the opening payment that allows the families to begin talks; rusambo is the actual bride price.",
+   "options": {
+    "A": "Rusambo",
+    "B": "Vhuramuromo/isivhulamlomo",
+    "C": "Mombe yeumai",
+    "D": "Matekenyandebvu"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain why Shona families hold the kurova guva ceremony about a year after the death of an adult member.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Death rituals",
+   "source_pages": [
+    22,
+    23
+   ],
+   "reference_answer": "The Shona believe that after death the spirit of an adult wanders as a homeless spirit. Kurova guva (also called bira in some areas) is held to bring this wandering spirit back home so that it joins the family's ancestral spirits (vadzimu) and can protect and guide the living. It also completes the funeral process and shows respect to the deceased. It is held only for adults who had children.",
+   "rubric": [
+    {
+     "description": "The spirit is believed to wander/be homeless after death",
+     "marks": 1
+    },
+    {
+     "description": "The ceremony brings the spirit back home to become an ancestral spirit",
+     "marks": 1
+    },
+    {
+     "description": "Ancestral spirit then guides/protects the family",
+     "marks": 1
+    },
+    {
+     "description": "Shows respect / completes the funeral process",
+     "marks": 1
+    },
+    {
+     "description": "Held for adults who had children",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Musengabere was once accepted as a way of getting a wife. Explain why it is no longer acceptable in modern Zimbabwe.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Courtship practices",
+   "source_pages": [
+    24
+   ],
+   "reference_answer": "Musengabere involved a man, helped by friends, forcibly seizing a girl (e.g. while fetching water or firewood) and taking her home to be married without her agreement. It is unacceptable because it denies the girl the right to choose her own partner; it is done without her consent, which amounts to abduction and rape; it violates human and women's rights protected by the Constitution.",
+   "rubric": [
+    {
+     "description": "Describes the practice as forcibly seizing a girl for marriage",
+     "marks": 1
+    },
+    {
+     "description": "Explains it denies her right to choose / is without consent",
+     "marks": 1
+    },
+    {
+     "description": "Identifies it as abduction/rape or a human-rights violation",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A community theatre group wants to use a play to discourage child marriages in its district. Explain how drama could help achieve this.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Drama",
+   "source_pages": [
+    27
+   ],
+   "reference_answer": "Any four: drama educates people about life outside their own experience and passes on knowledge; it teaches moral lessons and can change attitudes; it can teach girls to stand up for their rights; because it entertains (edutainment), people remember the message through laughter and enjoyment; it reaches a wide audience including those who cannot read; it teaches social norms and values; it binds the community together to discuss the issue.",
+   "rubric": [
+    {
+     "description": "Educates/gives knowledge",
+     "marks": 1
+    },
+    {
+     "description": "Teaches moral lessons",
+     "marks": 1
+    },
+    {
+     "description": "Changes attitudes",
+     "marks": 1
+    },
+    {
+     "description": "Teaches girls to stand up for their rights",
+     "marks": 1
+    },
+    {
+     "description": "Edutainment - message remembered through entertainment",
+     "marks": 1
+    },
+    {
+     "description": "Reaches wide audiences",
+     "marks": 1
+    },
+    {
+     "description": "Promotes community discussion/norms",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Which of the following traditional musical instruments is described as facing the danger of extinction?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Cultural heritage: norms, values and rites",
+   "subtopic": "Traditional music and dance",
+   "source_pages": [
+    26,
+    28
+   ],
+   "reference_answer": "D — chipendani (together with chizambi, tsuri and mukwati wenyere) is listed among instruments at risk of dying out.",
+   "options": {
+    "A": "Mbira",
+    "B": "Hosho",
+    "C": "Ngoma",
+    "D": "Chipendani"
+   },
+   "correct_option": "D",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain how the San's way of life as nomadic hunter-gatherers affected their shelter, storage and food preservation.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "The San",
+   "source_pages": [
+    28,
+    29
+   ],
+   "reference_answer": "Because they were always moving in search of game and plant food: they did not build permanent homes but used rock shelters/caves temporarily; they did not make pottery but used ostrich eggshells (and tortoise shells) to carry and store water; they preserved only small quantities of meat by smoking/drying because everything had to be carried to the next camp; their clothing and possessions were light for easy movement.",
+   "rubric": [
+    {
+     "description": "Explains nomadism as constant movement following game/plants",
+     "marks": 1
+    },
+    {
+     "description": "No permanent shelter - rock shelters/caves",
+     "marks": 1
+    },
+    {
+     "description": "Ostrich eggshells instead of pottery for water",
+     "marks": 1
+    },
+    {
+     "description": "Only small quantities of meat preserved (smoked/dried)",
+     "marks": 1
+    },
+    {
+     "description": "Light clothing/possessions for easy movement",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Give three differences between the way of life of the San and that of the Khoikhoi.",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "The Khoikhoi",
+   "source_pages": [
+    28,
+    29,
+    30
+   ],
+   "reference_answer": "Any three (each a contrast): economy - the San were hunter-gatherers who did not keep animals, while the Khoikhoi herded long-horned cattle, fat-tailed sheep and goats (and later grew crops); settlement - the San lived in small mobile bands of about 20-50 in rock shelters, while the Khoikhoi lived in larger villages of dome-shaped huts made of branches and reed mats arranged in a circle; pottery/industry - the San made no pottery and used eggshells, while Khoikhoi women made pottery and their industry included carving and iron working; authority - the San made decisions by group consensus, while the Khoikhoi had hereditary headmen and chiefs of tribes; wealth - the Khoikhoi saw cattle as a sign of wealth and status whereas the San had no sense of ownership.",
+   "rubric": [
+    {
+     "description": "First difference: San feature stated",
+     "marks": 1
+    },
+    {
+     "description": "First difference: contrasting Khoikhoi feature",
+     "marks": 1
+    },
+    {
+     "description": "Second difference: San feature",
+     "marks": 1
+    },
+    {
+     "description": "Second difference: Khoikhoi feature",
+     "marks": 1
+    },
+    {
+     "description": "Third difference: San feature",
+     "marks": 1
+    },
+    {
+     "description": "Third difference: Khoikhoi feature",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Distinguish between the 'scramble' for Africa and the 'partition' of Africa.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Scramble and partition",
+   "source_pages": [
+    31
+   ],
+   "reference_answer": "The scramble was the rush/competition among European powers to acquire colonies in Africa; the partition was the actual division of African territory among those European powers.",
+   "rubric": [
+    {
+     "description": "Scramble: rush/competition for colonies",
+     "marks": 1
+    },
+    {
+     "description": "Partition: division of territory among European powers",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "The Berlin Conference of 1884-85, which set rules for dividing Africa among European powers, was called by:",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Berlin Conference",
+   "source_pages": [
+    32
+   ],
+   "reference_answer": "C — German Chancellor Otto von Bismarck convened the conference; no Africans were invited.",
+   "options": {
+    "A": "Cecil John Rhodes",
+    "B": "King Leopold II",
+    "C": "Otto von Bismarck",
+    "D": "Lord Salisbury"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain the principle of 'effective occupation' agreed at the Berlin Conference and why it encouraged Europeans to sign treaties with African rulers.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Berlin Conference",
+   "source_pages": [
+    33
+   ],
+   "reference_answer": "Effective occupation meant that a European power could only claim a territory if it actually occupied and controlled it (setting up administration and development), and notified other powers of its claim. Because a power needed a legal right to occupy an area, agents rushed to sign treaties and concessions with local chiefs as proof of a legitimate claim, and to keep rivals out. Chiefs were often deceived, and these treaties were later used to justify full occupation, for example the Rudd Concession in Zimbabwe.",
+   "rubric": [
+    {
+     "description": "Defines effective occupation as actual control/administration of the claimed area",
+     "marks": 1
+    },
+    {
+     "description": "Mentions notifying other powers / recognised claims",
+     "marks": 1
+    },
+    {
+     "description": "Explains treaties were needed as legal proof of the right to occupy",
+     "marks": 1
+    },
+    {
+     "description": "Gives a consequence or example (e.g. chiefs deceived, Rudd Concession)",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Identify three methods Europeans used to take control of African chiefdoms in Southern Africa, giving an example of each.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Methods of colonisation",
+   "source_pages": [
+    34
+   ],
+   "reference_answer": "Any three with examples: warfare/conquest - Anglo-Ndebele War 1893, Anglo-Zulu War 1879; treaty-making - Moffat Treaty and Rudd Concession of 1888; bribery - Lotshe bribed to persuade Lobengula to sign the Rudd Concession; trickery/false verbal promises - verbal terms of the Rudd Concession never honoured; buying concessions - Lippert Concession sold to Rhodes in 1891; use of chartered companies - BSAC; offering protection - Sotho, Tswana and Swazi; divide and rule; use of missionaries such as Helm and Moffat; gifts to rulers.",
+   "rubric": [
+    {
+     "description": "First method identified",
+     "marks": 1
+    },
+    {
+     "description": "Valid example for first method",
+     "marks": 1
+    },
+    {
+     "description": "Second method identified",
+     "marks": 1
+    },
+    {
+     "description": "Valid example for second method",
+     "marks": 1
+    },
+    {
+     "description": "Third method identified",
+     "marks": 1
+    },
+    {
+     "description": "Valid example for third method",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain how the Grobler Treaty of 1887 indirectly helped Cecil Rhodes to gain control of Zimbabwe.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Treaties with Lobengula",
+   "source_pages": [
+    36,
+    38,
+    39
+   ],
+   "reference_answer": "The Grobler Treaty, made between Lobengula and the Transvaal Boers (sent by Paul Kruger), threatened British interests by giving the Boers influence in the Ndebele state. Alarmed, Rhodes quickly sent John Smith Moffat, who in February 1888 obtained the Moffat Treaty, which cancelled the Grobler Treaty and bound Lobengula not to make agreements with other powers without British consent. With rivals excluded, Rhodes's agents then obtained the Rudd Concession (October 1888), which was used to obtain the Royal Charter and occupy the country. So the Grobler Treaty sparked a chain that ended in British occupation.",
+   "rubric": [
+    {
+     "description": "Grobler Treaty gave the Boers influence, alarming the British/Rhodes",
+     "marks": 1
+    },
+    {
+     "description": "Moffat Treaty signed to cancel it",
+     "marks": 1
+    },
+    {
+     "description": "Moffat Treaty excluded other powers (no agreements without British consent)",
+     "marks": 1
+    },
+    {
+     "description": "Led to the Rudd Concession/charter/occupation",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "In which year was the Rudd Concession signed?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Treaties with Lobengula",
+   "source_pages": [
+    39
+   ],
+   "reference_answer": "B — the Rudd Concession was signed in October 1888.",
+   "options": {
+    "A": "1870",
+    "B": "1888",
+    "C": "1893",
+    "D": "1896"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "(a) State two written terms of the Rudd Concession. (2 marks)\n(b) State two verbal promises made to Lobengula during the negotiations. (2 marks)\n(c) Explain why relying on verbal promises disadvantaged Lobengula. (2 marks)",
+   "question_type": "structured",
+   "difficulty": "medium",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Rudd Concession",
+   "source_pages": [
+    39,
+    40
+   ],
+   "reference_answer": "(a) Any two: the concessionaires (Rudd, Maguire and Thompson, acting for Rhodes; rights later passed to the BSAC) received exclusive rights to minerals in the kingdom; they could do all things necessary to win the minerals; Lobengula would receive 100 pounds a month; 1000 rifles and 100 000 rounds of ammunition; a gunboat on the Zambezi or 500 pounds. (b) Any two: no more than 10 white men would come to dig; they would dig only one hole/not mine near towns; they would obey Lobengula's laws; they would fight in defence of the Ndebele state; whites would not stay permanently. (c) The verbal promises were not written in the signed document, so they had no legal force; Lobengula, who could not read the English text, could not enforce them, and the BSAC ignored them (e.g. the Pioneer Column of hundreds arrived instead of 10 men).",
+   "rubric": [
+    {
+     "description": "(a) First written term",
+     "marks": 1
+    },
+    {
+     "description": "(a) Second written term",
+     "marks": 1
+    },
+    {
+     "description": "(b) First verbal promise",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second verbal promise",
+     "marks": 1
+    },
+    {
+     "description": "(c) Verbal promises were not in the written/legal document",
+     "marks": 1
+    },
+    {
+     "description": "(c) So they could not be enforced/were ignored, with example",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes say the BSAC was granted the mineral rights; in fact the concession was granted to Rudd, Maguire and Thompson in 1888, and the BSAC was formed in 1889. The answer accepts either framing."
+  },
+  {
+   "question_text": "In a class debate one learner argues that Lobengula was cheated into signing the Rudd Concession, while another argues that he signed it for his own reasons. Assess the evidence for both views and give your own conclusion.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 10,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Rudd Concession",
+   "source_pages": [
+    41
+   ],
+   "reference_answer": "Evidence he was cheated: Lobengula could not read and did not understand the legal language; interpreters and missionaries (Helm, Moffat) misrepresented the document; bribery of indunas such as Lotshe; verbal promises (only 10 men, one hole) were left out of the written text; the promised goods (e.g. gunboat) were never delivered; the Queen's name was used to gain trust; the copy sent to Britain differed from Lobengula's; the Rudd team rode off quickly after signing; Lobengula later sent Babejane and Umshete to London and executed Lotshe, showing he felt deceived. Evidence he acted for his own reasons: he wanted the money (100 pounds a month) and rifles; he hoped for British protection against other concession seekers and enemies; he liked luxury goods; he may have changed his mind later under influence from Germans, Boers and Portuguese, or claimed he was cheated only after his diplomacy failed. Conclusion: a balanced judgement, e.g. he had genuine motives but was largely deceived because the written terms differed from what he was told.",
+   "rubric": [
+    {
+     "description": "Illiteracy/legal language not understood",
+     "marks": 1
+    },
+    {
+     "description": "Misinterpretation by missionaries/interpreters",
+     "marks": 1
+    },
+    {
+     "description": "Bribery of indunas (e.g. Lotshe)",
+     "marks": 1
+    },
+    {
+     "description": "Verbal promises omitted from written text",
+     "marks": 1
+    },
+    {
+     "description": "Promised items never delivered / different copy sent to the Queen",
+     "marks": 1
+    },
+    {
+     "description": "His later reactions (envoys to London, execution of Lotshe) as evidence",
+     "marks": 1
+    },
+    {
+     "description": "Wanted money and rifles",
+     "marks": 1
+    },
+    {
+     "description": "Hoped for British protection",
+     "marks": 1
+    },
+    {
+     "description": "Changed mind under influence of other powers / claimed cheating after diplomacy failed",
+     "marks": 1
+    },
+    {
+     "description": "Reaches a clear, justified conclusion",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "The first fort built by the Pioneer Column in 1890 was:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Pioneer Column",
+   "source_pages": [
+    44
+   ],
+   "reference_answer": "D — Fort Tuli was built at the Shashe River, followed by Fort Victoria, Fort Charter and Fort Salisbury.",
+   "options": {
+    "A": "Fort Victoria",
+    "B": "Fort Charter",
+    "C": "Fort Salisbury",
+    "D": "Fort Tuli"
+   },
+   "correct_option": "D",
+   "rubric": []
+  },
+  {
+   "question_text": "In which month and year did the Pioneer Column reach the site where it built Fort Salisbury and raised the Union Jack?",
+   "question_type": "short_answer",
+   "difficulty": "hard",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Pioneer Column",
+   "source_pages": [
+    45
+   ],
+   "reference_answer": "September 1890 (the column arrived on 12 September 1890 and the flag was formally raised on 13 September 1890).",
+   "rubric": [
+    {
+     "description": "September",
+     "marks": 1
+    },
+    {
+     "description": "1890",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes give the date as 21 September 1890; standard histories give 12 September 1890 (flag raised 13 September), which is now commemorated as the date of occupation. The question asks only for month and year."
+  },
+  {
+   "question_text": "(a) Describe the Victoria Incident of 1893. (3 marks)\n(b) State two other causes of the Anglo-Ndebele War. (2 marks)",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Anglo-Ndebele War 1893-4",
+   "source_pages": [
+    48,
+    49
+   ],
+   "reference_answer": "(a) Shona people under headman Gomara cut about 500 yards of the settlers' telegraph wire near Fort Victoria. They were fined in cattle, but paid with cattle that actually belonged to Lobengula (Chief Bere had also stolen Lobengula's cattle). Lobengula sent an impi to punish them; the Ndebele raid near Fort Victoria disrupted the settlers' farms and workers, and Jameson (with Captain Lendy) confronted and killed some of the Ndebele, which gave the settlers an excuse for war. (b) Any two: dispute over control of the Shona; settler opposition to Ndebele raids that disrupted mining and farming; the disputed/shifting boundary between Matabeleland and Mashonaland; settler belief that the 'second Rand' gold was in Matabeleland; desire to seize Ndebele cattle and land; falling BSAC share prices; need for cheap labour; Rhodes's Cape-to-Cairo plans and a railway through Matabeleland; killing of Lobengula's peace envoys.",
+   "rubric": [
+    {
+     "description": "(a) Telegraph wire cut by Gomara's people",
+     "marks": 1
+    },
+    {
+     "description": "(a) Fine paid with Lobengula's cattle, so Lobengula sent an impi to punish",
+     "marks": 1
+    },
+    {
+     "description": "(a) Ndebele raid near Fort Victoria / clash with settlers gave excuse for war",
+     "marks": 1
+    },
+    {
+     "description": "(b) First other valid cause",
+     "marks": 1
+    },
+    {
+     "description": "(b) Second other valid cause",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes also list the Jameson Raid as a cause of the 1893 war; this is incorrect because the Jameson Raid took place in 1895-96, after the war. It is not accepted as a cause here."
+  },
+  {
+   "question_text": "Explain why Allan Wilson's patrol was wiped out near the Shangani River in December 1893.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Anglo-Ndebele War 1893-4",
+   "source_pages": [
+    50
+   ],
+   "reference_answer": "Any four: Lobengula's message of surrender and bag of gold were taken by troopers who never passed them on, so the pursuit continued; Wilson crossed the river and caught up with Lobengula's party, but Forbes did not send proper reinforcements - only Borrow with about 20 men, without clear orders; the Shangani River flooded, cutting Wilson's group off from Forbes's main force; Lobengula's warriors defended themselves well and outnumbered the patrol; as a result Wilson, Borrow and almost all their men were killed (only a few escaped).",
+   "rubric": [
+    {
+     "description": "Surrender message and gold not delivered, so pursuit continued",
+     "marks": 1
+    },
+    {
+     "description": "Forbes failed to reinforce properly (only Borrow with ~20 men)",
+     "marks": 1
+    },
+    {
+     "description": "Flooded river cut the patrol off",
+     "marks": 1
+    },
+    {
+     "description": "Ndebele outnumbered/fought well",
+     "marks": 1
+    },
+    {
+     "description": "Patrol isolated on the far side of the river",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain why the Ndebele were defeated in the Anglo-Ndebele War of 1893-94.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Anglo-Ndebele War 1893-4",
+   "source_pages": [
+    50,
+    51
+   ],
+   "reference_answer": "Strengths of the settlers: superior weapons, especially Maxim guns and seven-pounders; better transport (horses and wagons); use of laagers that were hard to break; support from Shona, Tswana (Khama) and Cape auxiliaries; supplies and imperial troops from South Africa via the Mafeking railway; better organisation, strategy and determination. Weaknesses of the Ndebele: inferior weapons; use of open conventional (massed) attacks rather than guerrilla tactics; many warriors were away raiding across the Zambezi or ill with smallpox and did not fight; disunity and lack of cooperation with the Shona; poor communication; demoralisation after Lobengula fled; betrayal (Nyenyezi guided company forces).",
+   "rubric": [
+    {
+     "description": "Maxim guns/superior weapons",
+     "marks": 1
+    },
+    {
+     "description": "Better transport (horses, wagons)",
+     "marks": 1
+    },
+    {
+     "description": "Laagers",
+     "marks": 1
+    },
+    {
+     "description": "African auxiliaries (Shona, Khama's Tswana)",
+     "marks": 1
+    },
+    {
+     "description": "Supplies/reinforcements from South Africa",
+     "marks": 1
+    },
+    {
+     "description": "Better organisation/strategy",
+     "marks": 1
+    },
+    {
+     "description": "Ndebele used conventional massed attacks",
+     "marks": 1
+    },
+    {
+     "description": "Many warriors absent (raiding/smallpox)",
+     "marks": 1
+    },
+    {
+     "description": "Disunity/no alliance with the Shona",
+     "marks": 1
+    },
+    {
+     "description": "Demoralisation after Lobengula's flight",
+     "marks": 1
+    },
+    {
+     "description": "Betrayal (e.g. Nyenyezi)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain four grievances that led both the Ndebele and the Shona to rise against settler rule in 1896.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "First Chimurenga/Umvukela 1896-7",
+   "source_pages": [
+    51,
+    52
+   ],
+   "reference_answer": "Any four: loss of land to settlers; loss of cattle; forced labour on settler farms and mines; heavy taxes such as hut tax and dog tax; brutal police, especially during tax collection; unfair justice system favouring whites; abuse of African women; loss of independence and of chiefs' powers; natural disasters (rinderpest, drought, locusts) which spirit mediums blamed on the whites; spirit mediums promising victory.",
+   "rubric": [
+    {
+     "description": "Loss of land",
+     "marks": 1
+    },
+    {
+     "description": "Loss of cattle",
+     "marks": 1
+    },
+    {
+     "description": "Forced labour",
+     "marks": 1
+    },
+    {
+     "description": "Taxation",
+     "marks": 1
+    },
+    {
+     "description": "Police brutality / oppressive administration",
+     "marks": 1
+    },
+    {
+     "description": "Unfair justice system",
+     "marks": 1
+    },
+    {
+     "description": "Abuse of women",
+     "marks": 1
+    },
+    {
+     "description": "Loss of independence/chiefs' powers",
+     "marks": 1
+    },
+    {
+     "description": "Natural disasters blamed on whites",
+     "marks": 1
+    },
+    {
+     "description": "Encouragement by spirit mediums",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain four reasons why Rhodes chose to negotiate with the Ndebele in the Matopo Hills in 1896 instead of continuing to fight.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Matopo Indaba",
+   "source_pages": [
+    54
+   ],
+   "reference_answer": "Any four: the Ndebele were brave fighters in strong positions in the Matopos, so fighting would take a long time; the war was costly to the BSAC; mines and farms had stopped working, so the company was losing profits; the British government was unwilling to pay for troops; there were growing calls in the British Parliament to withdraw the BSAC charter; the Ndebele guerrilla tactics were hard to defeat; the settlers were losing men and materials.",
+   "rubric": [
+    {
+     "description": "Long/difficult war in the Matopos",
+     "marks": 1
+    },
+    {
+     "description": "High cost to the BSAC",
+     "marks": 1
+    },
+    {
+     "description": "Mines and farms idle, losing profits",
+     "marks": 1
+    },
+    {
+     "description": "British government unwilling to pay for troops",
+     "marks": 1
+    },
+    {
+     "description": "Threat to withdraw the charter",
+     "marks": 1
+    },
+    {
+     "description": "Guerrilla tactics hard to defeat",
+     "marks": 1
+    },
+    {
+     "description": "Losses of men and materials",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain why Shona resistance in 1896-97 lasted longer than the Ndebele resistance.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 5,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "First Chimurenga/Umvukela 1896-7",
+   "source_pages": [
+    56,
+    57
+   ],
+   "reference_answer": "Any five: the Shona fought as separate chiefdoms in small groups, so each had to be defeated separately; they used guerrilla tactics (night attacks, hit-and-run, surprise, disguise as hunters); they used fortified hills and caves (e.g. Makoni, Mangwende) where they stored food; they knew the terrain well and there were many hills for cover; spirit mediums (Nehanda, Kaguvi) coordinated and encouraged chiefs to keep fighting; they had guns from Portuguese trade; the whole community including women took part; the whites were few at first (many away after the Jameson Raid), short of money, overstretched by the Matabeleland war, slow to mobilise and had underestimated the Shona.",
+   "rubric": [
+    {
+     "description": "Fought in separate small groups",
+     "marks": 1
+    },
+    {
+     "description": "Guerrilla tactics",
+     "marks": 1
+    },
+    {
+     "description": "Fortified hills/caves with stored food",
+     "marks": 1
+    },
+    {
+     "description": "Knowledge of terrain",
+     "marks": 1
+    },
+    {
+     "description": "Coordination by spirit mediums",
+     "marks": 1
+    },
+    {
+     "description": "Guns from Portuguese trade",
+     "marks": 1
+    },
+    {
+     "description": "Involvement of whole community",
+     "marks": 1
+    },
+    {
+     "description": "Whites few/financially stretched/underestimated the Shona",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Name the two most prominent Shona spirit mediums of the First Chimurenga and state the year in which they were executed.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "First Chimurenga/Umvukela 1896-7",
+   "source_pages": [
+    54,
+    55
+   ],
+   "reference_answer": "Mbuya Nehanda (Charwe) and Sekuru Kaguvi (Gumboreshumba); both were executed in 1898 (April 1898).",
+   "rubric": [
+    {
+     "description": "Nehanda",
+     "marks": 1
+    },
+    {
+     "description": "Kaguvi",
+     "marks": 1
+    },
+    {
+     "description": "1898",
+     "marks": 1
+    }
+   ],
+   "uncertain": true,
+   "uncertainty_reason": "The notes state that Nehanda was captured and executed in April 1897; historical records show Nehanda and Kaguvi were tried and hanged in April 1898 (Kaguvi was captured in October 1897)."
+  },
+  {
+   "question_text": "During the liberation struggle it was said that 'the guerrillas are the fish and the people are the sea.' Explain what this meant and give three examples of how ordinary people supported the guerrillas.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Second Chimurenga/Umvukela",
+   "source_pages": [
+    59,
+    60
+   ],
+   "reference_answer": "Meaning: just as fish cannot survive without water, guerrillas could not survive without the support of the masses. Examples (any three): gathering and passing information on the movement of Rhodesian soldiers; identifying sell-outs; hiding guerrillas; cooking and carrying food (chimbwidos); carrying ammunition, medicine and supplies; acting as spies (mujibhas); singing songs to motivate fighters; providing recruits for training in Mozambique, Zambia and elsewhere; businesspeople supplying clothes, shoes, medicine and transport.",
+   "rubric": [
+    {
+     "description": "Explains the metaphor (guerrillas depend on the people for survival)",
+     "marks": 1
+    },
+    {
+     "description": "First valid example of support",
+     "marks": 1
+    },
+    {
+     "description": "Second valid example",
+     "marks": 1
+    },
+    {
+     "description": "Third valid example",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Who were the mujibhas and the chimbwidos during Zimbabwe's liberation struggle?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Second Chimurenga/Umvukela",
+   "source_pages": [
+    59
+   ],
+   "reference_answer": "Mujibhas were young male collaborators/helpers of the guerrillas (e.g. scouts and spies); chimbwidos were young female collaborators who, among other things, cooked and carried food for the guerrillas.",
+   "rubric": [
+    {
+     "description": "Mujibhas: male war collaborators",
+     "marks": 1
+    },
+    {
+     "description": "Chimbwidos: female war collaborators",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State three grievances that caused Africans to take up arms in the Second Chimurenga/Umvukela.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Second Chimurenga/Umvukela",
+   "source_pages": [
+    59
+   ],
+   "reference_answer": "Any three: loss of land; lack of freedom/independence and political rights; taxation; forced labour; poor education for Africans; poor accommodation; racial segregation/discrimination.",
+   "rubric": [
+    {
+     "description": "Loss of land",
+     "marks": 1
+    },
+    {
+     "description": "Lack of freedom/independence",
+     "marks": 1
+    },
+    {
+     "description": "Taxation",
+     "marks": 1
+    },
+    {
+     "description": "Forced labour",
+     "marks": 1
+    },
+    {
+     "description": "Poor education",
+     "marks": 1
+    },
+    {
+     "description": "Poor accommodation",
+     "marks": 1
+    },
+    {
+     "description": "Racial segregation",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Two villagers in a rural area are in a dispute over a field boundary. Explain the part that the village head, the headman and the chief could each play in dealing with this kind of problem.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National history, sovereignty and governance",
+   "subtopic": "Indigenous political structures",
+   "source_pages": [
+    60,
+    61
+   ],
+   "reference_answer": "Village head: keeps an up-to-date register of villagers and their settlements, leads the village in customary matters and presides over the village assembly where the matter may first be raised; carries out orders of the chief and headman. Headman: presides over the ward assembly and mediates in local disputes; reports crimes and misconduct to the police; recommends appointments of village heads. Chief: the senior traditional authority who resolves land disputes, prevents unauthorised settlement and use of land, supervises headmen and village heads and upholds cultural values. The matter moves up the hierarchy if unresolved.",
+   "rubric": [
+    {
+     "description": "Correct role of village head (register/village assembly/first level)",
+     "marks": 1
+    },
+    {
+     "description": "Correct role of headman (ward assembly/mediation)",
+     "marks": 1
+    },
+    {
+     "description": "Correct role of chief (resolves land disputes/controls land use)",
+     "marks": 1
+    },
+    {
+     "description": "Shows the hierarchy - unresolved matters move upward",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "On the national flag of Zimbabwe, the red stripes represent:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "National flag",
+   "source_pages": [
+    61,
+    62
+   ],
+   "reference_answer": "C — red stands for the blood shed in the liberation struggle; yellow is mineral wealth, green is vegetation/land and white is peace.",
+   "options": {
+    "A": "Mineral wealth",
+    "B": "Agriculture and land",
+    "C": "Blood shed during the liberation struggle",
+    "D": "Peace"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain what each of the following features of Zimbabwe's coat of arms represents: (i) the two kudus, (ii) the hoe and the rifle, (iii) the image of Great Zimbabwe.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "Coat of arms",
+   "source_pages": [
+    62
+   ],
+   "reference_answer": "(i) The kudus represent unity of the country's different ethnic groups. (ii) The hoe and rifle represent the transition from war to peace and the defence of democracy (the hoe stands for peace/agriculture and the rifle for defending freedom). (iii) Great Zimbabwe represents the historical heritage of the nation.",
+   "rubric": [
+    {
+     "description": "(i) Unity of ethnic groups",
+     "marks": 1
+    },
+    {
+     "description": "(ii) Transition from war to peace/defence of democracy",
+     "marks": 1
+    },
+    {
+     "description": "(iii) Historical heritage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State the meaning of the name 'Zimbabwe' as derived from Shona, and name the three main parts of the Great Zimbabwe monument.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "Great Zimbabwe",
+   "source_pages": [
+    62,
+    63
+   ],
+   "reference_answer": "The name comes from 'dzimba dzemabwe', meaning houses of stone. The three parts are the Hill Ruins (Hill Complex), the Great Enclosure and the Valley Ruins.",
+   "rubric": [
+    {
+     "description": "Houses of stone (dzimba dzemabwe)",
+     "marks": 1
+    },
+    {
+     "description": "Hill Ruins/Hill Complex",
+     "marks": 1
+    },
+    {
+     "description": "Great Enclosure",
+     "marks": 1
+    },
+    {
+     "description": "Valley Ruins",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Explain three ways in which the Victoria Falls benefits local people and the national economy.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "Victoria Falls",
+   "source_pages": [
+    63
+   ],
+   "reference_answer": "Any three: tourists pay fees to view the falls and gorge, earning revenue; hotels and lodges create jobs for local people; sculptors, weavers and other craft sellers earn income from tourists; related businesses such as the crocodile farm, helicopter flights and boat cruises create more jobs and income; it is part of national heritage and history; it brings Zimbabwe and Zambia together as a shared resource.",
+   "rubric": [
+    {
+     "description": "Tourist fees/revenue",
+     "marks": 1
+    },
+    {
+     "description": "Hotel jobs",
+     "marks": 1
+    },
+    {
+     "description": "Income for craft sellers",
+     "marks": 1
+    },
+    {
+     "description": "Related tourist businesses (cruises, flights, crocodile farm)",
+     "marks": 1
+    },
+    {
+     "description": "Heritage/history",
+     "marks": 1
+    },
+    {
+     "description": "Cooperation with Zambia",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Explain the significance of the National Heroes Acre in Harare, including the purpose of the Tomb of the Unknown Soldier.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "National shrines",
+   "source_pages": [
+    63,
+    64
+   ],
+   "reference_answer": "It honours those who fought for and brought independence and freedom; it represents the struggle against colonial rule; it is a historical legacy for future generations; it represents the thousands of men and women who died in the struggle. The Tomb of the Unknown Soldier represents all the fighters and cadres who died in the war and whose names or graves are unknown.",
+   "rubric": [
+    {
+     "description": "Honours those who fought for independence",
+     "marks": 1
+    },
+    {
+     "description": "Represents the struggle against colonial rule",
+     "marks": 1
+    },
+    {
+     "description": "Historical legacy for future generations",
+     "marks": 1
+    },
+    {
+     "description": "Tomb of the Unknown Soldier represents fallen fighters whose names/graves are unknown",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Classify each of the following natural resources as renewable or non-renewable: (i) forests, (ii) gold, (iii) fish, (iv) oil.",
+   "question_type": "structured",
+   "difficulty": "easy",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "Natural resources",
+   "source_pages": [
+    65
+   ],
+   "reference_answer": "(i) Forests - renewable; (ii) gold - non-renewable; (iii) fish - renewable; (iv) oil - non-renewable.",
+   "rubric": [
+    {
+     "description": "Forests - renewable",
+     "marks": 1
+    },
+    {
+     "description": "Gold - non-renewable",
+     "marks": 1
+    },
+    {
+     "description": "Fish - renewable",
+     "marks": 1
+    },
+    {
+     "description": "Oil - non-renewable",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Minerals are Zimbabwe's largest earner of foreign currency. Explain how smuggling and corruption reduce the benefits the country gets from its natural resources.",
+   "question_type": "explanation",
+   "difficulty": "hard",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "National symbols, monuments, shrines and natural resources",
+   "subtopic": "Natural resources",
+   "source_pages": [
+    66,
+    67
+   ],
+   "reference_answer": "Smuggling: minerals such as gold and diamonds are taken out of the country illegally, so the state loses foreign currency, taxes and royalties, and the resources are exploited without benefiting citizens. Corruption: officials take bribes or allow undervaluation of minerals, so resources are sold below their worth and revenue is diverted to individuals; money that should fund development, jobs and poverty reduction is lost. Both also encourage over-exploitation, leading to scarcity.",
+   "rubric": [
+    {
+     "description": "Smuggling causes loss of foreign currency/taxes",
+     "marks": 1
+    },
+    {
+     "description": "Smuggled resources benefit outsiders, not citizens",
+     "marks": 1
+    },
+    {
+     "description": "Corruption/undervaluation means resources sold below worth or revenue diverted",
+     "marks": 1
+    },
+    {
+     "description": "Links losses to reduced development/jobs or over-exploitation",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Which arm of the Government of Zimbabwe is mainly responsible for interpreting the law and checking that the Executive does not violate the Constitution?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Arms of government",
+   "source_pages": [
+    68,
+    72
+   ],
+   "reference_answer": "C — the Judiciary (the courts headed by the Chief Justice) interprets the law.",
+   "options": {
+    "A": "The Legislature",
+    "B": "The Executive",
+    "C": "The Judiciary",
+    "D": "The Cabinet"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Zimbabwe has ten provinces. Name the two that have metropolitan status.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Tiers of government",
+   "source_pages": [
+    68
+   ],
+   "reference_answer": "Harare Metropolitan Province and Bulawayo Metropolitan Province.",
+   "rubric": [
+    {
+     "description": "Harare",
+     "marks": 1
+    },
+    {
+     "description": "Bulawayo",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Arrange the following stages in the making of Zimbabwe's 2013 Constitution in the correct order: referendum; outreach consultations with the public; Presidential assent; drafting of the constitution.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Constitution-making process",
+   "source_pages": [
+    69
+   ],
+   "reference_answer": "Outreach consultations -> drafting -> referendum -> Presidential assent. (In full: select committee appointed, first all-stakeholders conference, outreach, data uploading, thematic committees, drafting, second all-stakeholders conference, parliamentary debate, referendum, Presidential assent.)",
+   "rubric": [
+    {
+     "description": "Outreach consultations first",
+     "marks": 1
+    },
+    {
+     "description": "Drafting second",
+     "marks": 1
+    },
+    {
+     "description": "Referendum third",
+     "marks": 1
+    },
+    {
+     "description": "Presidential assent last",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Give three differences between an autocracy and a democracy.",
+   "question_type": "structured",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Systems of governance",
+   "source_pages": [
+    70,
+    71
+   ],
+   "reference_answer": "Any three contrasts: power - in an autocracy one person or a small group holds absolute power, while in a democracy power belongs to the people, exercised directly or through elected representatives; leaders - autocrats are not chosen by free elections, while democratic leaders are chosen in free, fair and regular elections; opposition - opposition is harshly suppressed in an autocracy but allowed in a democracy; freedoms - autocracies allow little or no freedom of speech, movement, assembly or information, while democracies protect individual rights; judiciary/rule of law - no independent judiciary in an autocracy, rule of law and independent courts in a democracy; decisions - made by a small group versus majority rule.",
+   "rubric": [
+    {
+     "description": "First difference: autocracy feature",
+     "marks": 1
+    },
+    {
+     "description": "First difference: contrasting democracy feature",
+     "marks": 1
+    },
+    {
+     "description": "Second difference: autocracy feature",
+     "marks": 1
+    },
+    {
+     "description": "Second difference: democracy feature",
+     "marks": 1
+    },
+    {
+     "description": "Third difference: autocracy feature",
+     "marks": 1
+    },
+    {
+     "description": "Third difference: democracy feature",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "According to the Constitution of Zimbabwe, what is the minimum age for a person to be elected President?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "The Executive",
+   "source_pages": [
+    71
+   ],
+   "reference_answer": "C — a presidential candidate must be a Zimbabwean citizen aged at least 40 years.",
+   "options": {
+    "A": "18 years",
+    "B": "35 years",
+    "C": "40 years",
+    "D": "45 years"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain why an independent electoral commission is important in a democracy, referring to two functions of the Zimbabwe Electoral Commission (ZEC).",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Elections",
+   "source_pages": [
+    76
+   ],
+   "reference_answer": "An independent commission ensures elections are run fairly by a body not controlled by any party, so results are trusted and conflict is reduced. Functions (any two, linked to fairness): voter education - citizens understand how and why to vote; registration of voters/keeping the voters' roll - only eligible people vote and voters can check their details; delimitation of constituency boundaries - fair representation; conflict management; running polling and announcing results.",
+   "rubric": [
+    {
+     "description": "Explains independence ensures fairness/trust/no party control",
+     "marks": 1
+    },
+    {
+     "description": "First ZEC function named",
+     "marks": 1
+    },
+    {
+     "description": "Second ZEC function named",
+     "marks": 1
+    },
+    {
+     "description": "Links at least one function to fair or credible elections",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "In a Zimbabwean presidential election, what happens if no candidate obtains more than half of the valid votes cast?",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Elections",
+   "source_pages": [
+    77
+   ],
+   "reference_answer": "C — a second (run-off) election is held between the leading candidates when no one gets more than half of the votes. (The notes say '51%', but the constitutional requirement is more than half, i.e. 50% plus one vote.)",
+   "options": {
+    "A": "The candidate with the most votes is declared winner",
+    "B": "Parliament chooses the President",
+    "C": "A run-off election is held",
+    "D": "The sitting President remains in office for another term"
+   },
+   "correct_option": "C",
+   "rubric": [],
+   "uncertain": true,
+   "uncertainty_reason": "The notes state the threshold as 51% of votes; the constitutional requirement is an absolute majority (more than half) of valid votes."
+  },
+  {
+   "question_text": "Name three security services established under the Constitution of Zimbabwe.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Security services",
+   "source_pages": [
+    77
+   ],
+   "reference_answer": "Any three: the Defence Forces (Zimbabwe National Army and Air Force of Zimbabwe); the Police Service (Zimbabwe Republic Police); the Intelligence Services (state security); the Prisons and Correctional Service.",
+   "rubric": [
+    {
+     "description": "Defence Forces (Army/Air Force)",
+     "marks": 1
+    },
+    {
+     "description": "Zimbabwe Republic Police",
+     "marks": 1
+    },
+    {
+     "description": "Intelligence Services",
+     "marks": 1
+    },
+    {
+     "description": "Prisons and Correctional Service",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "According to the marriage rights in the Constitution of Zimbabwe, (a) from what age may a person found a family, and (b) can someone be forced into marriage?",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Declaration of Rights",
+   "source_pages": [
+    74
+   ],
+   "reference_answer": "(a) 18 years. (b) No - no person may be compelled to enter into marriage against their will.",
+   "rubric": [
+    {
+     "description": "(a) 18 years",
+     "marks": 1
+    },
+    {
+     "description": "(b) No one may be forced into marriage",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "During colonial rule, Africans in Harare could not live in suburbs such as Mount Pleasant and were confined to areas such as Mbare. State three ways in which housing was made more available after independence.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "The Constitution of Zimbabwe",
+   "subtopic": "Social services after independence",
+   "source_pages": [
+    75
+   ],
+   "reference_answer": "Any three: government provided accommodation for its workers in towns; large numbers of housing units were built in urban areas in the 1980s; people were encouraged to form housing co-operatives to obtain stands and houses; foreign donors, private companies and international organisations (World Bank, UN, USAID, Commonwealth) provided funds; building societies such as CABS and Beverley built houses; loans and mortgages were made available to buy stands and houses.",
+   "rubric": [
+    {
+     "description": "Government accommodation for workers",
+     "marks": 1
+    },
+    {
+     "description": "Mass building of urban housing units",
+     "marks": 1
+    },
+    {
+     "description": "Housing co-operatives",
+     "marks": 1
+    },
+    {
+     "description": "Donors/international organisations",
+     "marks": 1
+    },
+    {
+     "description": "Building societies",
+     "marks": 1
+    },
+    {
+     "description": "Loans and mortgages",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "State two responsibilities that elderly people have towards their families and communities.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 2,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Rights and responsibilities",
+   "subtopic": "Rights of the elderly",
+   "source_pages": [
+    78,
+    82
+   ],
+   "reference_answer": "Any two: share their life experiences, victories, hopes and failures with the young; pass on society's norms and values to the next generation; fulfil social roles according to their abilities (e.g. paying for basic services they use); look after their own health as far as they are able.",
+   "rubric": [
+    {
+     "description": "Share life experiences",
+     "marks": 1
+    },
+    {
+     "description": "Pass on norms and values",
+     "marks": 1
+    },
+    {
+     "description": "Fulfil social roles according to ability",
+     "marks": 1
+    },
+    {
+     "description": "Look after their own health",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Tatenda, aged 19, lost a leg in an accident and wants to learn a trade. Name one government centre where he could train, state two courses he could take there, and give one other way the government supports people with disabilities.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Rights and responsibilities",
+   "subtopic": "Rights of people with disabilities",
+   "source_pages": [
+    79
+   ],
+   "reference_answer": "Centre (any one): Ruwa National Rehabilitation Centre; Beatrice National Rehabilitation Centre; Lowden Lodge in Mutare. Courses (any two): carpentry, motor mechanics, clothing and textile technology, leatherwork, domestic appliances, electrical work, welding, storekeeping, bookkeeping, horticulture, information technology. Other support (any one): grants to special-needs institutions and registered organisations (per-capita and administration grants); Disabled Persons Fund paying school, training and medical fees and assistive devices; assisting special-needs schools; recognising sign language as an official language; a disability department.",
+   "rubric": [
+    {
+     "description": "Correct centre named",
+     "marks": 1
+    },
+    {
+     "description": "First suitable course",
+     "marks": 1
+    },
+    {
+     "description": "Second suitable course",
+     "marks": 1
+    },
+    {
+     "description": "Another valid form of government support",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Name two groups of people recognised as veterans of the liberation struggle and state two ways the War Veterans Fund supports them.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Rights and responsibilities",
+   "subtopic": "Rights of war veterans",
+   "source_pages": [
+    80
+   ],
+   "reference_answer": "Groups (any two): those who fought in the liberation struggle; those who assisted the fighters (war collaborators); those imprisoned, detained or restricted for political reasons (ex-detainees and restrictees). Fund (any two): grants to veterans and dependants without means of subsistence; grants for physical, mental or social rehabilitation; grants for academic, technical and vocational training; funeral grants; loans for income-generating projects.",
+   "rubric": [
+    {
+     "description": "First group",
+     "marks": 1
+    },
+    {
+     "description": "Second group",
+     "marks": 1
+    },
+    {
+     "description": "First Fund benefit",
+     "marks": 1
+    },
+    {
+     "description": "Second Fund benefit",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Chipo argues that since she has a right to education, she does not need to do her homework or arrive at school on time. Explain why her argument is wrong.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Rights and responsibilities",
+   "subtopic": "Rights and responsibilities of children",
+   "source_pages": [
+    81
+   ],
+   "reference_answer": "A right is an entitlement (here, to education), while a responsibility is a duty one is expected to perform. Rights come with responsibilities: to benefit from her right to education Chipo must attend lessons, be punctual, do homework and complete exercises, and obey school rules. Neglecting these duties undermines her own learning and the rights of others in class.",
+   "rubric": [
+    {
+     "description": "Defines a right as an entitlement",
+     "marks": 1
+    },
+    {
+     "description": "Defines a responsibility as a duty/obligation",
+     "marks": 1
+    },
+    {
+     "description": "States that rights come with responsibilities",
+     "marks": 1
+    },
+    {
+     "description": "Gives relevant learner responsibilities (homework, punctuality, attending lessons, obeying rules)",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "Mrs Dube uses her savings to buy sewing machines and fabric for a new clothing business. Which factor of production do the savings represent?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Production and distribution of goods and services",
+   "subtopic": "Factors of production",
+   "source_pages": [
+    83
+   ],
+   "reference_answer": "C — capital is money or funds used to start or operate a business, including buying machinery and equipment.",
+   "options": {
+    "A": "Land",
+    "B": "Labour",
+    "C": "Capital",
+    "D": "Entrepreneurship"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Classify each of the following as a primary, secondary or tertiary industry: (i) fishing on Lake Kariba, (ii) a brewery producing beverages, (iii) an insurance company.",
+   "question_type": "short_answer",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Production and distribution of goods and services",
+   "subtopic": "Types of industry",
+   "source_pages": [
+    84
+   ],
+   "reference_answer": "(i) Primary (extraction of raw materials); (ii) secondary (processing into finished products); (iii) tertiary/service industry.",
+   "rubric": [
+    {
+     "description": "Fishing - primary",
+     "marks": 1
+    },
+    {
+     "description": "Brewery - secondary",
+     "marks": 1
+    },
+    {
+     "description": "Insurance - tertiary",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A vendor sells vegetables at a busy market without a licence or written contract. Explain two benefits and two challenges of this kind of informal-sector work.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Production and distribution of goods and services",
+   "subtopic": "Informal sector",
+   "source_pages": [
+    85,
+    86
+   ],
+   "reference_answer": "Benefits (any two): generates income for low-income families; provides self-employment/keeps people occupied; creates employment opportunities; supplies goods to communities and supports some firms' businesses. Challenges (any two): no fixed wages - relies on daily earnings; no written agreements or job security; no fixed hours; difficult to save; usually uninsured; congested working environments; lack of capital; poor policy support, corruption and nepotism; no labour associations to protect workers.",
+   "rubric": [
+    {
+     "description": "First benefit",
+     "marks": 1
+    },
+    {
+     "description": "Second benefit",
+     "marks": 1
+    },
+    {
+     "description": "First challenge",
+     "marks": 1
+    },
+    {
+     "description": "Second challenge",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A severe drought destroys most of the country's maize crop. Explain how a national grain reserve helps in this situation, and state one challenge in maintaining such reserves.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Production and distribution of goods and services",
+   "subtopic": "National strategic reserves",
+   "source_pages": [
+    85,
+    86
+   ],
+   "reference_answer": "A strategic reserve is food (grain) stored for times of need; it closes the gap created by shortage of normal supplies, so stored grain can be released to reduce starvation and to calm competition/conflict over scarce food. Challenges (any one): shortage of money; poor climatic conditions to replenish stocks; poor infrastructure (storage, transport); corruption.",
+   "rubric": [
+    {
+     "description": "Reserve is grain stored for times of shortage",
+     "marks": 1
+    },
+    {
+     "description": "Released to reduce starvation / close supply gap",
+     "marks": 1
+    },
+    {
+     "description": "Valid challenge",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Suggest a traditional method suitable for preserving each of the following: (i) mufushwa (leafy vegetables), (ii) mazhanje fruit, (iii) fresh meat.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Production and distribution of goods and services",
+   "subtopic": "Indigenous food preservation",
+   "source_pages": [
+    86
+   ],
+   "reference_answer": "(i) Drying (sun-drying, sometimes after boiling/salting); (ii) burying; (iii) salting, smoking or drying (any one).",
+   "rubric": [
+    {
+     "description": "Mufushwa - drying",
+     "marks": 1
+    },
+    {
+     "description": "Mazhanje - burying",
+     "marks": 1
+    },
+    {
+     "description": "Meat - salting/smoking/drying",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "Uncontrolled gold panning along a river has left the banks bare and pitted. Explain two effects this land degradation could have and suggest two ways of preventing further damage.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Land degradation",
+   "source_pages": [
+    87,
+    88
+   ],
+   "reference_answer": "Effects (any two): loss of topsoil and accelerated soil erosion; loss of vegetation and decline in biodiversity; siltation and pollution of the river; reduced ability of soil to support crops and pasture, lowering yields; hazards to people and animals from open pits. Prevention (any two): enforce laws/government policies controlling panning; filling pits and replanting vegetation; contour ridges or other soil-conservation works; planning land use; licensing and regulating miners; educating communities.",
+   "rubric": [
+    {
+     "description": "First effect",
+     "marks": 1
+    },
+    {
+     "description": "Second effect",
+     "marks": 1
+    },
+    {
+     "description": "First prevention measure",
+     "marks": 1
+    },
+    {
+     "description": "Second prevention measure",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "A season with some rain but in which crops wilt and die because soil moisture is too low is best described as:",
+   "question_type": "multiple_choice",
+   "difficulty": "medium",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Drought",
+   "source_pages": [
+    88
+   ],
+   "reference_answer": "C — agricultural drought occurs when there is too little soil moisture for crops, which wilt and die.",
+   "options": {
+    "A": "Meteorological drought",
+    "B": "Hydrological drought",
+    "C": "Agricultural drought",
+    "D": "Socio-economic drought"
+   },
+   "correct_option": "C",
+   "rubric": []
+  },
+  {
+   "question_text": "Residents complain that a nearby quarry, a busy road and loud night-time church gatherings are causing noise pollution. Suggest three ways of reducing it.",
+   "question_type": "explanation",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Pollution",
+   "source_pages": [
+    90,
+    91
+   ],
+   "reference_answer": "Any three: fitting silencers on machines and vehicles; local councils maintaining roads; avoiding loudspeakers and drums at night; laws/by-laws controlling noise (e.g. at night or around airports); limiting operating hours of quarries and industries.",
+   "rubric": [
+    {
+     "description": "Silencers on machines/vehicles",
+     "marks": 1
+    },
+    {
+     "description": "Road maintenance",
+     "marks": 1
+    },
+    {
+     "description": "Avoid loudspeakers/drums at night",
+     "marks": 1
+    },
+    {
+     "description": "Laws or by-laws on noise",
+     "marks": 1
+    },
+    {
+     "description": "Limit operating hours of noisy activities",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A disease that spreads across populations over very large areas such as several continents is called:",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Pandemics",
+   "source_pages": [
+    91
+   ],
+   "reference_answer": "B — a pandemic is an epidemic that spreads across very large areas, such as continents.",
+   "options": {
+    "A": "An endemic",
+    "B": "A pandemic",
+    "C": "A chronic illness",
+    "D": "An allergy"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "Explain how Ebola spreads from person to person and state two measures that can stop its spread.",
+   "question_type": "explanation",
+   "difficulty": "medium",
+   "marks": 4,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Ebola",
+   "source_pages": [
+    91,
+    92
+   ],
+   "reference_answer": "Ebola is caught from infected wildlife (fruit bats, chimpanzees, gorillas) and then spreads between people through direct contact - via broken skin or mucous membranes - with the blood or other body fluids (vomit, stool, urine, sweat, semen, breast milk) of infected people, or with materials contaminated by them. Measures (any two): rapid isolation/quarantine of infected people; protective clothing; safe burial practices; safe injection practices; regular hand washing and good sanitation; thoroughly cooking animal products and handling wild animals with protection.",
+   "rubric": [
+    {
+     "description": "Spread by direct contact with body fluids of an infected person",
+     "marks": 1
+    },
+    {
+     "description": "Names specific fluids or contaminated materials/broken skin",
+     "marks": 1
+    },
+    {
+     "description": "First prevention measure",
+     "marks": 1
+    },
+    {
+     "description": "Second prevention measure",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "question_text": "State three practices that reduce the risk of catching cholera.",
+   "question_type": "short_answer",
+   "difficulty": "easy",
+   "marks": 3,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Cholera",
+   "source_pages": [
+    94
+   ],
+   "reference_answer": "Any three: drinking boiled, treated or bottled water; cooking food thoroughly; eating peeled fruit and avoiding raw salads, raw fish and uncooked vegetables; avoiding street food; good hygiene such as hand washing; proper sanitation and toilet use.",
+   "rubric": [
+    {
+     "description": "Boiled/safe water",
+     "marks": 1
+    },
+    {
+     "description": "Thoroughly cooked food",
+     "marks": 1
+    },
+    {
+     "description": "Peeled fruit, avoid raw foods",
+     "marks": 1
+    },
+    {
+     "description": "Avoid street food",
+     "marks": 1
+    },
+    {
+     "description": "Hand washing/hygiene",
+     "marks": 1
+    },
+    {
+     "description": "Proper sanitation",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "What does the abbreviation HIV stand for?",
+   "question_type": "multiple_choice",
+   "difficulty": "easy",
+   "marks": 1,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "HIV and AIDS",
+   "source_pages": [
+    93
+   ],
+   "reference_answer": "B — HIV is the Human Immunodeficiency Virus, which causes AIDS (Acquired Immune Deficiency Syndrome).",
+   "options": {
+    "A": "Human Infection Virus",
+    "B": "Human Immunodeficiency Virus",
+    "C": "Highly Infectious Virus",
+    "D": "Human Immune Vaccine"
+   },
+   "correct_option": "B",
+   "rubric": []
+  },
+  {
+   "question_text": "Discuss the social and economic effects of HIV and AIDS on a country such as Zimbabwe.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 8,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "HIV and AIDS",
+   "source_pages": [
+    93,
+    94
+   ],
+   "reference_answer": "Social: many deaths, especially premature deaths of young adults; large numbers of orphans and child-headed families; family break-up and trauma; strain on extended families and communities caring for the sick. Economic: loss of human capital - sick workers cannot work; a smaller skilled labour force because of rising death rates; loss of knowledge and experience reduces productivity; increased health-care spending and pressure on the health system; reduced household incomes; poverty worsened by poor nutrition and lack of medicines in developing countries.",
+   "rubric": [
+    {
+     "description": "Many deaths / premature death of young adults",
+     "marks": 1
+    },
+    {
+     "description": "Increase in orphans",
+     "marks": 1
+    },
+    {
+     "description": "Child-headed families or family break-up",
+     "marks": 1
+    },
+    {
+     "description": "Burden on carers/communities",
+     "marks": 1
+    },
+    {
+     "description": "Loss of human capital - sick cannot work",
+     "marks": 1
+    },
+    {
+     "description": "Smaller skilled labour force",
+     "marks": 1
+    },
+    {
+     "description": "Reduced productivity from lost experience",
+     "marks": 1
+    },
+    {
+     "description": "Increased health spending / strain on health system",
+     "marks": 1
+    },
+    {
+     "description": "Reduced household income / poverty",
+     "marks": 1
+    },
+    {
+     "description": "Balanced coverage of both social and economic effects",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  },
+  {
+   "question_text": "A Form 4 school leaver receives a WhatsApp message from a stranger offering a well-paid job abroad, with free transport, if she leaves within three days. Explain the warning signs of human trafficking in this offer and advise her on the steps she should take.",
+   "question_type": "essay",
+   "difficulty": "hard",
+   "marks": 6,
+   "subject": "Heritage Studies",
+   "form": "Form 1-4",
+   "topic": "Global issues",
+   "subtopic": "Human trafficking",
+   "source_pages": [
+    95,
+    96
+   ],
+   "reference_answer": "Warning signs: an offer from a stranger on social media; promises of high pay/'greener pastures' and a better life that seem too good to be true; pressure to leave quickly; free transport (which may become a 'debt'); no proper company details or contract. Steps: do not respond or share personal details/secrets online; verify the job and agency through the embassy or the Ministry of Foreign Affairs; use only registered employment agents; discuss the offer with parents, teachers or police; report suspicious offers; insist on proper documents and never hand over her passport; be aware that trafficked people may face forced labour or sexual exploitation.",
+   "rubric": [
+    {
+     "description": "Stranger contacting via social media",
+     "marks": 1
+    },
+    {
+     "description": "Unrealistically high pay/better life promises",
+     "marks": 1
+    },
+    {
+     "description": "Pressure to leave quickly",
+     "marks": 1
+    },
+    {
+     "description": "Free transport/possible debt bondage or no contract",
+     "marks": 1
+    },
+    {
+     "description": "Do not share personal details online",
+     "marks": 1
+    },
+    {
+     "description": "Verify through embassy or Ministry of Foreign Affairs",
+     "marks": 1
+    },
+    {
+     "description": "Use only registered agents",
+     "marks": 1
+    },
+    {
+     "description": "Consult parents/teachers or report to police",
+     "marks": 1
+    },
+    {
+     "description": "Keep own documents/insist on a contract",
+     "marks": 1
+    }
+   ],
+   "rubric_mode": "pool"
+  }
+ ]
+}

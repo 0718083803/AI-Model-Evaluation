@@ -1,0 +1,1736 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from Form-2-Agriculture-Notes.pdf, pp. 12-52)",
+  "default_document": "Form-2-Agriculture-Notes.pdf",
+  "note": "Original questions on pp. 12-52 (fertilizers, irrigation, plant classification and reproduction, germination, orchards, crop protection, livestock types, poultry reproduction, animal nutrition and health, broilers, implements, fencing, farm roads, harnessing, accounts, marketing and co-operatives); book errors noted: p. 29 calls annual broadleaved weeds monocotyledonous (they are dicots), and the p. 34 fats-and-oils deficiency list gives vitamin A symptoms such as night blindness, so no question was based on it.",
+  "questions": [
+    {
+      "question_text": "Explain the difference between compost and green manure in the way each is produced.",
+      "question_type": "explanation",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Soil fertility",
+      "subtopic": "Organic manures",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "Compost is made by piling layers of organic residues and soil in a heap or pit, keeping them moist and letting them rot before the decomposed material is applied to the soil. Green manure is a crop (usually a legume such as sun hemp or cowpeas) that is grown in the field and ploughed into the soil while still green, so it decomposes in place.",
+      "rubric": [
+        {
+          "description": "Compost: layered organic residues and soil, moistened and left to decompose before application",
+          "marks": 1
+        },
+        {
+          "description": "Green manure: a growing (usually leguminous) crop ploughed in while green",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer plans to plough in a sun hemp crop as green manure. Why is it best to plough it in just before the main crop is planted rather than much later when the sun hemp is mature and dry?",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Soil fertility",
+      "subtopic": "Green manure",
+      "source_pages": [
+        12
+      ],
+      "reference_answer": "At that stage the crop has reached its maximum leafy (vegetative) growth, so it provides the largest amount of material to decompose. It is also still soft and succulent, so it rots quickly and releases nitrogen and other nutrients in a form plants can take up; a mature, dry, woody crop decomposes slowly.",
+      "rubric": [
+        {
+          "description": "Maximum vegetative growth gives the most organic material",
+          "marks": 1
+        },
+        {
+          "description": "Succulent tissue decomposes quickly, releasing available nitrogen/nutrients",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "What is the difference between a straight fertilizer and a compound fertilizer? Give one example of each.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Soil fertility",
+      "subtopic": "Inorganic fertilizers",
+      "source_pages": [
+        12,
+        13
+      ],
+      "reference_answer": "A straight fertilizer supplies only one of the major nutrients (N, P or K), e.g. ammonium nitrate, urea, single super phosphate or muriate of potash. A compound fertilizer supplies two or more major nutrients in one product, e.g. Compound D (8:14:7) or Compound L.",
+      "rubric": [
+        {
+          "description": "Straight fertilizer supplies one major nutrient",
+          "marks": 1
+        },
+        {
+          "description": "Correct example of a straight fertilizer",
+          "marks": 1
+        },
+        {
+          "description": "Compound fertilizer supplies more than one major nutrient",
+          "marks": 1
+        },
+        {
+          "description": "Correct example of a compound fertilizer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer top-dresses maize with a 50 kg bag of ammonium nitrate, which contains 34.5% nitrogen. How many kilograms of nitrogen does the bag supply?",
+      "question_type": "calculation",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Soil fertility",
+      "subtopic": "Fertilizer nutrient content",
+      "source_pages": [
+        13
+      ],
+      "working": "Nitrogen = 34.5/100 x 50 kg = 17.25 kg",
+      "numeric_answer": 17.25,
+      "unit": "kg",
+      "reference_answer": "34.5% of 50 kg = 0.345 x 50 = 17.25 kg of nitrogen.",
+      "rubric": [
+        {
+          "description": "Correct method (percentage multiplied by mass of the bag)",
+          "marks": 1
+        },
+        {
+          "description": "Correct answer 17.25 kg",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compound D has an N:P:K ratio of 8:14:7. If 300 g of Compound D is placed in a fruit-tree planting hole, how many grams of nitrogen does it contain?",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Soil fertility",
+      "subtopic": "Fertilizer nutrient content",
+      "source_pages": [
+        13,
+        26
+      ],
+      "working": "Nitrogen = 8/100 x 300 g = 24 g",
+      "numeric_answer": 24,
+      "unit": "g",
+      "reference_answer": "The first figure (8) is the percentage of nitrogen, so 8% of 300 g = 24 g of nitrogen.",
+      "rubric": [
+        {
+          "description": "Identifies that the first number is percentage N and multiplies by 300 g",
+          "marks": 1
+        },
+        {
+          "description": "Correct answer 24 g",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how irrigation allows a farmer in a high-rainfall area to practise double cropping.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Irrigation",
+      "subtopic": "Reasons for irrigation",
+      "source_pages": [
+        14
+      ],
+      "reference_answer": "Double cropping means growing two crops on the same land in one year. A summer crop (e.g. maize) is grown with the rains; after harvest, a winter crop such as wheat or barley is grown in the dry season, when there is no rain, using irrigation water. Without irrigation the land would lie idle in winter.",
+      "rubric": [
+        {
+          "description": "Defines double cropping as two crops per year on the same land",
+          "marks": 1
+        },
+        {
+          "description": "Rain-fed summer crop followed by a dry-season/winter crop",
+          "marks": 1
+        },
+        {
+          "description": "Irrigation supplies water for the winter crop (e.g. wheat, barley)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of the following is an artificial (man-made) source of irrigation water?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Irrigation",
+      "subtopic": "Sources of irrigation water",
+      "source_pages": [
+        14
+      ],
+      "options": {
+        "A": "A river",
+        "B": "A lake",
+        "C": "A borehole",
+        "D": "An aquifer"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — a borehole is drilled by people; rivers, lakes and aquifers are natural sources.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain how groundnuts are able to improve the nitrogen content of a field, naming the organism involved.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Classification of plants",
+      "subtopic": "Legumes",
+      "source_pages": [
+        15
+      ],
+      "reference_answer": "Groundnuts are legumes. Their roots have swellings called nodules where Rhizobium bacteria live. The bacteria convert nitrogen gas from the air into a form plants can use, while receiving nutrients from the plant; this mutually beneficial (symbiotic) relationship adds usable nitrogen to the soil.",
+      "rubric": [
+        {
+          "description": "Root nodules on legume roots",
+          "marks": 1
+        },
+        {
+          "description": "Rhizobium bacteria fix atmospheric nitrogen into usable form",
+          "marks": 1
+        },
+        {
+          "description": "Symbiotic relationship (bacteria get nutrients from plant)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Match each crop to its plant family: (a) cucumber, (b) rape, (c) sorghum, (d) pepper.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Classification of plants",
+      "subtopic": "Botanical families",
+      "source_pages": [
+        15,
+        16
+      ],
+      "reference_answer": "(a) cucumber: cucurbits; (b) rape: brassicas; (c) sorghum: Gramineae (cereals/grasses); (d) pepper: Solanaceae.",
+      "rubric": [
+        {
+          "description": "Cucumber - cucurbit",
+          "marks": 1
+        },
+        {
+          "description": "Rape - brassica",
+          "marks": 1
+        },
+        {
+          "description": "Sorghum - Gramineae/cereal",
+          "marks": 1
+        },
+        {
+          "description": "Pepper - Solanaceae",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which pair of crops both belong to the Solanaceae family?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Classification of plants",
+      "subtopic": "Botanical families",
+      "source_pages": [
+        16
+      ],
+      "options": {
+        "A": "Tomato and Irish potato",
+        "B": "Cabbage and cauliflower",
+        "C": "Pumpkin and watermelon",
+        "D": "Soya bean and cowpea"
+      },
+      "correct_option": "A",
+      "reference_answer": "A — tomato and potato are solanaceous; B are brassicas, C are cucurbits and D are legumes.",
+      "rubric": []
+    },
+    {
+      "question_text": "In a bean flower, name the female part that receives pollen and the male part that produces it, and state the function of the style.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Structure of flowering plants",
+      "subtopic": "Parts of a flower",
+      "source_pages": [
+        16
+      ],
+      "reference_answer": "The stigma receives pollen; the anther produces pollen. The style holds the stigma in position and connects it to the ovary.",
+      "rubric": [
+        {
+          "description": "Stigma receives pollen",
+          "marks": 1
+        },
+        {
+          "description": "Anther produces pollen",
+          "marks": 1
+        },
+        {
+          "description": "Style supports the stigma and links it to the ovary",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give four ways in which a maize flower is adapted to wind pollination, and contrast each with what you would find in an insect-pollinated bean flower.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Pollination",
+      "source_pages": [
+        18
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any four: maize has no nectar (bean produces nectar); no scent (bean is scented); small dull petals (bean has bright, fleshy petals); anthers hang outside the flower in the wind (bean anthers are inside the petals); large amounts of light, small pollen (bean has less, sticky or spiky pollen); feathery stigma hanging outside to catch pollen (bean stigma is sticky and enclosed).",
+      "rubric": [
+        {
+          "description": "Adaptation 1 with correct contrast",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 2 with correct contrast",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 3 with correct contrast",
+          "marks": 1
+        },
+        {
+          "description": "Adaptation 4 with correct contrast",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the sequence of events from the moment a pollen grain lands on the stigma until a zygote is formed.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Fertilisation",
+      "source_pages": [
+        18
+      ],
+      "reference_answer": "The pollen grain absorbs nutrients/sugars secreted by the stigma and grows a pollen tube. The tube grows down through the style to the ovary. It enters the ovule through the micropyle. The male nucleus then fuses with the female nucleus (egg) in the ovule, forming a zygote.",
+      "rubric": [
+        {
+          "description": "Pollen grain absorbs nutrients and forms a pollen tube",
+          "marks": 1
+        },
+        {
+          "description": "Tube grows down the style to the ovary",
+          "marks": 1
+        },
+        {
+          "description": "Tube enters the ovule through the micropyle",
+          "marks": 1
+        },
+        {
+          "description": "Male and female nuclei fuse to form the zygote",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "After fertilisation, what does each of the following become: (a) the ovule, (b) the ovary, (c) the integuments?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Seed and fruit formation",
+      "source_pages": [
+        19
+      ],
+      "reference_answer": "(a) The ovule becomes the seed (containing the embryo developed from the zygote). (b) The ovary becomes the fruit. (c) The integuments become the seed coat (testa).",
+      "rubric": [
+        {
+          "description": "Ovule - seed",
+          "marks": 1
+        },
+        {
+          "description": "Ovary - fruit",
+          "marks": 1
+        },
+        {
+          "description": "Integuments - testa/seed coat",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer saves seed from her best-tasting mango tree and plants it, but the new trees take many years to bear and the fruit tastes different. Use your knowledge of sexual reproduction to explain both problems, and suggest a better propagation method.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Sexual versus asexual reproduction",
+      "source_pages": [
+        19,
+        21,
+        22
+      ],
+      "reference_answer": "Seedlings come from sexual reproduction, in which genes from two parents combine, so offspring vary and desirable characteristics such as taste are not maintained. Fruit trees grown from seed also have a long juvenile period before fruiting. She should propagate asexually, e.g. by grafting a scion from the good tree onto a rootstock (or budding/air layering); the new tree is genetically identical to the parent and bears fruit sooner.",
+      "rubric": [
+        {
+          "description": "Sexual reproduction causes variation, so taste/quality is not maintained",
+          "marks": 1
+        },
+        {
+          "description": "Seed-grown fruit trees take long to bear fruit",
+          "marks": 1
+        },
+        {
+          "description": "Suggests grafting/budding/layering",
+          "marks": 1
+        },
+        {
+          "description": "Explains asexual offspring are identical to parent and fruit earlier",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the natural vegetative organ used to propagate each crop: (a) Irish potato, (b) garlic, (c) strawberry, (d) banana.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Natural asexual reproduction",
+      "source_pages": [
+        20
+      ],
+      "reference_answer": "(a) tuber; (b) bulb; (c) runner; (d) sucker.",
+      "rubric": [
+        {
+          "description": "Potato - tuber",
+          "marks": 1
+        },
+        {
+          "description": "Garlic - bulb",
+          "marks": 1
+        },
+        {
+          "description": "Strawberry - runner",
+          "marks": 1
+        },
+        {
+          "description": "Banana - sucker",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In grafting, what are the scion and the rootstock, and why is the graft union wrapped tightly with clean plastic?",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Grafting",
+      "source_pages": [
+        21
+      ],
+      "reference_answer": "The scion is the shoot taken from a plant with desirable characteristics; the rootstock is the rooted plant onto which it is joined. The disinfected union is wrapped to keep out disease-causing organisms and to stop water loss until the wound heals and the two parts join.",
+      "rubric": [
+        {
+          "description": "Scion: shoot with desirable characteristics",
+          "marks": 1
+        },
+        {
+          "description": "Rootstock: rooted plant providing the root system",
+          "marks": 1
+        },
+        {
+          "description": "Wrapping prevents infection and water loss until healing",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A whole field of bananas, all propagated from suckers of one parent plant, is wiped out by a single disease outbreak. Explain why asexually propagated crops are at greater risk of this, and give one other disadvantage of asexual propagation.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Plant reproduction",
+      "subtopic": "Asexual reproduction",
+      "source_pages": [
+        19,
+        22
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Asexual reproduction involves only mitosis, so all the plants are genetically identical to the parent and to each other; if one is susceptible to a disease, all are, and the whole crop can be destroyed. Other disadvantages (any one): new varieties cannot be produced; planting material is bulky and hard to transport; it is labour intensive and hard to mechanise; vegetative parts are hard to store and may rot; plants cannot be multiplied quickly.",
+      "rubric": [
+        {
+          "description": "Offspring are genetically identical (mitosis, no variation)",
+          "marks": 1
+        },
+        {
+          "description": "So all plants share the same susceptibility and can all be destroyed",
+          "marks": 1
+        },
+        {
+          "description": "Any one other valid disadvantage",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Maize seed was planted in a field that then stayed waterlogged for a week, and very few seeds germinated even though temperature was suitable. Which germination requirement was missing, and why is it needed?",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Germination",
+      "subtopic": "Requirements for germination",
+      "source_pages": [
+        22,
+        23
+      ],
+      "reference_answer": "Oxygen was missing, because water filled the soil air spaces. Germinating seeds respire to release energy for growth of the radicle and plumule, and respiration needs oxygen; without it the seeds cannot germinate and may rot.",
+      "rubric": [
+        {
+          "description": "Identifies oxygen/air as the missing requirement",
+          "marks": 1
+        },
+        {
+          "description": "Waterlogging fills soil air spaces",
+          "marks": 1
+        },
+        {
+          "description": "Oxygen needed for respiration to release energy for germination",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare where food is stored in a maize grain and in a bean seed.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Germination",
+      "subtopic": "Seed structure",
+      "source_pages": [
+        23,
+        24
+      ],
+      "reference_answer": "In maize, food is stored in the endosperm, and the single cotyledon absorbs it for the growing embryo. In beans, the food is stored in the two cotyledons themselves, which feed the seedling until true leaves photosynthesise.",
+      "rubric": [
+        {
+          "description": "Maize: endosperm stores food (cotyledon absorbs it)",
+          "marks": 1
+        },
+        {
+          "description": "Bean: two cotyledons store the food",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer's soya beans emerged poorly after heavy rain formed a hard crust on the soil, yet maize planted next to them came up well. Explain this difference in terms of the way the two crops emerge.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Germination",
+      "subtopic": "Epigeal and hypogeal emergence",
+      "source_pages": [
+        24,
+        25
+      ],
+      "reference_answer": "Soya beans have epigeal germination: the seedling must push its bulky cotyledons and testa up through the soil surface, which is very difficult through a hard crust. Maize has hypogeal germination: the cotyledon and testa stay underground and only the narrow shoot pushes up, so it breaks through crusts more easily.",
+      "rubric": [
+        {
+          "description": "Soya bean has epigeal germination",
+          "marks": 1
+        },
+        {
+          "description": "Cotyledons/testa pushed above ground, hard to do through a crust",
+          "marks": 1
+        },
+        {
+          "description": "Maize has hypogeal germination",
+          "marks": 1
+        },
+        {
+          "description": "Cotyledon stays underground; slender shoot breaks the crust more easily",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "How does an orchard differ from a fruit plantation? State two factors to consider when choosing a site for an orchard.",
+      "question_type": "structured",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop production",
+      "subtopic": "Orchard establishment",
+      "source_pages": [
+        25
+      ],
+      "reference_answer": "An orchard may contain several different kinds of fruit trees, whereas a plantation has only one type of fruit tree over the whole area. Site factors: deep, fertile, well-drained soil; a nearby reliable water source for irrigation in the dry season.",
+      "rubric": [
+        {
+          "description": "Orchard mixed fruit trees vs plantation one type",
+          "marks": 1
+        },
+        {
+          "description": "Soil: deep, fertile, well drained",
+          "marks": 1
+        },
+        {
+          "description": "Reliable water source nearby",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "When marking out a square orchard pattern, a 12 m rope is knotted into 3 m, 4 m and 5 m sections. Explain why this rope gives an exact right angle at the corner of the baseline.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop production",
+      "subtopic": "Marking out planting stations",
+      "source_pages": [
+        25
+      ],
+      "reference_answer": "The three sections form a triangle with sides 3 m, 4 m and 5 m. Since 3 squared + 4 squared = 9 + 16 = 25 = 5 squared, Pythagoras' theorem shows the angle between the 3 m and 4 m sides is exactly 90 degrees. Laying the 3 m (or 4 m) side along the baseline and pulling the rope tight therefore sets out a perpendicular line.",
+      "rubric": [
+        {
+          "description": "Rope forms a 3-4-5 triangle",
+          "marks": 1
+        },
+        {
+          "description": "Shows 3^2 + 4^2 = 5^2 (Pythagoras)",
+          "marks": 1
+        },
+        {
+          "description": "Concludes the angle between the 3 m and 4 m sides is 90 degrees",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fruit trees are planted in a square pattern with 2.5 m between rows and 2.5 m between trees in a row. How many trees would fit on one hectare (10 000 square metres), ignoring borders?",
+      "question_type": "calculation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop production",
+      "subtopic": "Planting patterns",
+      "source_pages": [
+        26
+      ],
+      "working": "Area per tree = 2.5 m x 2.5 m = 6.25 m^2; trees = 10 000 / 6.25 = 1 600",
+      "numeric_answer": 1600,
+      "unit": "trees",
+      "reference_answer": "Each tree occupies 2.5 x 2.5 = 6.25 square metres, so 10 000 / 6.25 = 1 600 trees per hectare.",
+      "rubric": [
+        {
+          "description": "Area per tree 6.25 m^2",
+          "marks": 1
+        },
+        {
+          "description": "Divides hectare area by area per tree",
+          "marks": 1
+        },
+        {
+          "description": "Correct answer 1 600 trees",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "When digging a 60 cm planting hole for a fruit tree, why should the top 30 cm of soil be heaped on a different side from the bottom 30 cm, and how is each heap used afterwards?",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop production",
+      "subtopic": "Digging planting holes",
+      "source_pages": [
+        26
+      ],
+      "reference_answer": "Topsoil is more fertile and richer in organic matter than subsoil, so it is kept separate. The topsoil is mixed with compost, half of the subsoil and single super phosphate and used to refill the hole around the roots. The remaining subsoil is used to build a basin around the hole to hold water.",
+      "rubric": [
+        {
+          "description": "Topsoil is more fertile than subsoil, so kept separate",
+          "marks": 1
+        },
+        {
+          "description": "Topsoil mixed with compost/SSP (and some subsoil) to refill the hole",
+          "marks": 1
+        },
+        {
+          "description": "Remaining subsoil used to make a basin",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between complete and incomplete metamorphosis, giving one example of an insect pest for each.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Pest life cycles",
+      "source_pages": [
+        27
+      ],
+      "reference_answer": "Complete metamorphosis has four stages (egg, larva, pupa, adult) with a complete change of body form, e.g. moths, butterflies, beetles, fruit flies. Incomplete metamorphosis has three stages (egg, nymph, adult); the nymph looks like a small adult and simply grows, e.g. locusts, grasshoppers, aphids, termites, scale insects, bugs.",
+      "rubric": [
+        {
+          "description": "Complete: egg, larva, pupa, adult with complete change in form",
+          "marks": 1
+        },
+        {
+          "description": "Correct example of complete metamorphosis",
+          "marks": 1
+        },
+        {
+          "description": "Incomplete: egg, nymph, adult; nymph only grows in size",
+          "marks": 1
+        },
+        {
+          "description": "Correct example of incomplete metamorphosis",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which stage in the life cycle of a grasshopper comes directly after the egg?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Pest life cycles",
+      "source_pages": [
+        27
+      ],
+      "options": {
+        "A": "Larva",
+        "B": "Pupa",
+        "C": "Nymph",
+        "D": "Caterpillar"
+      },
+      "correct_option": "C",
+      "reference_answer": "C — grasshoppers undergo incomplete metamorphosis (egg, nymph, adult); they have no larva or pupa stage.",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain how each of the following spreads plant diseases: (a) aphids, (b) splashing rain, (c) weeds left uncontrolled around a field.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Disease transmission",
+      "source_pages": [
+        28
+      ],
+      "reference_answer": "(a) Aphids are sap-sucking vectors that pick up pathogens, especially viruses, in their saliva from infected plants and inject them into healthy plants as they feed. (b) Raindrops splash bacteria from infected plants onto healthy ones. (c) Weeds act as alternate hosts, harbouring pathogens that then spread rapidly to the crop.",
+      "rubric": [
+        {
+          "description": "Aphids carry viruses in saliva from infected to healthy plants",
+          "marks": 1
+        },
+        {
+          "description": "Rain splash carries bacteria between plants",
+          "marks": 1
+        },
+        {
+          "description": "Weeds are alternate hosts of pathogens",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A tomato grower sees plants that are stunted with yellowing, curled leaves and no visible mould. Which type of pathogen is the most likely cause, and give two hygiene measures that would reduce disease spread in a seedling nursery.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Disease symptoms and control",
+      "source_pages": [
+        28
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "A virus (stunting, chlorosis and leaf curl are typical viral symptoms; fungi usually show moulds). Hygiene measures (any two): restrict entry into the nursery; use foot baths to disinfect shoes; keep hands, clothing and tools clean; control vectors and weeds around the nursery.",
+      "rubric": [
+        {
+          "description": "Identifies a viral disease",
+          "marks": 1
+        },
+        {
+          "description": "Hygiene measure 1",
+          "marks": 1
+        },
+        {
+          "description": "Hygiene measure 2",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Black jack is an annual broadleaved weed. Is it a monocot or a dicot? Give two features of its leaves and explain why a broadleaf herbicide can be used to control it in a maize field without killing the maize.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Classification of weeds",
+      "source_pages": [
+        29
+      ],
+      "reference_answer": "Black jack is a dicot. Its leaves are broad and net-veined. Broadleaf herbicides are selective: they kill broadleaved (dicot) plants but do not harm grasses, and maize is a monocot grass, so the maize survives.",
+      "rubric": [
+        {
+          "description": "Dicot",
+          "marks": 1
+        },
+        {
+          "description": "Broad, net-veined leaves",
+          "marks": 1
+        },
+        {
+          "description": "Broadleaf herbicide is selective for dicots",
+          "marks": 1
+        },
+        {
+          "description": "Maize is a monocot/grass so is not harmed",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book (p. 29) describes annual broadleaved weeds as 'monocotyledonous', which contradicts its own statement that broadleaved weeds are dicots; the answer follows the correct classification (dicot)."
+    },
+    {
+      "question_text": "Explain why perennial grass weeds such as couch grass are usually harder to get rid of than annual grass weeds, and describe two ways weed seeds are carried by animals.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Crop protection",
+      "subtopic": "Weeds and their spread",
+      "source_pages": [
+        29
+      ],
+      "reference_answer": "Perennial weeds live for several years and survive from season to season (often through underground parts), so removing the top growth or preventing seeding in one season does not eliminate them; annuals die after one season and can be controlled by stopping seed production. Animals spread seeds by (1) hooked seeds (e.g. black jack, star burr) sticking to fur, feathers or clothing and dropping off far away, and (2) animals eating seeds with tough coats (e.g. pig weed) that pass out undigested in dung elsewhere.",
+      "rubric": [
+        {
+          "description": "Perennials persist for several years / regrow each season",
+          "marks": 1
+        },
+        {
+          "description": "Contrast: annuals complete life cycle in one season",
+          "marks": 1
+        },
+        {
+          "description": "Hooked seeds attach to fur/clothes",
+          "marks": 1
+        },
+        {
+          "description": "Tough-coated seeds eaten and passed out undigested",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give three ways in which the digestion of a goat differs from that of a pig.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal husbandry",
+      "subtopic": "Ruminants and non-ruminants",
+      "source_pages": [
+        30
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any three: the goat (ruminant) has a four-chambered stomach while the pig has a single stomach; the goat chews the cud and the pig does not; the goat's saliva lacks ptyalin while the pig's contains it; most digestion in the goat is in the stomachs, whereas in the pig it is in the small intestine; the goat can digest high-cellulose feeds but the pig cannot.",
+      "rubric": [
+        {
+          "description": "Difference 1",
+          "marks": 1
+        },
+        {
+          "description": "Difference 2",
+          "marks": 1
+        },
+        {
+          "description": "Difference 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which of these animals is a non-ruminant?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal husbandry",
+      "subtopic": "Ruminants and non-ruminants",
+      "source_pages": [
+        30
+      ],
+      "options": {
+        "A": "Sheep",
+        "B": "Donkey",
+        "C": "Goat",
+        "D": "Cattle"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — the donkey has a single stomach; sheep, goats and cattle are ruminants.",
+      "rubric": []
+    },
+    {
+      "question_text": "Describe the route taken by a mature ovum through a hen's reproductive tract, stating what is added to it in the magnum, the isthmus and the shell gland.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 5,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal anatomy and physiology",
+      "subtopic": "Egg formation",
+      "source_pages": [
+        32,
+        33
+      ],
+      "reference_answer": "The ovum is released from the ovary and caught by the funnel (infundibulum), entering the oviduct where it may be fertilised by sperm. In the magnum, albumen (egg white) is added. In the isthmus, the shell membranes are added. In the shell gland (uterus), the hard shell is formed. The egg passes through the vagina and is laid through the cloaca (vent).",
+      "rubric": [
+        {
+          "description": "Ovary to funnel/infundibulum into oviduct (fertilisation)",
+          "marks": 1
+        },
+        {
+          "description": "Magnum adds albumen",
+          "marks": 1
+        },
+        {
+          "description": "Isthmus adds shell membranes",
+          "marks": 1
+        },
+        {
+          "description": "Shell gland forms the shell",
+          "marks": 1
+        },
+        {
+          "description": "Vagina then cloaca/vent for laying",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "State the function of each of these parts of a hen's egg: (a) chalaza, (b) air space, (c) porous shell.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal anatomy and physiology",
+      "subtopic": "Structure of the egg",
+      "source_pages": [
+        33
+      ],
+      "reference_answer": "(a) The chalaza is a twisted cord that holds and balances the yolk in the centre of the egg. (b) The air space stores air for the developing embryo. (c) The porous shell protects the contents and gives shape, while its pores allow air (gases) to pass in and out.",
+      "rubric": [
+        {
+          "description": "Chalaza balances/holds the yolk",
+          "marks": 1
+        },
+        {
+          "description": "Air space provides air for the embryo",
+          "marks": 1
+        },
+        {
+          "description": "Shell protects/gives shape and allows gas exchange",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In a cockerel, which structure carries sperm from the testes to the cloaca?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal anatomy and physiology",
+      "subtopic": "Reproductive system of a cock",
+      "source_pages": [
+        31
+      ],
+      "options": {
+        "A": "Oviduct",
+        "B": "Sperm duct (ductus deferens)",
+        "C": "Magnum",
+        "D": "Infundibulum"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — the sperm duct (ductus deferens) leads sperm from the testes to the cloaca; the others are parts of the hen's tract.",
+      "rubric": []
+    },
+    {
+      "question_text": "Name the nutrient most likely lacking in each case: (a) piglets kept indoors on concrete become pale and anaemic; (b) laying hens produce thin-shelled eggs; (c) a calf's blood takes unusually long to clot after a wound.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal nutrition",
+      "subtopic": "Deficiency symptoms",
+      "source_pages": [
+        35
+      ],
+      "reference_answer": "(a) Iron (piglet anaemia). (b) Calcium (with phosphorus; vitamin D also acceptable since it is needed to absorb calcium). (c) Vitamin K.",
+      "rubric": [
+        {
+          "description": "Iron",
+          "marks": 1
+        },
+        {
+          "description": "Calcium (or calcium/phosphorus/vitamin D)",
+          "marks": 1
+        },
+        {
+          "description": "Vitamin K",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "(b) calcium and phosphorus",
+        "(b) vitamin D"
+      ]
+    },
+    {
+      "question_text": "Explain why vitamin D deficiency is unlikely in cattle grazing outdoors but can occur in animals kept permanently indoors, and name the disease that results.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal nutrition",
+      "subtopic": "Vitamins",
+      "source_pages": [
+        35
+      ],
+      "reference_answer": "Animals make vitamin D in their bodies when exposed to sunlight, so grazing cattle get enough. Animals kept indoors receive little sunlight and cannot make enough, so they absorb and use calcium poorly, leading to rickets (weak, deformed bones) in young animals.",
+      "rubric": [
+        {
+          "description": "Vitamin D is synthesised when exposed to sunlight",
+          "marks": 1
+        },
+        {
+          "description": "Indoor animals lack sunlight so calcium absorption/use is poor",
+          "marks": 1
+        },
+        {
+          "description": "Rickets",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Distinguish between how contagious and infectious livestock diseases are spread, and explain how a vector such as the tsetse fly transmits trypanosomiasis.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal health",
+      "subtopic": "Disease transmission",
+      "source_pages": [
+        36,
+        37
+      ],
+      "reference_answer": "Contagious diseases spread by direct body contact or body fluids, e.g. animals rubbing against each other in a kraal. Infectious diseases (as described in the notes) spread indirectly through the air when sick animals cough or sneeze and others breathe in the pathogens. The tsetse fly sucks blood from an infected animal, the protozoa survive in its saliva, and when it feeds on a healthy animal it passes the protozoa into its blood.",
+      "rubric": [
+        {
+          "description": "Contagious: direct contact/body fluids",
+          "marks": 1
+        },
+        {
+          "description": "Infectious: indirect, through contaminated air",
+          "marks": 1
+        },
+        {
+          "description": "Tsetse picks up protozoa while sucking blood of infected animal",
+          "marks": 1
+        },
+        {
+          "description": "Passes protozoa in saliva when feeding on a healthy animal",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer keeps young calves in the same pen as old cows and shares one water trough among all animals. Suggest three changes to reduce disease, giving a reason for each.",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 6,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Animal health",
+      "subtopic": "Disease control",
+      "source_pages": [
+        37,
+        38
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any three with reasons: separate the calves from the older animals, because old animals may carry diseases and young ones have weak immunity; isolate any sick animal to stop spread by contact; clean and disinfect water troughs and feeders regularly (or give separate troughs) because saliva from infected animals contaminates shared water; keep housing well ventilated, spacious, well lit and clean to discourage pathogen build-up; feed a balanced diet so animals resist disease better.",
+      "rubric": [
+        {
+          "description": "Change 1",
+          "marks": 1
+        },
+        {
+          "description": "Reason for change 1",
+          "marks": 1
+        },
+        {
+          "description": "Change 2",
+          "marks": 1
+        },
+        {
+          "description": "Reason for change 2",
+          "marks": 1
+        },
+        {
+          "description": "Change 3",
+          "marks": 1
+        },
+        {
+          "description": "Reason for change 3",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Describe the three-phase feeding programme for broilers, stating the feed, the age range and how the protein level changes.",
+      "question_type": "structured",
+      "difficulty": "medium",
+      "marks": 6,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Feeding of broilers",
+      "source_pages": [
+        39
+      ],
+      "reference_answer": "Phase 1: broiler starter (mash), day-old to 2 weeks, high protein of about 21%. Phase 2: broiler grower (mash or pellets), weeks 3-4, about 19% protein. Phase 3: broiler finisher, week 5 to slaughter (about 6 weeks), lower protein and higher carbohydrate to give an even fat cover.",
+      "rubric": [
+        {
+          "description": "Starter, 0-2 weeks",
+          "marks": 1
+        },
+        {
+          "description": "Starter about 21% protein",
+          "marks": 1
+        },
+        {
+          "description": "Grower, 3-4 weeks",
+          "marks": 1
+        },
+        {
+          "description": "Grower about 19% protein",
+          "marks": 1
+        },
+        {
+          "description": "Finisher, 5 weeks to slaughter",
+          "marks": 1
+        },
+        {
+          "description": "Finisher lower protein, higher carbohydrate for fat cover",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "List four things a farmer should do before and on the day that day-old broiler chicks arrive.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Rearing of broilers",
+      "source_pages": [
+        39
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Any four: clean and disinfect the house at least 10 days before arrival; set up the brooders; pre-warm the brooder the day before; collect chicks early in the morning before they are stressed; check and adjust brooder temperature; count and inspect chicks as they are placed; give water with a stress mix for about 30 minutes before feed.",
+      "rubric": [
+        {
+          "description": "Point 1",
+          "marks": 1
+        },
+        {
+          "description": "Point 2",
+          "marks": 1
+        },
+        {
+          "description": "Point 3",
+          "marks": 1
+        },
+        {
+          "description": "Point 4",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain how a farmer can monitor the growth rate of a batch of broilers using weekly weighing.",
+      "question_type": "explanation",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Assessing growth rate",
+      "source_pages": [
+        40
+      ],
+      "reference_answer": "Each week a few birds are picked at random and weighed. Their total mass is divided by the number weighed to get the average mass per bird. The weekly averages are plotted against age on a graph (growth curve) to show the growth rate and detect slow growth.",
+      "rubric": [
+        {
+          "description": "Randomly pick and weigh a sample weekly",
+          "marks": 1
+        },
+        {
+          "description": "Calculate average mass per bird",
+          "marks": 1
+        },
+        {
+          "description": "Plot averages against age to show growth",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Why should feed be withdrawn from broilers for 12 to 18 hours before slaughter, and why must the drug withdrawal period be observed?",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Slaughtering broilers",
+      "source_pages": [
+        41
+      ],
+      "reference_answer": "Withholding feed saves feed that would be wasted and empties the gut, reducing contamination/spoilage of the carcass by gut contents during dressing. The withdrawal period after medication allows drug residues to leave the body so consumers do not eat drug residues in the meat.",
+      "rubric": [
+        {
+          "description": "Saves feed",
+          "marks": 1
+        },
+        {
+          "description": "Empties gut, reducing spoilage/contamination when dressing",
+          "marks": 1
+        },
+        {
+          "description": "Withdrawal period prevents drug residues in meat",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Ten broilers had an average live mass of 2.5 kg. After slaughter and dressing, their average cold dressed mass was 1.8 kg. Calculate the killing-out percentage.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Killing-out percentage",
+      "source_pages": [
+        42
+      ],
+      "working": "Killing-out % = average cold dressed mass / average live mass x 100 = 1.8 / 2.5 x 100 = 72%",
+      "numeric_answer": 72,
+      "unit": "%",
+      "reference_answer": "Killing-out percentage = (1.8 kg / 2.5 kg) x 100 = 72%.",
+      "rubric": [
+        {
+          "description": "Correct formula (dressed / live x 100)",
+          "marks": 1
+        },
+        {
+          "description": "Correct substitution",
+          "marks": 1
+        },
+        {
+          "description": "Answer 72%",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A broiler producer expects a killing-out percentage of 70%. If she slaughters 200 birds with an average live mass of 2.0 kg, what total cold dressed mass of chicken will she have to sell?",
+      "question_type": "calculation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Small livestock production",
+      "subtopic": "Killing-out percentage",
+      "source_pages": [
+        42
+      ],
+      "working": "Dressed mass per bird = 70/100 x 2.0 kg = 1.4 kg; total = 1.4 kg x 200 = 280 kg",
+      "numeric_answer": 280,
+      "unit": "kg",
+      "reference_answer": "Each bird dresses out at 0.70 x 2.0 = 1.4 kg; 200 birds x 1.4 kg = 280 kg.",
+      "rubric": [
+        {
+          "description": "Dressed mass per bird 1.4 kg",
+          "marks": 1
+        },
+        {
+          "description": "Multiplies by 200 birds",
+          "marks": 1
+        },
+        {
+          "description": "Answer 280 kg",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "An ox-drawn mouldboard plough is cutting too shallow. Describe two adjustments that will make it plough deeper.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm machinery",
+      "subtopic": "Adjusting a mouldboard plough",
+      "source_pages": [
+        44
+      ],
+      "reference_answer": "1) Loosen the clamp screw and raise the depth control rod on the hitch assembly, then tighten the screw (with the wheel removed, then refit the wheel so it just touches the ground). 2) Lengthen the trek chain.",
+      "rubric": [
+        {
+          "description": "Raise the depth control rod on the hitch",
+          "marks": 1
+        },
+        {
+          "description": "Lengthen the trek chain",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer is moving an ox-drawn cultivator from a maize field with wide rows to a bean field with narrower rows, where the seeds are also planted shallower. What two adjustments should be made, and how?",
+      "question_type": "problem_solving",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm machinery",
+      "subtopic": "Adjusting a cultivator",
+      "source_pages": [
+        44,
+        45
+      ],
+      "reference_answer": "Width: push the lever forward to draw the outer tine frames in towards the centre frame, giving a narrower cut to fit the narrower rows. Depth: lower the wheel (skid) or shorten the trek chain so the tines work shallower.",
+      "rubric": [
+        {
+          "description": "Narrow the width of cut",
+          "marks": 1
+        },
+        {
+          "description": "By pushing the lever forward to draw in outer frames",
+          "marks": 1
+        },
+        {
+          "description": "Make the cut shallower",
+          "marks": 1
+        },
+        {
+          "description": "By lowering the wheel or shortening the trek chain",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer wants to fence a small paddock for goats and sheep. Which fencing material would give the best protection, and state one disadvantage of it. Give one reason why plain wire alone would not be suitable.",
+      "question_type": "problem_solving",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm structures",
+      "subtopic": "Fencing materials",
+      "source_pages": [
+        45,
+        46
+      ],
+      "reference_answer": "Diamond wire mesh, because even small stock like goats and sheep cannot pass through it. Disadvantage: very expensive or difficult to erect. Plain wire has no barbs and is not strong, so animals can push through or interfere with it.",
+      "rubric": [
+        {
+          "description": "Diamond wire mesh",
+          "marks": 1
+        },
+        {
+          "description": "Disadvantage: expensive or difficult to set up",
+          "marks": 1
+        },
+        {
+          "description": "Plain wire: no barbs/weak so animals interfere with it",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "State the use of each fencing tool: (a) wire strainer, (b) digging auger, (c) hacksaw, (d) mattock.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm structures",
+      "subtopic": "Fencing tools",
+      "source_pages": [
+        46
+      ],
+      "reference_answer": "(a) Pulling wire tight (straining). (b) Drilling holes for fence posts. (c) Cutting metal posts, standards and droppers to length. (d) Removing tree stumps/shrubs along the fence line and digging pits for anchor stones.",
+      "rubric": [
+        {
+          "description": "Wire strainer - straining wire",
+          "marks": 1
+        },
+        {
+          "description": "Auger - drilling post holes",
+          "marks": 1
+        },
+        {
+          "description": "Hacksaw - cutting metal posts/standards",
+          "marks": 1
+        },
+        {
+          "description": "Mattock - stumping/digging anchor pits",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Explain why a farm road should be (a) sited along high ground such as a watershed, (b) cambered, and (c) kept away from steep slopes.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm structures",
+      "subtopic": "Farm roads",
+      "source_pages": [
+        46,
+        47
+      ],
+      "reference_answer": "(a) High ground drains well, so water does not collect on the road. (b) A camber slopes the surface towards the edges so rainwater runs off the road. (c) On steep slopes, run-off flows fast along the road and causes soil erosion.",
+      "rubric": [
+        {
+          "description": "High ground aids drainage",
+          "marks": 1
+        },
+        {
+          "description": "Camber sheds water to the edges",
+          "marks": 1
+        },
+        {
+          "description": "Steep gradients increase runoff and erosion",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Which instrument is used together with a levelling staff to measure height differences when setting the gradient of a farm road?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm structures",
+      "subtopic": "Siting equipment",
+      "source_pages": [
+        47
+      ],
+      "options": {
+        "A": "Gunter's chain",
+        "B": "Dumpy level",
+        "C": "Hygrometer",
+        "D": "Bow saw"
+      },
+      "correct_option": "B",
+      "reference_answer": "B — the dumpy level is an optical instrument read against the staff to find height differences; the chain measures distance.",
+      "rubric": []
+    },
+    {
+      "question_text": "Why are oxen harnessed with a neck yoke while donkeys are usually harnessed with a breast band? Name two materials a breast band can be made from.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Farm structures",
+      "subtopic": "Harnessing",
+      "source_pages": [
+        47,
+        49
+      ],
+      "reference_answer": "Oxen pull mainly with the neck and hump, so a yoke resting in front of the hump suits them. Donkeys (and mules and horses) pull using their chest and wither muscles and have no hump, so a band across the breast is used. Breast bands are made from hides, canvas or strong tent material.",
+      "rubric": [
+        {
+          "description": "Oxen pull from neck/hump so a yoke suits them",
+          "marks": 1
+        },
+        {
+          "description": "Donkeys pull with chest/wither muscles, so breast band",
+          "marks": 1
+        },
+        {
+          "description": "Two materials: hide, canvas, tent material",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A farmer raised 100 broilers. She paid $80 for chicks, $260 for feed, $25 for drugs and $30 for transport. She sold 95 birds at $6 each. Calculate her total income, total expenditure and the profit or loss made.",
+      "question_type": "calculation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Agri-business",
+      "subtopic": "Profit and loss account",
+      "source_pages": [
+        50
+      ],
+      "working": "Income = 95 x $6 = $570; Expenditure = 80 + 260 + 25 + 30 = $395; Profit = 570 - 395 = $175",
+      "numeric_answer": 175,
+      "unit": "$ profit",
+      "reference_answer": "Income = 95 x $6 = $570. Expenditure = $80 + $260 + $25 + $30 = $395. Income exceeds expenditure, so profit = $570 - $395 = $175.",
+      "rubric": [
+        {
+          "description": "Income $570",
+          "marks": 1
+        },
+        {
+          "description": "Expenditure $395",
+          "marks": 1
+        },
+        {
+          "description": "Uses profit = income - expenditure",
+          "marks": 1
+        },
+        {
+          "description": "Profit of $175 stated",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A vegetable enterprise earned $1 200 in a season but cost $1 350 to run. State whether it made a profit, a loss or broke even, calculate the amount, and explain how a profit and loss account would help the farmer decide what to do next season.",
+      "question_type": "calculation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Agri-business",
+      "subtopic": "Profit and loss account",
+      "source_pages": [
+        50
+      ],
+      "working": "Expenditure > income, so loss = $1 350 - $1 200 = $150",
+      "numeric_answer": 150,
+      "unit": "$ loss",
+      "reference_answer": "Expenditure is greater than income, so it is a loss of $1 350 - $1 200 = $150. The account compares income and expenditure for each enterprise, showing which make a profit and which make a loss, so the farmer can decide whether to drop or change this enterprise (e.g. cut costs) or continue with more profitable ones.",
+      "rubric": [
+        {
+          "description": "Identifies a loss",
+          "marks": 1
+        },
+        {
+          "description": "Loss = $150",
+          "marks": 1
+        },
+        {
+          "description": "Account compares income and expenditure per enterprise",
+          "marks": 1
+        },
+        {
+          "description": "Helps decide whether to drop or continue the enterprise",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Compare controlled and uncontrolled agricultural markets in terms of who sets the price and whom the farmer can sell to.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Agri-business",
+      "subtopic": "Agricultural marketing",
+      "source_pages": [
+        51
+      ],
+      "reference_answer": "Controlled market: prices are fixed in advance by the government or a marketing board, and the board is often the sole buyer, so the farmer must sell to it (e.g. maize to the GMB). Uncontrolled market: prices are not fixed but are set by supply and demand, and the farmer chooses where to sell, e.g. to wholesalers or directly to consumers.",
+      "rubric": [
+        {
+          "description": "Controlled: price predetermined by government/board",
+          "marks": 1
+        },
+        {
+          "description": "Controlled: board is the (sole) buyer",
+          "marks": 1
+        },
+        {
+          "description": "Uncontrolled: price set by supply and demand",
+          "marks": 1
+        },
+        {
+          "description": "Uncontrolled: farmer chooses buyer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the Zimbabwean marketing body that would buy each of these: (a) slaughter cattle, (b) fresh milk, (c) seed cotton, (d) wheat.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Agri-business",
+      "subtopic": "Marketing boards",
+      "source_pages": [
+        51,
+        52
+      ],
+      "reference_answer": "(a) Cold Storage Commission (CSC); (b) Dairy Marketing Board (DMB); (c) Cotton Marketing Board (CMB); (d) Grain Marketing Board (GMB).",
+      "rubric": [
+        {
+          "description": "Cattle - CSC",
+          "marks": 1
+        },
+        {
+          "description": "Milk - DMB",
+          "marks": 1
+        },
+        {
+          "description": "Cotton - CMB",
+          "marks": 1
+        },
+        {
+          "description": "Wheat - GMB",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "Answers follow the book's list of boards; several of these bodies have since been restructured or renamed in Zimbabwe, so current buyers may differ."
+    },
+    {
+      "question_text": "A group of smallholder farmers is thinking of forming a marketing co-operative. Explain three benefits they could gain and two problems that could make the co-operative fail.",
+      "question_type": "essay",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "Agriculture",
+      "form": "Form 2",
+      "topic": "Agri-business",
+      "subtopic": "Agricultural co-operatives",
+      "source_pages": [
+        52
+      ],
+      "rubric_mode": "pool",
+      "reference_answer": "Benefits (any three): lower transport costs by moving produce in bulk; better access to loans as a group; can afford better storage; share skills; get market information faster; can hire trained staff; share production costs, raising net income. Problems (any two): conflict between members of different backgrounds; insufficient capital; leaders misusing funds; lack of essential skills; members not committed.",
+      "rubric": [
+        {
+          "description": "Benefit 1 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 2 explained",
+          "marks": 1
+        },
+        {
+          "description": "Benefit 3 explained",
+          "marks": 1
+        },
+        {
+          "description": "Problem 1",
+          "marks": 1
+        },
+        {
+          "description": "Problem 2",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}
