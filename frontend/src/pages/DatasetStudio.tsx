@@ -12,7 +12,7 @@ export default function DatasetStudio() {
   return (
     <>
       <PageHead title="Dataset Studio" desc="Turn approved documents into benchmark questions. Generated answers and rubrics are drafts for teacher review, never official marking schemes. Only a human can approve a question." />
-      <Tabs tabs={[{ id: "questions", label: "Questions & review" }, { id: "exam", label: "From examination papers" }, { id: "answers", label: "Exam answers" }, { id: "textbook", label: "From textbooks" }, { id: "bulk", label: "All documents" }, { id: "batches", label: "Batches" }, { id: "compare", label: "Model comparison" }, { id: "manual", label: "Write a question" }]} value={tab} onChange={setTab} />
+      <Tabs tabs={[{ id: "questions", label: "Questions & review" }, { id: "exam", label: "From examination papers" }, { id: "answers", label: "Exam answers" }, { id: "textbook", label: "From textbooks" }, { id: "bulk", label: "All documents" }, { id: "batches", label: "Batches" }, { id: "compare", label: "Model comparison" }, { id: "manual", label: "Write a question" }, { id: "import", label: "Import" }]} value={tab} onChange={setTab} />
       {tab === "questions" && <QuestionList />}
       {tab === "exam" && <ExamImport />}
       {tab === "answers" && <ExamAnswerPanel onBatch={openBatch} />}
@@ -21,6 +21,7 @@ export default function DatasetStudio() {
       {tab === "batches" && <BatchesPanel focus={batch} />}
       {tab === "compare" && <ComparisonPanel />}
       {tab === "manual" && <ManualQuestion onDone={() => setTab("questions")} />}
+      {tab === "import" && <ImportQuestions onDone={() => setTab("questions")} />}
     </>
   );
 }
@@ -130,6 +131,10 @@ function QuestionList() {
           <button className="btn small" disabled={!sel.size || busy} onClick={() => run(() => api.post("/api/questions/validate", { question_ids: [...sel] }), "Validated").then(reload)}>Re-validate</button>
           <button className="btn small danger" disabled={!sel.size || busy} onClick={() => run(() => api.post("/api/questions/bulk-review", { question_ids: [...sel], decision: "reject" }), "Rejected").then(() => (setSel(new Set()), reload()))}>Reject</button>
           <span className="spacer" />
+          <span className="small muted">Export (current filters):</span>
+          {["csv", "jsonl", "json"].map((fmt) => (
+            <a key={fmt} className="btn small" href={`/api/questions/export/${fmt}${qs({ status: filter.status, subject: filter.subject, origin: filter.origin })}`} download>{fmt.toUpperCase()}</a>
+          ))}
           <span className="small muted">Approval happens one question at a time in the review view.</span>
         </div>
         {job && <div style={{ padding: "0 14px 10px" }}><JobBar job={job} /></div>}
@@ -287,5 +292,49 @@ function QuestionReview({ id, onClose, next }: { id: string; onClose: () => void
         </div>
       </div>
     </Modal>
+  );
+}
+
+function ImportQuestions({ onDone }: { onDone: () => void }) {
+  const [text, setText] = useState("");
+  const [by, setBy] = useState("");
+  const [doc, setDoc] = useState("");
+  const [result, setResult] = useState<any>(null);
+  const { data: docs } = useLoad(() => api.get("/api/documents"));
+  const { busy, run } = useAction();
+  const parse = (): any[] => {
+    const s = text.trim();
+    if (!s) return [];
+    if (s.startsWith("[")) return JSON.parse(s);
+    if (s.startsWith("{") && s.includes("\"questions\"") && !s.includes("\n{")) return JSON.parse(s).questions;
+    return s.split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l));
+  };
+  return (
+    <Panel title="Import questions and answers">
+      <div className="note small">Paste or load a JSON array, a {"{"}"questions": [...]{"}"} object, or JSONL (one question per line). An exported file can be re-imported here. Each item needs <code>question_text</code>, <code>marks</code>, <code>reference_answer</code> and a <code>rubric</code> list of {"{"}"description", "marks"{"}"}. Optional fields: <code>question_type</code>, <code>options</code>/<code>correct_option</code>, <code>difficulty</code>, <code>topic</code>, <code>subject</code>, <code>form</code>, <code>source_document</code> (filename or id), <code>source_pages</code>. Imported questions are drafts awaiting review: they are never approved automatically. Duplicates, questions that copy the source text, and sources without permission are skipped.</div>
+      <div className="grid2">
+        <Field label="Written by (recorded on every question)"><input value={by} onChange={(e) => setBy(e.target.value)} placeholder="e.g. Mr Moyo, or Claude Opus 5.5 (Claude Code session)" /></Field>
+        <Field label="Default source document (optional)">
+          <select value={doc} onChange={(e) => setDoc(e.target.value)}>
+            <option value="">None / per item</option>
+            {docs?.map((d: any) => <option key={d.id} value={d.id}>{d.filename}</option>)}
+          </select>
+        </Field>
+      </div>
+      <Field label="Load file"><input type="file" accept=".json,.jsonl,.txt" onChange={async (e) => { const f = e.target.files?.[0]; if (f) setText(await f.text()); }} /></Field>
+      <Field label="Questions JSON"><textarea style={{ minHeight: 200, fontFamily: "monospace" }} value={text} onChange={(e) => setText(e.target.value)} /></Field>
+      <button className="btn primary" disabled={!text.trim() || by.trim().length < 3 || busy} onClick={() => run(async () => {
+        const items = parse();
+        if (!items.length) throw new Error("No questions found in the text");
+        setResult(await api.post("/api/questions/import-json", { items, generated_by: by.trim(), default_document: doc || null }));
+      })}>Import as drafts</button>
+      {result && (
+        <div className="note small" style={{ marginTop: 10 }}>
+          Imported {result.created} question(s) for review; {result.skipped.length} skipped.
+          {result.skipped.slice(0, 10).map((x: any) => <div key={x.item}>item {x.item + 1}: {x.reason}</div>)}
+          {result.created > 0 && <div><button className="btn small" onClick={onDone}>Go to review</button></div>}
+        </div>
+      )}
+    </Panel>
   );
 }

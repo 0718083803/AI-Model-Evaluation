@@ -3,6 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 from fastapi import APIRouter, Depends
+from fastapi.responses import Response
 from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
@@ -10,6 +11,7 @@ from sqlalchemy.orm import Session
 from ..dataset.service import ReviewError, edit_question, import_exam_questions, review_question, save_manual_answer
 from ..config import get_settings
 from ..dataset import batches as gb
+from ..dataset import exchange
 from ..dataset.validation import validate_all
 from ..db import get_session
 from ..jobs import submit
@@ -52,6 +54,28 @@ def list_questions(status: str = "", subject: str = "", origin: str = "", docume
         d["has_answer"] = bool(s.scalar(select(func.count(ReferenceAnswer.id)).where(ReferenceAnswer.question_id == x.id)))
         out.append(d)
     return {"total": total, "items": out}
+
+
+@router.get("/export/{fmt}")
+def export_dataset(fmt: str, status: str = "", subject: str = "", origin: str = "", record_label: str = "",
+                   document_id: str = "", s: Session = Depends(get_session)) -> Response:
+    """Download questions with their latest answers, rubrics and provenance (jsonl, json or csv)."""
+    if fmt not in exchange.EXPORT_FORMATS:
+        raise bad(f"format must be one of {', '.join(exchange.EXPORT_FORMATS)}")
+    recs = exchange.export_questions(s, status=status, subject=subject, origin=origin, record_label=record_label,
+                                     document_id=document_id)
+    body, media = exchange.serialise(recs, fmt)
+    from ..orm import audit
+
+    audit(s, "questions.export", "question", None, fmt=fmt, count=len(recs), status=status, subject=subject)
+    name = "nexora_dataset" + (f"_{subject.replace(' ', '_')}" if subject else "") + (f"_{status.split(',')[0].lower()}" if status else "")
+    return Response(body, media_type=media, headers={"Content-Disposition": f'attachment; filename="{name}.{fmt}"'})
+
+
+@router.post("/import-json")
+def import_json(body: exchange.ImportRequest, s: Session = Depends(get_session)) -> dict[str, Any]:
+    """Add externally written questions + answers as drafts awaiting human review."""
+    return exchange.import_questions(s, body)
 
 
 @router.get("/{qid}")

@@ -215,7 +215,11 @@ def _apply_provider(p: ProviderConfig, body: ProviderIn) -> None:
         p.is_external = body.kind == "openai_compat"  # ollama without URL uses the local daemon
     if body.api_key:
         p.api_key_ref = p.api_key_ref or body.api_key_ref or f"provider_{p.id}"
-        set_secret(p.api_key_ref, body.api_key)
+        try:
+            set_secret(p.api_key_ref, body.api_key.strip())
+        except Exception as e:  # never echo the key
+            raise bad(f"Could not store the API key in the Windows secret store ({type(e).__name__}). "
+                      "Alternatively set it as an environment variable before starting the app.") from None
     elif body.api_key_ref:
         p.api_key_ref = body.api_key_ref
 

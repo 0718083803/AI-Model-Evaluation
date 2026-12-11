@@ -163,3 +163,36 @@ def test_spending_cap_pauses_batch(gen):
             assert b.counts["cost_usd"] == pytest.approx(0.2) and b.counts.get("pending", 0) == n - 2
     finally:
         update_settings({"external_ai_enabled": False})
+
+
+def test_save_claude_provider_via_api(client):
+    r = client.post("/api/providers", json={"name": "Claude", "kind": "anthropic", "model_name": "claude-opus-5-5",
+                                           "api_key": "sk-ant-api03-test-not-real", "extra": {"effort": "medium"}})
+    assert r.status_code == 200, r.text
+    out = r.json()
+    assert out["is_external"] is True and out["base_url"] is None and "sk-ant" not in r.text
+    models = client.get("/api/generation/models").json()
+    assert any(m.get("provider_config_id") == out["id"] for m in (models if isinstance(models, list) else models.get("models", [])))
+
+
+def test_export_and_import_roundtrip(client):
+    items = [{"question_text": "Explain why loam soil suits most crops better than sandy soil.", "marks": 2,
+              "question_type": "explanation", "subject": "Agriculture", "topic": "Soil types",
+              "reference_answer": "Loam holds moderate water and nutrients while staying well drained.",
+              "rubric": [{"description": "holds water/nutrients", "marks": 1}, {"description": "well drained", "marks": 1}]},
+             {"question_text": "short", "marks": 1, "reference_answer": "x"}]
+    r = client.post("/api/questions/import-json", json={"items": items, "generated_by": "test author"})
+    assert r.status_code == 200, r.text
+    res = r.json()
+    assert res["created"] == 1 and len(res["skipped"]) == 1
+    again = client.post("/api/questions/import-json", json={"items": items[:1], "generated_by": "test author"}).json()
+    assert again["created"] == 0 and "duplicate" in again["skipped"][0]["reason"]
+    qid = res["question_ids"][0]
+    q = client.get(f"/api/questions/{qid}").json()
+    assert q["status"] == "PENDING_REVIEW" and q["record_label"] == "MANUAL_QUESTION"  # never auto-approved
+    for fmt in ("jsonl", "json", "csv"):
+        e = client.get(f"/api/questions/export/{fmt}?subject=Agriculture")
+        assert e.status_code == 200 and "loam soil suits" in e.text and "attachment" in e.headers["content-disposition"]
+    rec = [x for x in client.get("/api/questions/export/json").json()["questions"] if x["id"] == qid][0]
+    assert rec["reference_answer"].startswith("Loam") and len(rec["rubric"]) == 2 and rec["answer_is_official"] is False
+    assert client.get("/api/questions/export/xml").status_code == 400

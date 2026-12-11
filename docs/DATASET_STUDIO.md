@@ -29,3 +29,8 @@ Dataset Studio turns your documents into benchmark questions with free local mod
 | `MARKS_NOT_PRINTED` | The paper does not print the marks. Set them yourself; they are never invented. |
 
 Only **Approved** questions can enter a published benchmark.
+
+## Export and import (added 2026-12-11)
+- **Export**: Questions & review → *Export (current filters)*: CSV (opens in Excel), JSONL or JSON. Each row has the question, latest reference answer, rubric, record label, review status, source document/pages and permission status. API: `GET /api/questions/export/{csv|jsonl|json}?status=&subject=&origin=&record_label=&document_id=`.
+- **Import**: Dataset Studio → *Import*. Paste or load JSON/JSONL written elsewhere (by a teacher, or by Claude in a Claude Code session). Imported questions are drafts (`PENDING_REVIEW`) and never auto-approved. Items are skipped if they're duplicates, copy the source text verbatim, or come from a source without adaptation permission. API: `POST /api/questions/import-json`.
+- **Claude-authored sets** live in `datasets/claude_authored/`. The first is `agriculture_form2_pilot.json`: 28 questions from Form 2 Agriculture Notes, pp. 1–11, already imported for review.
