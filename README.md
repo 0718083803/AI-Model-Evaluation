@@ -27,6 +27,16 @@ Model files are not included. In **Model Laboratory**, import a local `.gguf` or
 
 The frontend is pre-built (`frontend/dist`), so Node.js is not needed to run the app. To change the UI: `cd frontend && npm install && npm run build`.
 
+## Ten-question smoke test
+
+After the first launch has created `data\`, run this once from the repository root to add the published `QWEN_0.5B_SMOKE_TEST_V1` benchmark (10 questions, 200 marks, validation split):
+
+```bat
+backend\.venv\Scripts\python.exe scripts\create_smoke_dataset.py
+```
+
+Then in **Evaluation Centre**: select the installed Qwen model, benchmark `QWEN_0.5B_SMOKE_TEST_V1`, split `validation`, temperature 0.2, max tokens 256, context 2048, seed 42, one repeat. After the run, open **Results** for per-response evidence and human review. The reference outcome is documented in `reports/QWEN_0.5B_SMOKE_TEST_V1_REPORT.md`.
+
 ## Typical workflow
 
 1. **Document Library** → choose your study-materials folder → *Scan & classify*. Review each proposed classification and record permissions. Approve documents.
