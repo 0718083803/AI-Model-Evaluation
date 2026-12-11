@@ -1,0 +1,30 @@
+# Dataset Studio guide
+
+Dataset Studio turns your documents into benchmark questions with free local models. Everything stays on this computer.
+
+## Before you start
+
+1. **Record permissions** for each source document in the Document Library. Generation is blocked when permission is `UNKNOWN`. "Publicly downloadable" is not permission: for `PUBLIC_DOWNLOAD_ONLY`, `RESTRICTED` and `PERMISSION_GRANTED`, tick the specific use (adaptation for textbooks, extraction for exam papers).
+2. **Install a model** in Model Laboratory (for example Qwen2.5-0.5B-Instruct Q4_K_M) and run its test prompt.
+3. **Free memory.** The model picker shows estimated RAM, the safety margin and free RAM. If it says "Will not start", close programs or unload other models.
+
+## Tabs
+
+- **Questions & review**: filter, select and review questions. "Propose answers & rubrics" runs a batch on the selected questions. The review view shows the record label, source permission, verification results and the source page text. It also has the decisions *Visual checked & transcribed* and *Answer checked* (both require a comment).
+- **From examination papers**: deterministic extraction (no model).
+- **Exam answers (local model)**: proposes worked answers and marking guides for one paper's extracted questions. Questions with missing visuals or incomplete text are skipped and flagged.
+- **From textbooks (local model)**: choose pages, chapter or keyword. **Preview extraction** shows the passages and their text quality before any model runs. Then create the batch.
+- **Batches**: progress, per-passage status, metrics and problems. *Resume* continues a paused or interrupted batch, *Retry failed only* reruns failures, *Pause* stops after the current item, *Cancel* stops immediately. Batches pause after "Items per run" items.
+- **Model comparison**: how well each model performed at dataset generation. This is not a tutor-quality ranking.
+
+## Labels and flags
+
+| Label / flag | Meaning |
+|---|---|
+| `SYNTHETIC_BENCHMARK_QUESTION` | Original question written from a textbook. Not an official exam question. |
+| `SOURCE_EXAM_QUESTION` | Question extracted from a real paper. Any answer is a proposal, not an official scheme. |
+| `NEEDS_SOURCE_VISUAL_REVIEW` | Depends on a diagram/table that the text does not contain. |
+| `ANSWER_UNCERTAIN` | The model was unsure or information was missing. Check carefully. |
+| `MARKS_NOT_PRINTED` | The paper does not print the marks. Set them yourself; they are never invented. |
+
+Only **Approved** questions can enter a published benchmark.

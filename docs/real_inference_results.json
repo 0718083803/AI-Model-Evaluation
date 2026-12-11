@@ -1,0 +1,506 @@
+{
+  "started": "2026-12-11 09:46:25",
+  "hardware_before": {
+    "os": "Windows 11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "cpu_logical": 12,
+    "cpu_physical": 6,
+    "ram_total_mb": 7400,
+    "ram_available_mb": 720,
+    "python": "3.14.7",
+    "gpu": "not detected (GPU detection is not implemented; set GPU offload manually if your llama.cpp build supports it)"
+  },
+  "steps": {
+    "1_model_file": {
+      "path": "C:\\Users\\HomePC\\Documents\\OFFLINE AI BENCHMARK PLATFORM\\Claude outputs\\Nexora-Eval-Lab\\Nexora-Eval-Lab\\data\\models\\Qwen__Qwen2.5-0.5B-Instruct-GGUF\\qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "size_bytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "status": "present",
+      "verification_status": "metadata_ok",
+      "architecture": "qwen2",
+      "quantization": "Q4_K_M",
+      "context_length": 32768,
+      "parameter_count": 630167424,
+      "chat_template": true
+    },
+    "2_resource_gate": {
+      "skipped": "Reusing the llama-server that is already running with this exact model file; no new model process was started.",
+      "server": "http://127.0.0.1:64640",
+      "server_pid": 23504,
+      "server_meta": {
+        "vocab_type": 2,
+        "n_vocab": 151936,
+        "n_ctx": 4096,
+        "n_ctx_train": 32768,
+        "n_embd": 896,
+        "n_params": 630167424,
+        "size": 485452288,
+        "ftype": "Q4_K - Medium"
+      },
+      "server_rss_mb": 397,
+      "ram_available_mb": 724
+    },
+    "3_load_and_generate": {
+      "load_time_ms": 0,
+      "text": "Transpiration is the process of water vapor escaping from plants and other organisms through their leaves or stems, which helps regulate temperature and moisture levels in the environment.",
+      "latency_ms": 1723.2566000002407,
+      "ttft_ms": 637.4492000004466,
+      "prompt_tokens": 45,
+      "completion_tokens": 32,
+      "tokens_per_s": 28.560662386252552,
+      "peak_rss_mb": 421,
+      "finish_reason": "stop",
+      "loaded": null
+    },
+    "4_json_mode": {
+      "text": "{\n\"capital\": \"Helowo\",\n\"country\": \"Zimbabwe\"\n}",
+      "parsed": {
+        "capital": "Helowo",
+        "country": "Zimbabwe"
+      },
+      "valid_json": true,
+      "latency_ms": 1160.8337999996365
+    },
+    "5_cancellation": {
+      "cancelled": true,
+      "seconds_until_stop": 1.04,
+      "server_alive_after": true
+    },
+    "6_textbook_generation": {
+      "result": {
+        "batch_id": "gb_6ec5747e41484cf29684",
+        "status": "completed_with_failures",
+        "chunks": 2,
+        "failed": 2,
+        "questions_created": 0,
+        "message": "Completed; 2 item(s) failed (retry failed only). 0 question(s) created."
+      },
+      "seconds": 20.6,
+      "chunks": [
+        {
+          "ref": "p.1 \u00b61 \u2013 p.1 \u00b63",
+          "status": "failed",
+          "error": "_OutputError: no valid questions in model output ({'items': 1, 'structural_rejects': 0, 'duplicates': 0, 'copied': 1, 'accepted': 0})",
+          "metrics": {
+            "latency_ms": 10634.049700000105,
+            "ttft_ms": 6476.756600000044,
+            "prompt_tokens": 740,
+            "completion_tokens": 161,
+            "tokens_per_s": 38.50241025088171,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true,
+            "items": 1,
+            "structural_rejects": 0,
+            "duplicates": 0,
+            "copied": 1,
+            "accepted": 0
+          },
+          "structural_issues": [
+            {
+              "code": "copied_example",
+              "severity": "error",
+              "message": "copied the format example from the prompt; rejected",
+              "item": 0
+            }
+          ]
+        },
+        {
+          "ref": "p.2 \u00b61 \u2013 p.2 \u00b63",
+          "status": "failed",
+          "error": "_OutputError: no valid questions in model output ({'items': 1, 'structural_rejects': 0, 'duplicates': 0, 'copied': 1, 'accepted': 0})",
+          "metrics": {
+            "latency_ms": 9884.907900000144,
+            "ttft_ms": 5963.44610000051,
+            "prompt_tokens": 714,
+            "completion_tokens": 158,
+            "tokens_per_s": 40.04183734393567,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true,
+            "items": 1,
+            "structural_rejects": 0,
+            "duplicates": 0,
+            "copied": 1,
+            "accepted": 0
+          },
+          "structural_issues": [
+            {
+              "code": "copied_example",
+              "severity": "error",
+              "message": "copied the format example from the prompt; rejected",
+              "item": 0
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    "7_exam_answer_generation": {
+      "import": {
+        "created": 5,
+        "skipped_existing": 0,
+        "permission_note": "permitted (ORIGINAL_USER_CREATED)"
+      },
+      "result": {
+        "batch_id": "gb_c720eb4d51724d32aeb8",
+        "status": "completed",
+        "chunks": 5,
+        "done": 4,
+        "blocked": 1,
+        "questions_created": 0,
+        "message": "Completed. 0 question(s) created.",
+        "drafted": 4,
+        "failed": 0
+      },
+      "seconds": 41.7,
+      "chunks": [
+        {
+          "ref": "Q1(a) p.1",
+          "status": "done",
+          "error": null,
+          "metrics": {
+            "latency_ms": 10608.182800000577,
+            "ttft_ms": 4476.926000000276,
+            "prompt_tokens": 539,
+            "completion_tokens": 258,
+            "tokens_per_s": 41.9198030128105,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true
+          }
+        },
+        {
+          "ref": "Q1(b) p.1",
+          "status": "done",
+          "error": null,
+          "metrics": {
+            "latency_ms": 11101.872400000502,
+            "ttft_ms": 4435.2287000001525,
+            "prompt_tokens": 542,
+            "completion_tokens": 251,
+            "tokens_per_s": 37.50449303826598,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true
+          }
+        },
+        {
+          "ref": "Q2 p.1",
+          "status": "done",
+          "error": null,
+          "metrics": {
+            "latency_ms": 10382.252700000208,
+            "ttft_ms": 5074.871599999824,
+            "prompt_tokens": 550,
+            "completion_tokens": 226,
+            "tokens_per_s": 42.40149238177097,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true
+          }
+        },
+        {
+          "ref": "Q3 p.1",
+          "status": "blocked",
+          "error": "NEEDS_SOURCE_VISUAL_REVIEW: the question depends on a diagram/table that is not available",
+          "metrics": {}
+        },
+        {
+          "ref": "Q4 p.1",
+          "status": "done",
+          "error": null,
+          "metrics": {
+            "latency_ms": 9559.417200000098,
+            "ttft_ms": 4379.502599999796,
+            "prompt_tokens": 555,
+            "completion_tokens": 204,
+            "tokens_per_s": 39.192692319796144,
+            "token_count_method": "reported",
+            "peak_rss_mb": null,
+            "finish_reason": "stop",
+            "json_valid": true
+          }
+        }
+      ],
+      "questions": [
+        {
+          "number": "1(a)",
+          "sub": "(a)",
+          "printed_marks": 2.0,
+          "marks_source": "printed",
+          "original_wording": "Define the term transpiration.",
+          "pages": [
+            1
+          ],
+          "label": "SOURCE_EXAM_QUESTION",
+          "flags": [
+            "ANSWER_UNCERTAIN",
+            "NEEDS_SOURCE_VISUAL_REVIEW"
+          ],
+          "answer": "Transpiration is the process by which water vapor moves from plants to the atmosphere. This occurs when plants take in water from the soil, use it for photosynthesis, and then release it back into the air through stomata (tiny pores on the leaves).",
+          "numeric_answer": null,
+          "correct_option": "A",
+          "rubric": [
+            {
+              "id": "c1",
+              "description": "I have correctly identified that transpiration is a process involving water vapor moving from plants to the atmosphere.",
+              "marks": 1.0
+            }
+          ],
+          "validation": [
+            {
+              "code": "incorrect_marks",
+              "severity": "error",
+              "message": "Rubric criteria sum to 1 but the question is worth 2"
+            },
+            {
+              "code": "visual_review_required",
+              "severity": "error",
+              "message": "An essential diagram/table is not available: a reviewer must check the original paper and mark the visual as reviewed before approval"
+            },
+            {
+              "code": "answer_uncertain",
+              "severity": "warning",
+              "message": "The model was not confident in this answer; check it carefully"
+            }
+          ]
+        },
+        {
+          "number": "1(b)",
+          "sub": "(b)",
+          "printed_marks": 2.0,
+          "marks_source": "printed",
+          "original_wording": "State two conditions that make transpiration faster.",
+          "pages": [
+            1
+          ],
+          "label": "SOURCE_EXAM_QUESTION",
+          "flags": [
+            "ANSWER_UNCERTAIN"
+          ],
+          "answer": "Transpiration is the loss of water vapor from plants through tiny pores called stomata. To make transpiration faster, one could increase the number of stomata on a plant or increase the amount of water available for transpiration.",
+          "numeric_answer": null,
+          "correct_option": null,
+          "rubric": [
+            {
+              "id": "c1",
+              "description": "The question asks about conditions that make transpiration faster. I am not sure how to formulate a condition that makes transpiration faster, as it is not a physical process.",
+              "marks": 1.0
+            }
+          ],
+          "validation": [
+            {
+              "code": "incorrect_marks",
+              "severity": "error",
+              "message": "Rubric criteria sum to 1 but the question is worth 2"
+            },
+            {
+              "code": "answer_uncertain",
+              "severity": "warning",
+              "message": "The model was not confident in this answer; check it carefully"
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "sub": null,
+          "printed_marks": 3.0,
+          "marks_source": "printed",
+          "original_wording": "A car travels 150 metres in 10 seconds. Calculate its average speed.",
+          "pages": [
+            1
+          ],
+          "label": "SOURCE_EXAM_QUESTION",
+          "flags": [
+            "ANSWER_UNCERTAIN"
+          ],
+          "answer": "The average speed of the car is 15 meters per second.",
+          "numeric_answer": null,
+          "correct_option": null,
+          "rubric": [
+            {
+              "id": "c1",
+              "description": "Calculation: The formula for calculating average speed is distance divided by time. I used this formula to find the average speed.",
+              "marks": 1.0
+            }
+          ],
+          "validation": [
+            {
+              "code": "numeric_answer",
+              "severity": "warning",
+              "message": "Calculation question has no numeric answer for deterministic marking"
+            },
+            {
+              "code": "incorrect_marks",
+              "severity": "error",
+              "message": "Rubric criteria sum to 1 but the question is worth 3"
+            },
+            {
+              "code": "answer_uncertain",
+              "severity": "warning",
+              "message": "The model was not confident in this answer; check it carefully"
+            }
+          ]
+        },
+        {
+          "number": "3",
+          "sub": null,
+          "printed_marks": 2.0,
+          "marks_source": "printed",
+          "original_wording": "Name the parts labelled P and Q in Figure 3.1.",
+          "pages": [
+            1
+          ],
+          "label": "SOURCE_EXAM_QUESTION",
+          "flags": [
+            "references_figure_or_table",
+            "NEEDS_SOURCE_VISUAL_REVIEW"
+          ],
+          "answer": null,
+          "numeric_answer": null,
+          "correct_option": null,
+          "rubric": null,
+          "validation": [
+            {
+              "code": "missing_answer",
+              "severity": "error",
+              "message": "No reference answer"
+            },
+            {
+              "code": "empty_rubric",
+              "severity": "error",
+              "message": "Marking rubric is empty"
+            },
+            {
+              "code": "unsupported_diagram",
+              "severity": "warning",
+              "message": "Question references a figure/table that the tested model cannot see"
+            },
+            {
+              "code": "visual_review_required",
+              "severity": "error",
+              "message": "An essential diagram/table is not available: a reviewer must check the original paper and mark the visual as reviewed before approval"
+            }
+          ]
+        },
+        {
+          "number": "4",
+          "sub": null,
+          "printed_marks": null,
+          "marks_source": null,
+          "original_wording": "Which vessels carry water up the stem of a plant?",
+          "pages": [
+            1
+          ],
+          "label": "SOURCE_EXAM_QUESTION",
+          "flags": [
+            "marks_missing",
+            "MARKS_NOT_PRINTED",
+            "ANSWER_UNCERTAIN"
+          ],
+          "answer": "B) Xylem",
+          "numeric_answer": null,
+          "correct_option": "B",
+          "rubric": [
+            {
+              "id": "c1",
+              "description": "The question asks about vessels that carry water up the stem of a plant. I have identified option B as the correct answer.",
+              "marks": 0.0
+            }
+          ],
+          "validation": [
+            {
+              "code": "incorrect_marks",
+              "severity": "error",
+              "message": "Marks are missing or not positive"
+            },
+            {
+              "code": "answer_uncertain",
+              "severity": "warning",
+              "message": "The model was not confident in this answer; check it carefully"
+            },
+            {
+              "code": "marks_not_printed",
+              "severity": "warning",
+              "message": "Marks were not printed on the paper; a reviewer must confirm them (never invented)"
+            }
+          ]
+        }
+      ]
+    },
+    "8_model_comparison_row": {
+      "rows": [
+        {
+          "model": "Qwen2.5 0.5B Instruct Q4_K_M [llamacpp_server]",
+          "model_id": "mdl_7aa49088d9cb460ea2ca",
+          "task": "exam_answers",
+          "is_dry_run": false,
+          "attempted": 4,
+          "requests": 4,
+          "failed_requests": 0,
+          "task_completion_rate": 1.0,
+          "json_validity_rate": 1.0,
+          "structural_validity_rate": null,
+          "validation_clean_rate": 0.0,
+          "human_reviewed": 0,
+          "human_approved": 0,
+          "human_rejected": 0,
+          "human_needs_revision": 0,
+          "approval_rate": null,
+          "verifications": 0,
+          "verifier_agreement_rate": null,
+          "mean_latency_ms": 10412.9,
+          "mean_tokens_per_s": 40.3,
+          "peak_rss_mb": null,
+          "questions": 4,
+          "blocked_items": 1
+        },
+        {
+          "model": "Qwen2.5 0.5B Instruct Q4_K_M [llamacpp_server]",
+          "model_id": "mdl_7aa49088d9cb460ea2ca",
+          "task": "textbook",
+          "is_dry_run": false,
+          "attempted": 2,
+          "requests": 2,
+          "failed_requests": 2,
+          "task_completion_rate": 0.0,
+          "json_validity_rate": 1.0,
+          "structural_validity_rate": 0.0,
+          "validation_clean_rate": null,
+          "human_reviewed": 0,
+          "human_approved": 0,
+          "human_rejected": 0,
+          "human_needs_revision": 0,
+          "approval_rate": null,
+          "verifications": 0,
+          "verifier_agreement_rate": null,
+          "mean_latency_ms": 10259.5,
+          "mean_tokens_per_s": 39.3,
+          "peak_rss_mb": null,
+          "questions": 0,
+          "blocked_items": 0
+        }
+      ]
+    }
+  },
+  "server_rss_mb_after": 509,
+  "hardware_after": {
+    "os": "Windows 11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "cpu_logical": 12,
+    "cpu_physical": 6,
+    "ram_total_mb": 7400,
+    "ram_available_mb": 791,
+    "python": "3.14.7",
+    "gpu": "not detected (GPU detection is not implemented; set GPU offload manually if your llama.cpp build supports it)"
+  },
+  "finished": "2026-12-11 09:47:33"
+}
