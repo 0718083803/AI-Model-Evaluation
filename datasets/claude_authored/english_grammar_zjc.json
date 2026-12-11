@@ -1,0 +1,2049 @@
+{
+  "generated_by": "Claude Opus 5.5 (written in a Claude Code session from ZJC_Basic-English-Grammar-2-1.pdf, pp. 8-153)",
+  "default_document": "ZJC_Basic-English-Grammar-2-1.pdf",
+  "note": "Original grammar questions covering nouns, pronouns, adjectives, determiners, verbs and tenses, auxiliaries, adverbs, prepositions, conjunctions, sentences, direct/indirect speech and punctuation, set in Zimbabwean contexts; book errors noted: 'Hindu' is listed as a language (should be Hindi), 'Will I carry the bag for you?' is given as a standard offer (standard English uses 'Shall I'), and the stated adjective order (size before quality) contradicts its own examples.",
+  "questions": [
+    {
+      "question_text": "Write the plural form of each of these nouns: (a) knife (b) potato (c) monkey (d) sheep.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Nouns",
+      "subtopic": "Plural nouns",
+      "source_pages": [
+        13,
+        14,
+        15
+      ],
+      "reference_answer": "(a) knives (b) potatoes (c) monkeys (d) sheep",
+      "rubric": [
+        {
+          "description": "knives (f/fe changes to v + es/s)",
+          "marks": 1
+        },
+        {
+          "description": "potatoes",
+          "marks": 1
+        },
+        {
+          "description": "monkeys (vowel before y, just add s)",
+          "marks": 1
+        },
+        {
+          "description": "sheep (same as singular)",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "monkies",
+        "sheeps",
+        "potatos",
+        "knifes"
+      ]
+    },
+    {
+      "question_text": "Rewrite this sentence, correcting the three wrongly formed plural nouns: \"The herdboy counted the sheeps and the calfs before driving the oxes to the dip tank.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Nouns",
+      "subtopic": "Plural nouns",
+      "source_pages": [
+        14,
+        15
+      ],
+      "reference_answer": "The herdboy counted the sheep and the calves before driving the oxen to the dip tank.",
+      "rubric": [
+        {
+          "description": "sheeps corrected to sheep",
+          "marks": 1
+        },
+        {
+          "description": "calfs corrected to calves",
+          "marks": 1
+        },
+        {
+          "description": "oxes corrected to oxen",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill each gap with is or are and explain your choice in each case.\n(a) \"Our school choir ___ singing at the Heroes' Day ceremony this year.\"\n(b) \"The choir ___ arguing among themselves about who should lead the song.\"",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Nouns",
+      "subtopic": "Collective nouns",
+      "source_pages": [
+        18,
+        55
+      ],
+      "reference_answer": "(a) is — the choir is acting together as one single unit, so a singular verb is used. (b) are — the members of the choir are acting as separate individuals (arguing with each other, 'themselves'), so a plural verb is used.",
+      "rubric": [
+        {
+          "description": "(a) is",
+          "marks": 1
+        },
+        {
+          "description": "explains that the group acts as one unit → singular verb",
+          "marks": 1
+        },
+        {
+          "description": "(b) are",
+          "marks": 1
+        },
+        {
+          "description": "explains that members act as individuals → plural verb",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Rewrite each phrase using the possessive form with an apostrophe: (a) the desks of the pupils (b) the toys of the children (c) the farm that belongs to both Tendai and Rudo.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Nouns",
+      "subtopic": "The possessive form of nouns",
+      "source_pages": [
+        23,
+        24
+      ],
+      "reference_answer": "(a) the pupils' desks (b) the children's toys (c) Tendai and Rudo's farm",
+      "rubric": [
+        {
+          "description": "the pupils' desks (apostrophe after the s of a regular plural)",
+          "marks": 1
+        },
+        {
+          "description": "the children's toys ('s after a plural not ending in s)",
+          "marks": 1
+        },
+        {
+          "description": "Tendai and Rudo's farm ('s only on the second name for joint ownership)",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "the pupil's desks",
+        "the childrens' toys",
+        "Tendai's and Rudo's farm (this suggests two separate farms)"
+      ]
+    },
+    {
+      "question_text": "Give the feminine form of each of these nouns: (a) nephew (b) bull (c) actor (d) ram.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Nouns",
+      "subtopic": "Masculine and feminine nouns",
+      "source_pages": [
+        21
+      ],
+      "reference_answer": "(a) niece (b) cow (c) actress (d) ewe",
+      "rubric": [
+        {
+          "description": "niece and cow both correct",
+          "marks": 1
+        },
+        {
+          "description": "actress and ewe both correct",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Write a or an before each noun and give the reason for the choice in (b) and (c): (a) ___ orange (b) ___ hour (c) ___ uniform (d) ___ elephant.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Nouns",
+      "subtopic": "Articles with singular nouns",
+      "source_pages": [
+        12,
+        45
+      ],
+      "reference_answer": "(a) an orange (b) an hour — the h is silent, so the word begins with a vowel sound (c) a uniform — the u is pronounced like 'you', a consonant sound (d) an elephant",
+      "rubric": [
+        {
+          "description": "an orange and an elephant both correct",
+          "marks": 1
+        },
+        {
+          "description": "an hour",
+          "marks": 1
+        },
+        {
+          "description": "reason: silent h / vowel sound",
+          "marks": 1
+        },
+        {
+          "description": "a uniform with reason: u sounds like 'you' (consonant sound)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Choose the correct pronoun: \"Chipo and ___ walked to the market in Chitungwiza.\"",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Pronouns",
+      "subtopic": "Personal pronouns",
+      "source_pages": [
+        25,
+        26
+      ],
+      "reference_answer": "B — 'I' is the subject pronoun; the pronoun here is part of the subject of 'walked'.",
+      "options": {
+        "A": "me",
+        "B": "I",
+        "C": "myself",
+        "D": "mine"
+      },
+      "correct_option": "B",
+      "rubric": []
+    },
+    {
+      "question_text": "Find and correct the three pronoun errors in this sentence: \"Farai and me swept the classroom by ourself, and the teacher thanked we.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Pronouns",
+      "subtopic": "Personal and reflexive pronouns",
+      "source_pages": [
+        25,
+        26,
+        27
+      ],
+      "reference_answer": "Farai and I swept the classroom by ourselves, and the teacher thanked us.",
+      "rubric": [
+        {
+          "description": "me → I (subject pronoun)",
+          "marks": 1
+        },
+        {
+          "description": "ourself → ourselves (plural reflexive)",
+          "marks": 1
+        },
+        {
+          "description": "we → us (object pronoun)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Complete each question with who or whom and state the rule that decides your choice.\n(a) \"___ scored the winning goal for Dynamos?\"\n(b) \"To ___ did you give the letter?\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Pronouns",
+      "subtopic": "Interrogative pronouns",
+      "source_pages": [
+        29
+      ],
+      "reference_answer": "(a) Who — it is the subject of the verb 'scored', and whom cannot be used as a subject. (b) whom — it comes directly after the preposition 'to', and when the preposition is placed before the interrogative pronoun you must use whom.",
+      "rubric": [
+        {
+          "description": "(a) Who",
+          "marks": 1
+        },
+        {
+          "description": "(b) whom",
+          "marks": 1
+        },
+        {
+          "description": "rule: who for subject; whom as object / directly after a preposition",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Replace the words in brackets with a possessive pronoun: (a) \"This bicycle is (Nyasha's — Nyasha is a girl).\" (b) \"Those seats are (belonging to us).\" (c) \"The red hoe is (belonging to the two brothers).\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Pronouns",
+      "subtopic": "Possessive pronouns",
+      "source_pages": [
+        28
+      ],
+      "reference_answer": "(a) This bicycle is hers. (b) Those seats are ours. (c) The red hoe is theirs.",
+      "rubric": [
+        {
+          "description": "hers",
+          "marks": 1
+        },
+        {
+          "description": "ours",
+          "marks": 1
+        },
+        {
+          "description": "theirs",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "her's",
+        "our's",
+        "their's"
+      ]
+    },
+    {
+      "question_text": "Fill in the demonstratives: \"___ (near) mangoes in my basket are ripe, but ___ (far) ones up in the tree are still green.\" Then state the rule for choosing between this/these and that/those.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Pronouns",
+      "subtopic": "Demonstratives",
+      "source_pages": [
+        28,
+        47
+      ],
+      "reference_answer": "These mangoes in my basket are ripe, but those ones up in the tree are still green. Rule: this (singular) and these (plural) refer to things near the speaker; that (singular) and those (plural) refer to things farther away.",
+      "rubric": [
+        {
+          "description": "These",
+          "marks": 1
+        },
+        {
+          "description": "those",
+          "marks": 1
+        },
+        {
+          "description": "rule: this/these near, that/those far (singular vs plural)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Put the adjectives in brackets in the usual order: (a) a (clay, red, small) pot (b) a (cotton, blue, long) skirt.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adjectives",
+      "subtopic": "The order of adjectives",
+      "source_pages": [
+        34
+      ],
+      "reference_answer": "(a) a small red clay pot (b) a long blue cotton skirt — size comes before colour, and the substance (material) comes after colour, next to the noun.",
+      "rubric": [
+        {
+          "description": "a small red clay pot",
+          "marks": 1
+        },
+        {
+          "description": "a long blue cotton skirt",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Give the comparative and superlative forms of: (a) big (b) busy (c) beautiful (d) good.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adjectives",
+      "subtopic": "The comparison of adjectives",
+      "source_pages": [
+        41,
+        42
+      ],
+      "reference_answer": "(a) bigger, biggest (b) busier, busiest (c) more beautiful, most beautiful (d) better, best",
+      "rubric": [
+        {
+          "description": "bigger, biggest (double the consonant)",
+          "marks": 1
+        },
+        {
+          "description": "busier, busiest (y → i)",
+          "marks": 1
+        },
+        {
+          "description": "more beautiful, most beautiful",
+          "marks": 1
+        },
+        {
+          "description": "better, best (irregular)",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "biger",
+        "busyer",
+        "beautifuller",
+        "gooder/goodest"
+      ]
+    },
+    {
+      "question_text": "Complete each sentence with the correct adjective formed from the verb in brackets, and explain the difference between the two forms: (a) \"The Warriors' match was very ___ (excite).\" (b) \"The ___ (excite) fans sang all the way home.\"",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adjectives",
+      "subtopic": "Adjective endings (-ing and -ed)",
+      "source_pages": [
+        37,
+        38
+      ],
+      "reference_answer": "(a) exciting (b) excited. The -ing adjective (present participle) describes the thing that causes the feeling — the match caused excitement. The -ed adjective (past participle) describes the person who has the feeling — the fans felt excitement.",
+      "rubric": [
+        {
+          "description": "exciting",
+          "marks": 1
+        },
+        {
+          "description": "excited",
+          "marks": 1
+        },
+        {
+          "description": "-ing describes the cause; -ed describes the person who feels it",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Form an adjective from each noun: (a) wood (b) danger (c) care (d) wool.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Adjectives",
+      "subtopic": "Adjective endings",
+      "source_pages": [
+        36,
+        38
+      ],
+      "reference_answer": "(a) wooden (b) dangerous (c) careful (also accept careless) (d) woollen (US spelling: woolen)",
+      "rubric": [
+        {
+          "description": "wooden",
+          "marks": 1
+        },
+        {
+          "description": "dangerous",
+          "marks": 1
+        },
+        {
+          "description": "careful or careless",
+          "marks": 1
+        },
+        {
+          "description": "woollen / woolen",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "careless for (c)",
+        "woolen for (d)"
+      ],
+      "common_misconceptions": [
+        "a wood spoon",
+        "a wool jersey (wood and wool take -en as adjectives)"
+      ]
+    },
+    {
+      "question_text": "Rewrite each phrase using a hyphenated adjective phrase before the noun: (a) a boy who is twelve years old (b) a building that has ten storeys.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adjectives",
+      "subtopic": "Adjective phrases",
+      "source_pages": [
+        43
+      ],
+      "reference_answer": "(a) a twelve-year-old boy (b) a ten-storey building (US spelling: a ten-story building). The noun inside the hyphenated phrase stays singular.",
+      "rubric": [
+        {
+          "description": "a twelve-year-old boy (hyphens, singular 'year')",
+          "marks": 1
+        },
+        {
+          "description": "a ten-storey (ten-story) building",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "a twelve-years-old boy",
+        "a ten-storeys building"
+      ]
+    },
+    {
+      "question_text": "Fill in a, an or the: \"Rudo bought ___ egg and ___ loaf of bread at the tuck-shop. When she got home she found that ___ egg was rotten.\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Determiners",
+      "subtopic": "The articles",
+      "source_pages": [
+        45,
+        46
+      ],
+      "reference_answer": "Rudo bought an egg and a loaf of bread at the tuck-shop. When she got home she found that the egg was rotten.",
+      "rubric": [
+        {
+          "description": "an egg (vowel sound)",
+          "marks": 1
+        },
+        {
+          "description": "a loaf",
+          "marks": 1
+        },
+        {
+          "description": "the egg (already known to the listener)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Choose the correct determiner: \"There is only ___ water left in the tank, so we must use it carefully.\"",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Determiners",
+      "subtopic": "Quantifying determiners",
+      "source_pages": [
+        48,
+        49
+      ],
+      "reference_answer": "C — water has no exact number (it is uncountable), so 'a little' is used; few, many and several are used only with plural nouns.",
+      "options": {
+        "A": "a few",
+        "B": "many",
+        "C": "a little",
+        "D": "several"
+      },
+      "correct_option": "C",
+      "rubric": []
+    },
+    {
+      "question_text": "Choose the correct word in each bracket: (a) \"There were (fewer/less) learners in class today because of the rain.\" (b) \"We have (fewer/less) maize-meal than last month.\" (c) \"How (many/much) goats does your uncle keep?\" (d) \"How (many/much) homework did you get?\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Determiners",
+      "subtopic": "Quantifying determiners",
+      "source_pages": [
+        48,
+        49
+      ],
+      "reference_answer": "(a) fewer (b) less (c) many (d) much. Fewer and many go with plural (countable) nouns such as learners and goats; less and much go with nouns of no exact number such as maize-meal and homework.",
+      "rubric": [
+        {
+          "description": "fewer",
+          "marks": 1
+        },
+        {
+          "description": "less",
+          "marks": 1
+        },
+        {
+          "description": "many",
+          "marks": 1
+        },
+        {
+          "description": "much",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Name the kind of determiner (article, demonstrative, quantifying, interrogative, possessive or number) for each underlined word in: \"WHICH bus will take THOSE FIVE passengers to THEIR village?\"",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Determiners",
+      "subtopic": "Kinds of determiners",
+      "source_pages": [
+        47,
+        50,
+        51
+      ],
+      "reference_answer": "Which — interrogative determiner; those — demonstrative determiner; five — number; their — possessive determiner.",
+      "rubric": [
+        {
+          "description": "Which: interrogative",
+          "marks": 1
+        },
+        {
+          "description": "those: demonstrative",
+          "marks": 1
+        },
+        {
+          "description": "five: number",
+          "marks": 1
+        },
+        {
+          "description": "their: possessive",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Write the third person singular (he/she/it) form of each verb: (a) watch (b) carry (c) play (d) go.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Subject and verb agreement",
+      "source_pages": [
+        54,
+        55
+      ],
+      "reference_answer": "(a) watches (b) carries (c) plays (d) goes",
+      "rubric": [
+        {
+          "description": "watches",
+          "marks": 1
+        },
+        {
+          "description": "carries",
+          "marks": 1
+        },
+        {
+          "description": "plays",
+          "marks": 1
+        },
+        {
+          "description": "goes",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "carrys",
+        "plaies",
+        "gos"
+      ]
+    },
+    {
+      "question_text": "Choose the correct verb: \"My mother and my aunt ___ vegetables at Mbare Musika every Saturday.\"",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Subject and verb agreement",
+      "source_pages": [
+        55
+      ],
+      "reference_answer": "B — the subject 'my mother and my aunt' is plural, so the plural verb 'sell' (no s) is used.",
+      "options": {
+        "A": "sells",
+        "B": "sell",
+        "C": "selling",
+        "D": "is sell"
+      },
+      "correct_option": "B",
+      "rubric": []
+    },
+    {
+      "question_text": "A learner wrote: \"Look! The baby cries in the next room.\" Correct the sentence and explain why your tense is the right one.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Simple present and present progressive",
+      "source_pages": [
+        59,
+        64
+      ],
+      "reference_answer": "Correct: \"Look! The baby is crying in the next room.\" The action is happening now and is still continuing, so the present progressive (am/is/are + -ing) is needed. The simple present is used for actions that happen regularly, sometimes or never, and for facts, not for an action in progress at the moment of speaking.",
+      "rubric": [
+        {
+          "description": "is crying",
+          "marks": 1
+        },
+        {
+          "description": "present progressive for an action happening now/continuing",
+          "marks": 1
+        },
+        {
+          "description": "simple present is for habits/regular actions or facts",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Write the simple past tense of each verb: (a) stop (b) cry (c) bake (d) visit.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The simple past tense",
+      "source_pages": [
+        66
+      ],
+      "reference_answer": "(a) stopped (b) cried (c) baked (d) visited",
+      "rubric": [
+        {
+          "description": "stopped (double the consonant)",
+          "marks": 1
+        },
+        {
+          "description": "cried (y → i + ed)",
+          "marks": 1
+        },
+        {
+          "description": "baked (add d after e)",
+          "marks": 1
+        },
+        {
+          "description": "visited (no doubling)",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "stoped",
+        "cryed",
+        "bakeed",
+        "visitted"
+      ]
+    },
+    {
+      "question_text": "Rewrite this sentence, correcting the four wrong past tense verbs: \"Yesterday Nyasha goed to the market, buyed tomatoes and catched a kombi home, but she losed her purse.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Irregular verbs",
+      "source_pages": [
+        68
+      ],
+      "reference_answer": "Yesterday Nyasha went to the market, bought tomatoes and caught a kombi home, but she lost her purse.",
+      "rubric": [
+        {
+          "description": "went",
+          "marks": 1
+        },
+        {
+          "description": "bought",
+          "marks": 1
+        },
+        {
+          "description": "caught",
+          "marks": 1
+        },
+        {
+          "description": "lost",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Choose the correct verb: \"Tendai and his sister ___ not at home when the electricity workers came.\"",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "was and were",
+      "source_pages": [
+        67
+      ],
+      "reference_answer": "B — the subject is plural (Tendai and his sister), and the event is in the past, so 'were' is correct.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "is",
+        "D": "be"
+      },
+      "correct_option": "B",
+      "rubric": []
+    },
+    {
+      "question_text": "(a) Join these two sentences using 'when': \"We were eating supper. The electricity went off.\"\n(b) Name the tense of each verb in your answer and explain why the two different tenses are used.",
+      "question_type": "structured",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The past progressive tense",
+      "source_pages": [
+        71
+      ],
+      "reference_answer": "(a) We were eating supper when the electricity went off. (Also: When the electricity went off, we were eating supper.)\n(b) 'were eating' is the past progressive tense; 'went off' is the simple past tense. The past progressive shows the longer action that was already in progress; the simple past shows the shorter action that happened in the middle of it.",
+      "rubric": [
+        {
+          "description": "correctly joined sentence with when",
+          "marks": 1
+        },
+        {
+          "description": "were eating = past progressive",
+          "marks": 1
+        },
+        {
+          "description": "went off = simple past",
+          "marks": 1
+        },
+        {
+          "description": "explanation: action in progress interrupted by a single completed action",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "When the electricity went off, we were eating supper."
+      ]
+    },
+    {
+      "question_text": "A learner wrote: \"I have visited Great Zimbabwe last year.\" Explain what is wrong and give two correct versions.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The present perfect tense",
+      "source_pages": [
+        66,
+        74
+      ],
+      "reference_answer": "The present perfect (have visited) describes action at an indefinite time in the past, or action that continues into the present; it cannot be used with a finished, definite past time such as 'last year'. Correct versions: (1) \"I visited Great Zimbabwe last year.\" (simple past with the time phrase) (2) \"I have visited Great Zimbabwe.\" (present perfect with no definite time).",
+      "rubric": [
+        {
+          "description": "explains present perfect = indefinite past / connected to now",
+          "marks": 1
+        },
+        {
+          "description": "explains it clashes with a definite past time phrase (last year)",
+          "marks": 1
+        },
+        {
+          "description": "I visited Great Zimbabwe last year.",
+          "marks": 1
+        },
+        {
+          "description": "I have visited Great Zimbabwe (before/once).",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book explains the present perfect as action in the indefinite past but does not state the rule about definite time expressions directly; the answer applies standard grammar."
+    },
+    {
+      "question_text": "Rewrite \"Farai repairs the bicycle.\" (a) using will to show the future, (b) using be going to, and (c) as a negative future sentence with a contraction.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The future tense",
+      "source_pages": [
+        78,
+        79
+      ],
+      "reference_answer": "(a) Farai will repair the bicycle. (b) Farai is going to repair the bicycle. (c) Farai won't repair the bicycle.",
+      "rubric": [
+        {
+          "description": "will repair",
+          "marks": 1
+        },
+        {
+          "description": "is going to repair",
+          "marks": 1
+        },
+        {
+          "description": "won't repair",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill in do or does: (a) \"The twins ___ their homework together every evening.\" (b) \"Our headmaster ___ an inspection of the school every Monday.\" (c) \"___ your sister play netball?\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "do, does and did",
+      "source_pages": [
+        81
+      ],
+      "reference_answer": "(a) do (plural subject) (b) does (singular subject) (c) Does (singular subject 'your sister')",
+      "rubric": [
+        {
+          "description": "do",
+          "marks": 1
+        },
+        {
+          "description": "does",
+          "marks": 1
+        },
+        {
+          "description": "Does",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Make each sentence negative using don't, doesn't or didn't: (a) \"Rudo plays the mbira.\" (b) \"The bus left on time.\" (c) \"We grow tobacco.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Negatives with do, does and did",
+      "source_pages": [
+        82
+      ],
+      "reference_answer": "(a) Rudo doesn't play the mbira. (b) The bus didn't leave on time. (c) We don't grow tobacco. The main verb returns to its base form after don't/doesn't/didn't.",
+      "rubric": [
+        {
+          "description": "doesn't play (base form)",
+          "marks": 1
+        },
+        {
+          "description": "didn't leave (base form)",
+          "marks": 1
+        },
+        {
+          "description": "don't grow",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "Rudo doesn't plays",
+        "The bus didn't left"
+      ]
+    },
+    {
+      "question_text": "Correct the infinitive error in each sentence: (a) \"Father told me sweep the yard.\" (b) \"You must to wear your school tie.\" (c) \"We decided visit our grandparents in Murehwa.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The infinitive",
+      "source_pages": [
+        84,
+        85
+      ],
+      "reference_answer": "(a) Father told me to sweep the yard. (b) You must wear your school tie. (c) We decided to visit our grandparents in Murehwa. After helping verbs such as must the infinitive is used without 'to'; after verbs like tell (+ object) and decide, 'to' + verb is used.",
+      "rubric": [
+        {
+          "description": "told me to sweep",
+          "marks": 1
+        },
+        {
+          "description": "must wear (no to)",
+          "marks": 1
+        },
+        {
+          "description": "decided to visit",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In which sentence is 'swimming' a gerund and in which is it a present participle? Explain how you can tell.\n(a) \"Swimming in Lake Kariba can be dangerous.\"\n(b) \"The boys are swimming in the river.\"",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Gerunds",
+      "source_pages": [
+        64,
+        86
+      ],
+      "reference_answer": "(a) gerund — it is the ing form used as a noun (the subject of the sentence); you can replace 'swimming in Lake Kariba' with 'it' (It can be dangerous). (b) present participle — it is used with 'are' to form the present progressive tense; it cannot be replaced with 'it'.",
+      "rubric": [
+        {
+          "description": "(a) gerund",
+          "marks": 1
+        },
+        {
+          "description": "(b) present participle",
+          "marks": 1
+        },
+        {
+          "description": "test/reason: gerund acts as a noun and can be replaced by 'it'; participle follows am/is/are",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Rewrite the command \"Close the gate.\" (a) as a more polite request, and (b) as a negative command.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Verbs and Tenses",
+      "subtopic": "The imperative form of verbs",
+      "source_pages": [
+        85,
+        86
+      ],
+      "reference_answer": "(a) Please close the gate. (b) Don't close the gate. (or Do not close the gate.)",
+      "rubric": [
+        {
+          "description": "Please close the gate. (or Close the gate, please.)",
+          "marks": 1
+        },
+        {
+          "description": "Don't / Do not close the gate.",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "Close the gate, please.",
+        "Do not close the gate."
+      ]
+    },
+    {
+      "question_text": "Write two short sentences to show that 'run' can be used both as a transitive and as an intransitive verb. Name the object in your transitive sentence.",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Transitive and intransitive verbs",
+      "source_pages": [
+        56
+      ],
+      "reference_answer": "Example answers: Transitive — \"My uncle runs a butchery in Chegutu.\" (object: a butchery). Intransitive — \"My uncle runs around the sports field every morning.\" (no object). Any correct pair is acceptable.",
+      "rubric": [
+        {
+          "description": "correct transitive sentence with run",
+          "marks": 1
+        },
+        {
+          "description": "object correctly named",
+          "marks": 1
+        },
+        {
+          "description": "correct intransitive sentence with no object",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill each gap with the most suitable helping verb from this list: can, may, must, might.\n(a) \"Tariro ___ speak three languages: Shona, Ndebele and English.\" (ability)\n(b) \"___ I leave the classroom, please, Madam?\" (polite permission)\n(c) \"All drivers ___ stop at a red traffic light.\" (rule/obligation)\n(d) \"Take a jersey; it ___ be cold in Nyanga tonight.\" (possibility)",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Auxiliary Verbs",
+      "subtopic": "can, may, must, might",
+      "source_pages": [
+        89,
+        91
+      ],
+      "reference_answer": "(a) can (b) May (c) must (d) might",
+      "rubric": [
+        {
+          "description": "can",
+          "marks": 1
+        },
+        {
+          "description": "May",
+          "marks": 1
+        },
+        {
+          "description": "must",
+          "marks": 1
+        },
+        {
+          "description": "might",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "(d) may is also acceptable for possibility"
+      ]
+    },
+    {
+      "question_text": "What is the speaker doing in the question \"Shall I carry your bag for you, Gogo?\"",
+      "question_type": "multiple_choice",
+      "difficulty": "medium",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Auxiliary Verbs",
+      "subtopic": "shall and should",
+      "source_pages": [
+        90
+      ],
+      "reference_answer": "B — 'Shall I...?' is used to offer to do something for someone.",
+      "options": {
+        "A": "stating an ability",
+        "B": "making an offer",
+        "C": "giving an order",
+        "D": "describing a past habit"
+      },
+      "correct_option": "B",
+      "rubric": []
+    },
+    {
+      "question_text": "Explain the meaning of each underlined verb phrase (phrasal verb): (a) \"Chipo TAKES AFTER her grandmother.\" (b) \"We have RUN OUT OF mealie-meal.\" (c) \"Who LOOKS AFTER the goats when you are at school?\" (d) \"Is your father GETTING OVER his malaria?\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Auxiliary Verbs",
+      "subtopic": "Verb phrases (phrasal verbs)",
+      "source_pages": [
+        92
+      ],
+      "reference_answer": "(a) takes after = looks like / resembles (b) run out of = used all of it, none is left (c) looks after = takes care of (d) getting over = recovering from",
+      "rubric": [
+        {
+          "description": "takes after = resembles/looks like",
+          "marks": 1
+        },
+        {
+          "description": "run out of = used it all up",
+          "marks": 1
+        },
+        {
+          "description": "looks after = takes care of",
+          "marks": 1
+        },
+        {
+          "description": "getting over = recovering from",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Form adverbs from these adjectives: (a) careful (b) happy (c) quick.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Adverbs and Adverb Phrases",
+      "subtopic": "Adverbs of manner",
+      "source_pages": [
+        96
+      ],
+      "reference_answer": "(a) carefully (b) happily (c) quickly",
+      "rubric": [
+        {
+          "description": "carefully",
+          "marks": 1
+        },
+        {
+          "description": "happily (y → i + ly)",
+          "marks": 1
+        },
+        {
+          "description": "quickly",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "happyly",
+        "carefuly"
+      ]
+    },
+    {
+      "question_text": "Say what kind each underlined adverb or adverb phrase is (manner, time, place, frequency or duration):\n(a) \"The water bowser comes to our street WEEKLY.\"\n(b) \"We waited at the clinic FOR THREE HOURS.\"\n(c) \"The goats are grazing OUTSIDE.\"\n(d) \"She answered the visitor POLITELY.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adverbs and Adverb Phrases",
+      "subtopic": "Kinds of adverbs",
+      "source_pages": [
+        96,
+        97,
+        98
+      ],
+      "reference_answer": "(a) frequency (how often) (b) duration (how long) (c) place (where) (d) manner (how)",
+      "rubric": [
+        {
+          "description": "frequency",
+          "marks": 1
+        },
+        {
+          "description": "duration",
+          "marks": 1
+        },
+        {
+          "description": "place",
+          "marks": 1
+        },
+        {
+          "description": "manner",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "A learner wrote: \"Mrs Ncube smiled friendly at the visitors.\" Explain why this is wrong and correct it.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Adverbs and Adverb Phrases",
+      "subtopic": "Words ending in -ly that are adjectives",
+      "source_pages": [
+        96
+      ],
+      "reference_answer": "'Friendly' ends in -ly but it is an adjective, not an adverb, so it cannot describe the verb 'smiled'. Correct versions: \"Mrs Ncube smiled at the visitors in a friendly way.\" or use a true adverb: \"Mrs Ncube smiled warmly at the visitors.\"",
+      "rubric": [
+        {
+          "description": "friendly is an adjective, not an adverb",
+          "marks": 1
+        },
+        {
+          "description": "an adjective cannot describe the verb smiled",
+          "marks": 1
+        },
+        {
+          "description": "acceptable correction (in a friendly way / a true adverb such as warmly)",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "Mrs Ncube smiled kindly at the visitors.",
+        "Mrs Ncube gave the visitors a friendly smile."
+      ]
+    },
+    {
+      "question_text": "Is 'past' a preposition or an adverb in each sentence? Give the reason.\n(a) \"The cows walked past the school.\"\n(b) \"A lorry roared past.\"",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Prepositions and Prepositional Phrases",
+      "subtopic": "Preposition or adverb?",
+      "source_pages": [
+        102
+      ],
+      "reference_answer": "(a) preposition — it is followed by a noun ('the school'), which is its object. (b) adverb — nothing follows it; it simply tells more about the verb 'roared'.",
+      "rubric": [
+        {
+          "description": "(a) preposition",
+          "marks": 1
+        },
+        {
+          "description": "(b) adverb",
+          "marks": 1
+        },
+        {
+          "description": "reason: a preposition is followed by a noun/pronoun object",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill in at, on or in: (a) \"Independence Day is ___ 18 April.\" (b) \"School starts ___ seven o'clock.\" (c) \"Our family listens to the news ___ the evening.\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Prepositions and Prepositional Phrases",
+      "subtopic": "Prepositions of time",
+      "source_pages": [
+        103
+      ],
+      "reference_answer": "(a) on (with dates and days) (b) at (with clock times) (c) in (with parts of the day such as the morning/evening)",
+      "rubric": [
+        {
+          "description": "on",
+          "marks": 1
+        },
+        {
+          "description": "at",
+          "marks": 1
+        },
+        {
+          "description": "in",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Correct the comparison word in each sentence: (a) \"Tendai is as tall than his father.\" (b) \"My uniform is the same like yours.\" (c) \"This road is wider as that one.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Prepositions and Prepositional Phrases",
+      "subtopic": "like, as and than",
+      "source_pages": [
+        105,
+        109
+      ],
+      "reference_answer": "(a) as tall as (b) the same as (c) wider than",
+      "rubric": [
+        {
+          "description": "as tall as",
+          "marks": 1
+        },
+        {
+          "description": "the same as",
+          "marks": 1
+        },
+        {
+          "description": "wider than",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill in the correct preposition: (a) \"Tatenda is very good ___ mathematics.\" (b) \"My little sister is afraid ___ snakes.\" (c) \"Are you interested ___ farming?\" (d) \"Congratulations ___ passing your exams!\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Prepositions and Prepositional Phrases",
+      "subtopic": "Prepositions with adjectives, verbs or nouns",
+      "source_pages": [
+        106
+      ],
+      "reference_answer": "(a) at (b) of (c) in (d) on",
+      "rubric": [
+        {
+          "description": "at",
+          "marks": 1
+        },
+        {
+          "description": "of",
+          "marks": 1
+        },
+        {
+          "description": "in",
+          "marks": 1
+        },
+        {
+          "description": "on",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Fill in and, but or or: (a) \"Would you like sadza ___ rice?\" (b) \"The bus was old ___ comfortable.\" (c) \"We bought maize seed ___ fertiliser.\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Conjunctions",
+      "subtopic": "and, but and or",
+      "source_pages": [
+        110
+      ],
+      "reference_answer": "(a) or (a choice) (b) but (contrasting ideas) (c) and (similar items added together)",
+      "rubric": [
+        {
+          "description": "or",
+          "marks": 1
+        },
+        {
+          "description": "but",
+          "marks": 1
+        },
+        {
+          "description": "and",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Join each pair of sentences using the word in brackets:\n(a) \"Gogo is old. She is very strong.\" (although)\n(b) \"The film was not long. It was not boring.\" (neither ... nor)\n(c) \"Take a raincoat. It might rain.\" (in case)\n(d) \"We left early. We wanted to catch the first bus.\" (so that)",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Conjunctions",
+      "subtopic": "Other conjunctions",
+      "source_pages": [
+        113,
+        115
+      ],
+      "reference_answer": "(a) Although Gogo is old, she is very strong. (b) The film was neither long nor boring. (c) Take a raincoat in case it rains. (d) We left early so that we could catch the first bus.",
+      "rubric": [
+        {
+          "description": "Although Gogo is old, she is very strong.",
+          "marks": 1
+        },
+        {
+          "description": "The film was neither long nor boring.",
+          "marks": 1
+        },
+        {
+          "description": "Take a raincoat in case it rains.",
+          "marks": 1
+        },
+        {
+          "description": "We left early so that we could/would catch the first bus.",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "Gogo is very strong although she is old.",
+        "We left early so that we would catch the first bus."
+      ]
+    },
+    {
+      "question_text": "Which conjunction below is a conjunction of PURPOSE?",
+      "question_type": "multiple_choice",
+      "difficulty": "easy",
+      "marks": 1,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Conjunctions",
+      "subtopic": "Conjunctions of purpose",
+      "source_pages": [
+        114,
+        115
+      ],
+      "reference_answer": "C — 'so that' tells the purpose of an action; 'until' and 'as soon as' are conjunctions of time, and 'wherever' is a conjunction of place.",
+      "options": {
+        "A": "until",
+        "B": "wherever",
+        "C": "so that",
+        "D": "as soon as"
+      },
+      "correct_option": "C",
+      "rubric": []
+    },
+    {
+      "question_text": "Say whether each sentence is declarative, interrogative, exclamatory or imperative:\n(a) \"What a beautiful sunset over Lake Kariba!\"\n(b) \"Shut the gate.\"\n(c) \"Have you visited the Chinhoyi Caves?\"\n(d) \"The Zambezi River flows into the Indian Ocean.\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Sentences",
+      "subtopic": "Four kinds of sentence",
+      "source_pages": [
+        119,
+        120
+      ],
+      "reference_answer": "(a) exclamatory (b) imperative (c) interrogative (d) declarative",
+      "rubric": [
+        {
+          "description": "exclamatory",
+          "marks": 1
+        },
+        {
+          "description": "imperative",
+          "marks": 1
+        },
+        {
+          "description": "interrogative",
+          "marks": 1
+        },
+        {
+          "description": "declarative",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "In \"The headmaster gave Nyasha a prize,\" name the direct object and the indirect object. Then rewrite the sentence so that the indirect object comes after a preposition.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Verbs with two objects",
+      "source_pages": [
+        121
+      ],
+      "reference_answer": "Direct object: a prize (the thing given). Indirect object: Nyasha (the person who receives it). Rewritten: \"The headmaster gave a prize to Nyasha.\"",
+      "rubric": [
+        {
+          "description": "direct object: a prize",
+          "marks": 1
+        },
+        {
+          "description": "indirect object: Nyasha",
+          "marks": 1
+        },
+        {
+          "description": "The headmaster gave a prize to Nyasha.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Is each sentence simple or compound? For a compound sentence, name the conjunction.\n(a) \"It started to rain so we ran into the classroom.\"\n(b) \"Mother sells freezits and sweets at the market.\"\n(c) \"Do you want tea or would you prefer juice?\"",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Simple and compound sentences",
+      "source_pages": [
+        124
+      ],
+      "reference_answer": "(a) compound — two clauses joined by 'so'. (b) simple — one subject and one verb (sells); 'and' only joins two nouns, not two clauses. (c) compound — two clauses joined by 'or'.",
+      "rubric": [
+        {
+          "description": "(a) compound",
+          "marks": 1
+        },
+        {
+          "description": "conjunction so",
+          "marks": 1
+        },
+        {
+          "description": "(b) simple",
+          "marks": 1
+        },
+        {
+          "description": "(c) compound",
+          "marks": 1
+        },
+        {
+          "description": "conjunction or",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "Calling (b) compound just because it contains 'and'."
+      ]
+    },
+    {
+      "question_text": "Correct the verb in the if-clause and state the rule: \"If it will rain tomorrow, we will not go to the sports day.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Conditional sentences",
+      "source_pages": [
+        125
+      ],
+      "reference_answer": "\"If it rains tomorrow, we will not go to the sports day.\" Rule: in this kind of conditional sentence the if-clause uses the simple present tense, and the main clause uses will/shall + infinitive.",
+      "rubric": [
+        {
+          "description": "If it rains tomorrow",
+          "marks": 1
+        },
+        {
+          "description": "rule: simple present in if-clause, will/shall in main clause",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Turn each statement into a yes/no question: (a) \"Tinashe can drive a tractor.\" (b) \"The bus left at six.\" (c) \"Mother sells vegetables.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Questions",
+      "source_pages": [
+        129
+      ],
+      "reference_answer": "(a) Can Tinashe drive a tractor? (b) Did the bus leave at six? (c) Does Mother sell vegetables?",
+      "rubric": [
+        {
+          "description": "Can Tinashe drive a tractor?",
+          "marks": 1
+        },
+        {
+          "description": "Did the bus leave at six? (base form leave)",
+          "marks": 1
+        },
+        {
+          "description": "Does Mother sell vegetables? (base form sell)",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "Did the bus left at six?",
+        "Does Mother sells vegetables?"
+      ]
+    },
+    {
+      "question_text": "Add the correct question tag to each sentence:\n(a) \"You are coming to the match, ___?\"\n(b) \"She hasn't finished her homework, ___?\"\n(c) \"I am your cousin, ___?\"\n(d) \"There is a borehole near the school, ___?\"\n(e) \"Tendai can't swim, ___?\"",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 5,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Question tags",
+      "source_pages": [
+        131
+      ],
+      "reference_answer": "(a) aren't you? (b) has she? (c) aren't I? (d) isn't there? (e) can he?",
+      "rubric": [
+        {
+          "description": "aren't you",
+          "marks": 1
+        },
+        {
+          "description": "has she",
+          "marks": 1
+        },
+        {
+          "description": "aren't I",
+          "marks": 1
+        },
+        {
+          "description": "isn't there",
+          "marks": 1
+        },
+        {
+          "description": "can he",
+          "marks": 1
+        }
+      ],
+      "common_misconceptions": [
+        "amn't I",
+        "is it? for (d)"
+      ]
+    },
+    {
+      "question_text": "A learner asked: \"Who did break the window?\" Correct the question and explain the rule.",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Sentences",
+      "subtopic": "Question-word questions",
+      "source_pages": [
+        129,
+        130
+      ],
+      "reference_answer": "Correct: \"Who broke the window?\" When the question word (who, what, which...) is itself the subject of the sentence, do/does/did is not used to form the question; the verb keeps its normal form (here the simple past 'broke').",
+      "rubric": [
+        {
+          "description": "Who broke the window?",
+          "marks": 1
+        },
+        {
+          "description": "rule: when the wh-word is the subject",
+          "marks": 1
+        },
+        {
+          "description": "do/did is not used",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Change into indirect (reported) speech: Rudo said, \"I am cooking sadza for my brothers.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Indirect speech",
+      "source_pages": [
+        135,
+        136
+      ],
+      "reference_answer": "Rudo said (that) she was cooking sadza for her brothers.",
+      "rubric": [
+        {
+          "description": "pronoun I → she",
+          "marks": 1
+        },
+        {
+          "description": "tense am cooking → was cooking",
+          "marks": 1
+        },
+        {
+          "description": "determiner my → her; no quotation marks",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Change into indirect speech: The teacher asked Tafadzwa, \"Where did you leave your homework?\" (Tafadzwa is a boy.)",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Indirect questions",
+      "source_pages": [
+        137
+      ],
+      "reference_answer": "The teacher asked Tafadzwa where he had left his homework.",
+      "rubric": [
+        {
+          "description": "asked + question word where",
+          "marks": 1
+        },
+        {
+          "description": "statement word order: subject before verb (he had left)",
+          "marks": 1
+        },
+        {
+          "description": "tense backshift did leave → had left",
+          "marks": 1
+        },
+        {
+          "description": "pronouns you/your → he/his; question mark removed",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "The teacher asked Tafadzwa where he left his homework."
+      ],
+      "common_misconceptions": [
+        "The teacher asked Tafadzwa where did he leave his homework?"
+      ]
+    },
+    {
+      "question_text": "Change into indirect speech: Mother asked me, \"Have you fed the chickens?\"",
+      "question_type": "short_answer",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Indirect questions",
+      "source_pages": [
+        137,
+        138
+      ],
+      "reference_answer": "Mother asked (me) if I had fed the chickens. (or: Mother asked whether I had fed the chickens.)",
+      "rubric": [
+        {
+          "description": "if/whether used for a yes/no question",
+          "marks": 1
+        },
+        {
+          "description": "have fed → had fed",
+          "marks": 1
+        },
+        {
+          "description": "you → I; statement word order, no question mark",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "Mother asked me whether I had fed the chickens."
+      ]
+    },
+    {
+      "question_text": "Change into indirect speech: The headmaster said to the learners, \"Do not run in the corridors.\"",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Indirect commands",
+      "source_pages": [
+        136
+      ],
+      "reference_answer": "The headmaster told the learners not to run in the corridors. (ordered / warned are also acceptable)",
+      "rubric": [
+        {
+          "description": "reporting verb told/ordered/warned + the learners",
+          "marks": 1
+        },
+        {
+          "description": "not to run in the corridors",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "The headmaster ordered the learners not to run in the corridors.",
+        "The headmaster warned the learners not to run in the corridors."
+      ]
+    },
+    {
+      "question_text": "Report this sentence in indirect speech and explain why the tense of the verb does not need to change: The geography teacher said, \"The sun rises in the east.\"",
+      "question_type": "explanation",
+      "difficulty": "hard",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Indirect speech",
+      "source_pages": [
+        136
+      ],
+      "reference_answer": "The geography teacher said (that) the sun rises in the east. The tense is not changed because the statement is still true now (a general fact); when reporting something that is still true, the present tense may be kept.",
+      "rubric": [
+        {
+          "description": "The geography teacher said (that) the sun rises in the east.",
+          "marks": 1
+        },
+        {
+          "description": "tense kept as present",
+          "marks": 1
+        },
+        {
+          "description": "reason: the statement is still true / a fact",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "The geography teacher said the sun rose in the east (backshift is also grammatical, but keeping the present is preferred for a permanent fact)."
+      ]
+    },
+    {
+      "question_text": "Change this indirect speech into direct speech, punctuating it correctly: Tatenda asked his mother whether he could go to the football match.",
+      "question_type": "structured",
+      "difficulty": "hard",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Direct and Indirect Speech",
+      "subtopic": "Direct speech",
+      "source_pages": [
+        135,
+        144
+      ],
+      "reference_answer": "Tatenda asked his mother, \"Can I go to the football match?\" (also accept \"May I go...\" or \"Mum, can I go to the football match?\" Tatenda asked.)",
+      "rubric": [
+        {
+          "description": "quotation marks around the exact words",
+          "marks": 1
+        },
+        {
+          "description": "pronoun he → I and could → can/may",
+          "marks": 1
+        },
+        {
+          "description": "question word order (Can I go...)",
+          "marks": 1
+        },
+        {
+          "description": "question mark inside the closing quotation mark; comma/capital letter correct",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "Tatenda asked his mother, \"May I go to the football match?\"",
+        "\"Mum, can I go to the football match?\" Tatenda asked."
+      ]
+    },
+    {
+      "question_text": "Rewrite with correct punctuation and capital letters: yes mrs moyo i have finished my homework said tinashe",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Punctuation",
+      "subtopic": "Quotation marks, commas and capital letters",
+      "source_pages": [
+        141,
+        144,
+        145
+      ],
+      "reference_answer": "\"Yes, Mrs Moyo, I have finished my homework,\" said Tinashe.",
+      "rubric": [
+        {
+          "description": "quotation marks around the spoken words with comma before the closing mark",
+          "marks": 1
+        },
+        {
+          "description": "comma after Yes",
+          "marks": 1
+        },
+        {
+          "description": "commas around the name of the person spoken to (Mrs Moyo)",
+          "marks": 1
+        },
+        {
+          "description": "capitals: Yes, Mrs Moyo, I, Tinashe",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "\"Yes, Mrs. Moyo, I have finished my homework,\" said Tinashe."
+      ]
+    },
+    {
+      "question_text": "Rewrite with capital letters where they are needed: on independence day we travelled from harare to masvingo to see great zimbabwe.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Punctuation",
+      "subtopic": "Capital letters",
+      "source_pages": [
+        145,
+        146
+      ],
+      "reference_answer": "On Independence Day we travelled from Harare to Masvingo to see Great Zimbabwe.",
+      "rubric": [
+        {
+          "description": "On (first word of sentence)",
+          "marks": 1
+        },
+        {
+          "description": "Independence Day (special day)",
+          "marks": 1
+        },
+        {
+          "description": "Harare, Masvingo, Great Zimbabwe (names of places)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "question_text": "Add the missing commas: (a) \"We bought rice sugar salt and cooking oil.\" (b) \"No thank you I have had enough.\" (c) \"Chipo can you help me please?\"",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 3,
+      "subject": "English Language",
+      "form": "Form 1",
+      "topic": "Punctuation",
+      "subtopic": "The comma",
+      "source_pages": [
+        141,
+        142
+      ],
+      "reference_answer": "(a) We bought rice, sugar, salt and cooking oil. (b) No, thank you, I have had enough. (c) Chipo, can you help me, please?",
+      "rubric": [
+        {
+          "description": "commas between list items",
+          "marks": 1
+        },
+        {
+          "description": "comma after No (and before/after thank you)",
+          "marks": 1
+        },
+        {
+          "description": "comma after the name Chipo and before please",
+          "marks": 1
+        }
+      ],
+      "acceptable_alternatives": [
+        "No, thank you. I have had enough."
+      ]
+    },
+    {
+      "question_text": "A list of languages in a revision book includes the word \"Hindu\". Is this correct? Give the correct name of the language and explain what \"Hindu\" means.",
+      "question_type": "explanation",
+      "difficulty": "medium",
+      "marks": 2,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Punctuation",
+      "subtopic": "Capital letters for nationalities and languages",
+      "source_pages": [
+        147
+      ],
+      "reference_answer": "No. The language is Hindi. 'Hindu' means a follower of the Hindu religion (Hinduism), not a language. Both words are written with a capital letter.",
+      "rubric": [
+        {
+          "description": "correct language name: Hindi",
+          "marks": 1
+        },
+        {
+          "description": "Hindu = follower of Hinduism (a religion), not a language",
+          "marks": 1
+        }
+      ],
+      "uncertain": true,
+      "uncertainty_reason": "The book lists 'Hindu' among nationalities and languages; the language is Hindi and Hindu refers to a religion."
+    },
+    {
+      "question_text": "Give the simple past and the past participle of each verb: (a) choose (b) ride (c) sing (d) swim.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 4,
+      "subject": "English Language",
+      "form": "Form 2",
+      "topic": "Verbs and Tenses",
+      "subtopic": "Irregular verbs (past and past participle)",
+      "source_pages": [
+        151,
+        152,
+        153
+      ],
+      "reference_answer": "(a) chose, chosen (b) rode, ridden (c) sang, sung (d) swam, swum",
+      "rubric": [
+        {
+          "description": "chose, chosen",
+          "marks": 1
+        },
+        {
+          "description": "rode, ridden",
+          "marks": 1
+        },
+        {
+          "description": "sang, sung",
+          "marks": 1
+        },
+        {
+          "description": "swam, swum",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}
