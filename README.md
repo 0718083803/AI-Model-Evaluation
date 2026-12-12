@@ -1,6 +1,8 @@
-# Nexora Eval Lab
+# Eval Lab
 
-A local, offline-first platform for evaluating small language models for **Nexora**, the offline learning app for Zimbabwean secondary-school learners. It covers the whole loop: catalogue study materials → build reviewed benchmark questions → run models → mark answers (deterministically or with an independent AI judge plus human review) → compare models on academic quality *and* deployment cost.
+A local, offline-first platform for evaluating language models. It is both a **general-purpose evaluation, benchmarking and research tool** (workspaces, imported datasets, pluggable evaluators, multi-model experiments, comparisons, human review, reports) and an **education workspace** for evaluating models on Zimbabwean secondary-school material.
+
+The education workflow is unchanged: catalogue study materials → build reviewed benchmark questions → run models → mark answers (deterministically or with an independent AI judge plus human review) → compare models on academic quality *and* deployment cost. The general platform adds workspaces and dataset-typed experiments beside it, sharing the same local models, jobs, resource gates and reports.
 
 Everything runs on your computer at `http://127.0.0.1:8765`. Internet is only used for optional model discovery/downloads and, if you enable it, an external AI judge.
 
@@ -27,6 +29,20 @@ Model files are not included. In **Model Laboratory**, import a local `.gguf` or
 
 The frontend is pre-built (`frontend/dist`), so Node.js is not needed to run the app. To change the UI: `cd frontend && npm install && npm run build`.
 
+## General evaluation platform
+
+The sidebar has two groups. **Platform** covers Dashboard, Workspaces, Datasets, Models, Experiments, Comparisons, Evaluation, Human Review, Analytics, Reports and Settings. **Education tools** keeps the original Document Library, Dataset Studio, Benchmark Studio, Results/Leaderboards, Model Downloads, History and Device Testing.
+
+1. **Workspaces** → the seeded *education* workspace owns all pre-existing records. Create a general workspace for unrelated work; datasets and experiments are isolated per workspace.
+2. **Datasets** → import CSV/JSON/JSONL/XLSX or paste JSON, map input/reference/metadata fields, review rejected rows, assign reproducible splits, freeze the version.
+3. **Experiments → New experiment** → choose a frozen dataset version, split, models, generation settings and evaluator; run live or as a marked dry run.
+4. **Experiment detail** → compare models by score, coverage, failures, latency, tokens/s and memory; inspect prompts/responses/evaluations; reveal blind identities only when audited.
+5. **Human Review → Analytics → Reports** → adjudicate uncertain items and export CSV/JSON/JSONL/XLSX/Markdown/HTML/PDF.
+
+Exports never convert timeouts, failures or skipped items into zero, and unavailable metrics (for example GPU/VRAM on this runtime, or cost for local models) are shown as unavailable rather than estimated.
+
+See [PLATFORM_USER_GUIDE.md](docs/PLATFORM_USER_GUIDE.md) for the full walkthrough, [PLATFORM_ARCHITECTURE.md](docs/PLATFORM_ARCHITECTURE.md) for the design, and [PLATFORM_TRANSFORMATION_REPORT.md](docs/PLATFORM_TRANSFORMATION_REPORT.md) for verification and known limitations. Rename/upgrade details are in [DEBRANDING_AUDIT.md](docs/DEBRANDING_AUDIT.md) and [DEBRANDING_REPORT.md](docs/DEBRANDING_REPORT.md).
+
 ## Ten-question smoke test
 
 After the first launch has created `data\`, run this once from the repository root to add the published `QWEN_0.5B_SMOKE_TEST_V1` benchmark (10 questions, 200 marks, validation split):
@@ -51,8 +67,8 @@ Then in **Evaluation Centre**: select the installed Qwen model, benchmark `QWEN_
 
 | Path | Contents |
 |---|---|
-| `backend/nexora_eval/` | FastAPI app, services, job system |
-| `backend/tests/` | pytest suite (113 passed, 1 skipped) |
+| `backend/eval_lab/` | FastAPI app, services, job system |
+| `backend/tests/` | pytest suite (130 passed, 1 skipped) |
 | `frontend/` | React + TypeScript UI (`dist/` is what is served) |
 | `data/` (created on first run) | SQLite database, logs, backups, downloaded models |
 | `docs/` | Architecture, decisions, roadmap, reports, limitations |

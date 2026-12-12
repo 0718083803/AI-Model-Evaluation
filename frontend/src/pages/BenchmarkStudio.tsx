@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { api, qs } from "../api";
 import { Badge, Empty, Field, Loading, Modal, PageHead, Panel, fmt, useAction, useLoad } from "../components/ui";
+import { useActiveWorkspaceId } from "../workspace";
 
 export default function BenchmarkStudio() {
-  const { data: suites, error, reload } = useLoad(() => api.get("/api/benchmarks"));
+  const ws = useActiveWorkspaceId();
+  const { data: suites, error, reload } = useLoad(() => api.get(`/api/benchmarks${qs({ workspace_id: ws })}`), [ws]);
   const [vid, setVid] = useState<string | null>(null);
   const [creating, setCreating] = useState(false);
   return (
@@ -13,7 +15,7 @@ export default function BenchmarkStudio() {
       </PageHead>
       <div className="split">
         <Panel tight title="Benchmark suites">
-          {!suites ? <Loading error={error} /> : !suites.length ? <Empty title="No benchmarks yet">Examples: ZIMSEC Biology, Mathematics Reasoning, Educational Explanation, Nexora Tutor Behaviour.</Empty> : (
+          {!suites ? <Loading error={error} /> : !suites.length ? <Empty title="No benchmarks yet">Examples: ZIMSEC Biology, Mathematics Reasoning, Educational Explanation, Study Tutor Behaviour.</Empty> : (
             <table className="t">
               <thead><tr><th>Suite</th><th>Version</th><th>Status</th><th>Purpose</th><th className="num">Questions</th><th>Published</th></tr></thead>
               <tbody>
@@ -36,11 +38,12 @@ export default function BenchmarkStudio() {
 }
 
 function CreateSuite({ onClose }: { onClose: (versionId?: string) => void }) {
+  const ws = useActiveWorkspaceId();
   const [f, setF] = useState({ name: "", description: "", purpose: "formal" });
   const { busy, run } = useAction();
   return (
     <Modal title="New benchmark suite" onClose={() => onClose()} footer={
-      <button className="btn primary" disabled={!f.name || busy} onClick={() => run(() => api.post("/api/benchmarks", f)).then((r) => r && onClose(r.versions[0].id))}>Create</button>
+      <button className="btn primary" disabled={!f.name || busy} onClick={() => run(() => api.post("/api/benchmarks", { ...f, workspace_id: ws })).then((r) => r && onClose(r.versions[0].id))}>Create</button>
     }>
       <Field label="Name"><input value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} placeholder="ZIMSEC Biology Benchmark" /></Field>
       <Field label="Description"><textarea value={f.description} onChange={(e) => setF({ ...f, description: e.target.value })} /></Field>
@@ -52,8 +55,9 @@ function CreateSuite({ onClose }: { onClose: (versionId?: string) => void }) {
 }
 
 function VersionDetail({ id, onChange, onSelect }: { id: string; onChange: () => void; onSelect: (id: string) => void }) {
+  const ws = useActiveWorkspaceId();
   const [reveal, setReveal] = useState(false);
-  const { data: v, error, reload } = useLoad(() => api.get(`/api/benchmarks/versions/${id}${qs({ reveal_hidden: reveal })}`), [id, reveal]);
+  const { data: v, error, reload } = useLoad(() => api.get(`/api/benchmarks/versions/${id}${qs({ reveal_hidden: reveal, workspace_id: ws })}`), [id, reveal, ws]);
   const [adding, setAdding] = useState(false);
   const [split, setSplit] = useState({ seed: 1234, dev: 0.2, validation: 0.2, test: 0.6 });
   const { busy, run } = useAction();
@@ -66,9 +70,9 @@ function VersionDetail({ id, onChange, onSelect }: { id: string; onChange: () =>
       <Panel title={<>{v.suite.name} v{v.version} <Badge v={v.status} /></>} actions={
         <>
           {draft && <button className="btn small" onClick={() => setAdding(true)}>Add questions</button>}
-          {draft && <button className="btn small primary" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/publish`), "Published and frozen").then(refresh)}>Publish (freeze)</button>}
-          {!draft && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/${v.suite_id}/versions`, { copy_from: id }), "New draft version created").then((r) => { onChange(); if (r) onSelect(r.id); })}>New version from this</button>}
-          {v.status === "published" && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/retire`), "Retired").then(refresh)}>Retire</button>}
+          {draft && <button className="btn small primary" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/publish?workspace_id=${ws}`), "Published and frozen").then(refresh)}>Publish (freeze)</button>}
+          {!draft && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/${v.suite_id}/versions?workspace_id=${ws}`, { copy_from: id }), "New draft version created").then((r) => { onChange(); if (r) onSelect(r.id); })}>New version from this</button>}
+          {v.status === "published" && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/retire?workspace_id=${ws}`), "Retired").then(refresh)}>Retire</button>}
         </>
       }>
         <div className="row small" style={{ marginBottom: 8 }}>
@@ -85,7 +89,7 @@ function VersionDetail({ id, onChange, onSelect }: { id: string; onChange: () =>
             <span className="small">Split:</span>
             {(["dev", "validation", "test"] as const).map((k) => <label key={k} className="small">{k} <input type="number" step="0.05" value={split[k]} onChange={(e) => setSplit({ ...split, [k]: Number(e.target.value) })} style={{ width: 64 }} /></label>)}
             <label className="small">seed <input type="number" value={split.seed} onChange={(e) => setSplit({ ...split, seed: Number(e.target.value) })} style={{ width: 80 }} /></label>
-            <button className="btn small" disabled={busy || !v.items.length} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/splits`, split), "Splits assigned (subject-stratified, reproducible)").then(reload)}>Assign splits</button>
+            <button className="btn small" disabled={busy || !v.items.length} onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/splits?workspace_id=${ws}`, split), "Splits assigned (subject-stratified, reproducible)").then(reload)}>Assign splits</button>
           </div>
         )}
         <label className="check small"><input type="checkbox" checked={reveal} onChange={(e) => setReveal(e.target.checked)} /> Reveal hidden test questions and answer keys (logged in the audit trail; avoid while tuning prompts)</label>
@@ -101,7 +105,7 @@ function VersionDetail({ id, onChange, onSelect }: { id: string; onChange: () =>
                     <td><Badge v={i.split || "—"} tone={i.split === "test" ? "info" : ""} /></td>
                     <td className={i.hidden ? "muted" : ""}>{i.question_text?.slice(0, 160)}</td>
                     <td>{i.subject}</td><td className="small">{i.question_type}</td><td className="num">{i.marks}</td>
-                    {draft && <td><button className="btn small" onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/questions/remove`, { question_ids: [i.question_id] })).then(refresh)}>Remove</button></td>}
+                    {draft && <td><button className="btn small" onClick={() => run(() => api.post(`/api/benchmarks/versions/${id}/questions/remove?workspace_id=${ws}`, { question_ids: [i.question_id] })).then(refresh)}>Remove</button></td>}
                   </tr>
                 ))}
               </tbody>
@@ -115,6 +119,7 @@ function VersionDetail({ id, onChange, onSelect }: { id: string; onChange: () =>
 }
 
 function AddQuestions({ version, onClose }: { version: any; onClose: () => void }) {
+  const ws = useActiveWorkspaceId();
   const [filter, setFilter] = useState({ subject: "", q: "", status: version.purpose === "formal" ? "APPROVED" : "APPROVED,PENDING_REVIEW,GENERATED" });
   const { data } = useLoad(() => api.get(`/api/questions${qs({ ...filter, limit: 2000 })}`), [filter]);
   const { data: subjects } = useLoad(() => api.get("/api/documents/subjects/list"));
@@ -125,7 +130,7 @@ function AddQuestions({ version, onClose }: { version: any; onClose: () => void 
   return (
     <Modal title={`Add questions to ${version.suite.name} v${version.version}`} onClose={onClose} footer={
       <button className="btn primary" disabled={!sel.size || busy} onClick={() => run(async () => {
-        const r = await api.post(`/api/benchmarks/versions/${version.id}/questions`, { question_ids: [...sel] });
+        const r = await api.post(`/api/benchmarks/versions/${version.id}/questions?workspace_id=${ws}`, { question_ids: [...sel] });
         if (r.rejected.length) throw new Error(`Added ${r.added}; rejected ${r.rejected.length}: ${r.rejected[0].reason}`);
         return r;
       }, "Added").then(onClose)}>Add {sel.size} question(s)</button>

@@ -10,7 +10,7 @@ import time
 import pytest
 from sqlalchemy import select
 
-from nexora_eval.providers.base import ChatProvider, GenerationResult, ProviderError, ProviderTimeout
+from eval_lab.providers.base import ChatProvider, GenerationResult, ProviderError, ProviderTimeout
 
 CORRECT = {
     "BIO-01": "The cell membrane controls the movement of substances into and out of the cell and helps maintain the internal environment.",
@@ -56,7 +56,7 @@ def _answer(msgs) -> str:
 @pytest.fixture()
 def runtime(monkeypatch):
     """Install a scripted provider in place of the real runtime (tests only)."""
-    from nexora_eval.modellab import service as ms
+    from eval_lab.modellab import service as ms
 
     def install(responder=_answer, kind="openai_compat"):
         p = FakeProvider("scripted", responder, kind)
@@ -68,11 +68,11 @@ def runtime(monkeypatch):
 
 def make_smoke(session, codes=("BIO-01", "MATH-01"), name="Smoke acceptance benchmark"):
     """Create + publish a small version of the reproducible smoke dataset."""
-    from nexora_eval.benchmarks import service as svc
-    from nexora_eval.dataset.service import review_question, save_manual_answer
-    from nexora_eval.dataset.validation import content_hash
-    from nexora_eval.evaluation import smoke_specs
-    from nexora_eval.orm import Question
+    from eval_lab.benchmarks import service as svc
+    from eval_lab.dataset.service import review_question, save_manual_answer
+    from eval_lab.dataset.validation import content_hash
+    from eval_lab.evaluation import smoke_specs
+    from eval_lab.orm import Question
 
     suite = svc.create_suite(session, name, "test", purpose="formal", category="mixed")
     version = suite.versions[0]
@@ -105,7 +105,7 @@ def make_smoke(session, codes=("BIO-01", "MATH-01"), name="Smoke acceptance benc
 
 
 def make_model(session, path, name="Fake real model", runtime="openai_compat", with_file=True, verify="metadata_ok"):
-    from nexora_eval.orm import LLMModel, ModelFile
+    from eval_lab.orm import LLMModel, ModelFile
 
     m = LLMModel(name=name, source_type="local_import", runtime=runtime, file_format="gguf", quantization="Q4_K_M",
                  architecture="qwen2", parameter_count=494_000_000, version="v1", verification_status=verify)
@@ -133,7 +133,7 @@ def model_only_template(client):
 
 # ------------------------------------------------------------------ marking
 def test_deterministic_marker_dimensions():
-    from nexora_eval.evaluation import smoke_marker, smoke_specs
+    from eval_lab.evaluation import smoke_marker, smoke_specs
 
     by_code = {q["code"]: q for q in smoke_specs.QUESTIONS}
     bio = by_code["BIO-01"]
@@ -156,9 +156,9 @@ def test_deterministic_marker_dimensions():
 
 # ------------------------------------------------------------------ model selection
 def test_rejects_uninstalled_and_unusable_models(db_ready, tmp_path):
-    from nexora_eval.db import session_scope
-    from nexora_eval.evaluation import runner
-    from nexora_eval.orm import PromptTemplate
+    from eval_lab.db import session_scope
+    from eval_lab.evaluation import runner
+    from eval_lab.orm import PromptTemplate
 
     with session_scope() as s:
         _, version, _ = make_smoke(s)
@@ -173,9 +173,9 @@ def test_rejects_uninstalled_and_unusable_models(db_ready, tmp_path):
 
 
 def test_rejects_missing_file_on_disk(db_ready, tmp_path):
-    from nexora_eval.db import session_scope
-    from nexora_eval.evaluation import runner
-    from nexora_eval.orm import PromptTemplate
+    from eval_lab.db import session_scope
+    from eval_lab.evaluation import runner
+    from eval_lab.orm import PromptTemplate
 
     with session_scope() as s:
         _, version, _ = make_smoke(s)
@@ -189,7 +189,7 @@ def test_rejects_missing_file_on_disk(db_ready, tmp_path):
 
 # ------------------------------------------------------------------ real vs mock
 def test_real_runtime_marks_evidence_and_mock_never_does(client, data_dir, tmp_path, runtime):
-    from nexora_eval.db import session_scope
+    from eval_lab.db import session_scope
 
     runtime(kind="openai_compat")
     with session_scope() as s:
@@ -218,7 +218,7 @@ def test_real_runtime_marks_evidence_and_mock_never_does(client, data_dir, tmp_p
 
 
 def test_timeout_runtime_failure_and_malformed(client, data_dir, tmp_path, runtime):
-    from nexora_eval.db import session_scope
+    from eval_lab.db import session_scope
 
     with session_scope() as s:
         _, version, _ = make_smoke(s)
@@ -252,11 +252,11 @@ def test_timeout_runtime_failure_and_malformed(client, data_dir, tmp_path, runti
 # ------------------------------------------------------------------ persistence, recovery, resume
 def test_persistence_survives_restart(data_dir, tmp_path, runtime):
     from fastapi.testclient import TestClient
-    from nexora_eval.db import session_scope
-    from nexora_eval.main import create_app
+    from eval_lab.db import session_scope
+    from eval_lab.main import create_app
 
     runtime(kind="mock")
-    headers = {"X-Nexora-Client": "1"}
+    headers = {"X-Eval-Client": "1"}
     with TestClient(create_app(), headers=headers) as c1:
         with session_scope() as s:
             _, version, _ = make_smoke(s)
@@ -273,8 +273,8 @@ def test_persistence_survives_restart(data_dir, tmp_path, runtime):
 
 
 def test_resume_fills_only_missing_and_never_duplicates(client, data_dir, tmp_path, runtime):
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import EvaluationResult, Experiment, ModelResponse, ExperimentModel
+    from eval_lab.db import session_scope
+    from eval_lab.orm import EvaluationResult, Experiment, ModelResponse, ExperimentModel
 
     runtime(kind="mock")
     with session_scope() as s:
@@ -300,9 +300,9 @@ def test_resume_fills_only_missing_and_never_duplicates(client, data_dir, tmp_pa
 
 
 def test_interrupted_job_updates_experiment_status(db_ready):
-    from nexora_eval import jobs
-    from nexora_eval.db import session_scope, utcnow
-    from nexora_eval.orm import Experiment, Job
+    from eval_lab import jobs
+    from eval_lab.db import session_scope, utcnow
+    from eval_lab.orm import Experiment, Job
 
     with session_scope() as s:
         e_int = Experiment(name="Interrupted", status="running")
@@ -323,8 +323,8 @@ def test_interrupted_job_updates_experiment_status(db_ready):
 
 # ------------------------------------------------------------------ review, report, progress
 def test_review_status_is_separate_from_score(client, data_dir, tmp_path, runtime):
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import EvaluationResult
+    from eval_lab.db import session_scope
+    from eval_lab.orm import EvaluationResult
 
     runtime(kind="mock")
     with session_scope() as s:
@@ -350,9 +350,9 @@ def test_review_status_is_separate_from_score(client, data_dir, tmp_path, runtim
 
 
 def test_report_builder_contains_evidence(client, data_dir, tmp_path, runtime):
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import Experiment
-    from nexora_eval.reports.markdown import smoke_markdown
+    from eval_lab.db import session_scope
+    from eval_lab.orm import Experiment
+    from eval_lab.reports.markdown import smoke_markdown
 
     runtime(kind="openai_compat")
     with session_scope() as s:
@@ -371,7 +371,7 @@ def test_report_builder_contains_evidence(client, data_dir, tmp_path, runtime):
 
 def test_progress_totals_are_accurate(client, data_dir, tmp_path, runtime):
     runtime(kind="mock")
-    from nexora_eval.db import session_scope
+    from eval_lab.db import session_scope
 
     with session_scope() as s:
         _, version, _ = make_smoke(s)

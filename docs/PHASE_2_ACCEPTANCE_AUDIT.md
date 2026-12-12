@@ -12,7 +12,7 @@ persisted results and a report.
 Method: read the running code and the live SQLite database; re-check the installed model, runtime
 configuration and available memory. No application files were changed before this audit was written.
 
-Concurrency check: another session last changed `backend/nexora_eval/api/generation.py` and the database
+Concurrency check: another session last changed `backend/eval_lab/api/generation.py` and the database
 generation tables at 00:52. The files this phase needs (`orm.py`, `db.py`, `evaluation/*`, `api/experiments.py`,
 `jobs.py`, `EvaluationCentre.tsx`, `Results.tsx`) have not changed since 00:36–00:52. The app is running
 (PIDs 19412/19444, port 8765) and **no llama-server process is running**.

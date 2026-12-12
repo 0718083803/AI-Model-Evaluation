@@ -8,7 +8,7 @@ Added 2026-12-11. One paid model, **Claude Opus 5.5** (`claude-opus-5-5`), can g
 - **All documents** (Dataset Studio → All documents) creates one batch per document. *Plan & estimate* shows the cost per document and the total before anything is sent. *Start all planned batches* then runs them one after another.
 
 ## Setup (once)
-1. Restart Nexora Eval Lab so it loads the new code.
+1. Restart Eval Lab so it loads the new code.
 2. Settings → AI providers → **Add provider**. Kind: *Claude (Anthropic API, paid)*. Model: `claude-opus-5-5`. Effort: `medium` (raise it for harder subjects). Paste your API key from console.anthropic.com. It is stored in the Windows secret store, never in the database.
 3. Settings → turn on **External AI**, then Save.
 4. Press **Test** next to the provider.

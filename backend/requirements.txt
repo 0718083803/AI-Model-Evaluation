@@ -1,4 +1,4 @@
-# Nexora Eval Lab backend (Python 3.11+)
+# Eval Lab backend (Python 3.11+)
 fastapi>=0.115,<1
 uvicorn>=0.30
 SQLAlchemy>=2.0.30,<3
@@ -12,3 +12,5 @@ Pillow>=10.3
 psutil>=5.9
 keyring>=25
 anthropic>=2.0  # Claude API (optional; external, paid)
+openpyxl>=3.1   # optional XLSX import/export
+reportlab>=4.2  # optional PDF export

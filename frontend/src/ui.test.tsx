@@ -45,15 +45,17 @@ describe("api client", () => {
       return new Response(JSON.stringify({ detail: "Cannot publish an empty benchmark" }), { status: 400 });
     }) as any;
     await expect(api.post("/api/benchmarks/versions/x/publish")).rejects.toThrow("Cannot publish an empty benchmark");
-    expect(calls[0].headers["X-Nexora-Client"]).toBe("1");
+    expect(calls[0].headers["X-Eval-Client"]).toBe("1");
   });
 });
 
 describe("app shell", () => {
-  it("renders all 11 navigation sections", () => {
+  it("renders the platform and education navigation groups", () => {
     globalThis.fetch = vi.fn(async () => new Response("[]", { status: 200 })) as any;
     render(<MemoryRouter initialEntries={["/history"]}><App /></MemoryRouter>);
-    for (const l of ["Dashboard", "Model Laboratory", "Model Downloads", "Document Library", "Dataset Studio", "Benchmark Studio", "Evaluation Centre", "Results & Leaderboards", "Experiment History", "Device Testing", "Settings"])
+    for (const l of ["Dashboard", "Workspaces", "Datasets", "Models", "Experiments", "Comparisons", "Evaluation", "Human Review", "Analytics", "Reports", "Settings"])
+      expect(screen.getAllByText(l).length).toBeGreaterThan(0);
+    for (const l of ["Education tools", "Model Downloads", "Document Library", "Dataset Studio", "Benchmark Studio", "Results & Leaderboards", "Experiment History", "Device Testing"])
       expect(screen.getAllByText(l).length).toBeGreaterThan(0);
   });
 });

@@ -1,6 +1,6 @@
 # Model Laboratory and downloads
 
-This page explains how Nexora Eval Lab handles a model from discovery to a successful runtime
+This page explains how Eval Lab handles a model from discovery to a successful runtime
 load, and what each state in the UI means.
 
 ## Stages
@@ -75,6 +75,6 @@ progress bar is never mistaken for a finished installation.
 ## Security notes
 
 - Only `.gguf` files may be downloaded; no scripts, archives or repository code.
-- API keys live in the OS keyring or `NEXORA_SECRET_*` environment variables — never in SQLite,
+- API keys live in the OS keyring or `EVAL_SECRET_*` environment variables — never in SQLite,
   `settings.json` or logs. Logs redact bearer/`sk-`/`hf_` tokens.
 - No file is executed during download, verification or registration; only the GGUF header is read.

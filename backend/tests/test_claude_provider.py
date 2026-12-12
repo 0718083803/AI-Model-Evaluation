@@ -47,7 +47,7 @@ class _FakeClient:
 
 
 def _provider(stream):
-    from nexora_eval.providers.anthropic_api import AnthropicProvider
+    from eval_lab.providers.anthropic_api import AnthropicProvider
 
     p = AnthropicProvider("Claude", "claude-opus-5-5", "sk-test", effort="medium")
     fake = _FakeClient(stream)
@@ -56,7 +56,7 @@ def _provider(stream):
 
 
 def test_request_shape_and_cost():
-    from nexora_eval.config import GenerationDefaults
+    from eval_lab.config import GenerationDefaults
 
     p, fake = _provider(_FakeStream('{"ok": true}'))
     res = p.chat([{"role": "system", "content": "sys"}, {"role": "user", "content": "hi"}], GenerationDefaults(max_tokens=1024),
@@ -72,8 +72,8 @@ def test_request_shape_and_cost():
 
 
 def test_refusal_and_truncation():
-    from nexora_eval.config import GenerationDefaults
-    from nexora_eval.providers.base import ProviderCancelled, ProviderError
+    from eval_lab.config import GenerationDefaults
+    from eval_lab.providers.base import ProviderCancelled, ProviderError
 
     p, _ = _provider(_FakeStream("", stop_reason="refusal", category="bio"))
     with pytest.raises(ProviderError, match="declined"):
@@ -98,7 +98,7 @@ class _CostlyProvider:
         self.cost, self.calls = cost, 0
 
     def chat(self, messages, params, timeout_s=300.0, *, cancel=None, json_mode=False):
-        from nexora_eval.providers.base import GenerationResult
+        from eval_lab.providers.base import GenerationResult
 
         self.calls += 1
         return GenerationResult(text=good_textbook_responder(messages), latency_ms=10, prompt_tokens=10, completion_tokens=10,
@@ -106,7 +106,7 @@ class _CostlyProvider:
 
 
 def _claude_cfg(s):
-    from nexora_eval.orm import ProviderConfig
+    from eval_lab.orm import ProviderConfig
 
     c = ProviderConfig(name="Claude", kind="anthropic", model_name="claude-opus-5-5", is_external=True, extra={"effort": "medium"})
     s.add(c)
@@ -115,9 +115,9 @@ def _claude_cfg(s):
 
 
 def test_external_blocked_without_switch_or_document_permission(gen):
-    from nexora_eval.config import update_settings
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
+    from eval_lab.config import update_settings
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
 
     update_settings({"external_ai_enabled": False})
     with session_scope() as s:
@@ -138,10 +138,10 @@ def test_external_blocked_without_switch_or_document_permission(gen):
 
 
 def test_spending_cap_pauses_batch(gen):
-    from nexora_eval.config import update_settings
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import DocumentProvenance, GenerationBatch
+    from eval_lab.config import update_settings
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import DocumentProvenance, GenerationBatch
 
     update_settings({"external_ai_enabled": True})
     try:

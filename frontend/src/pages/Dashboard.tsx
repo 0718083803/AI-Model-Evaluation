@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom";
-import { api } from "../api";
+import { api, qs } from "../api";
 import { Badge, Empty, Loading, PageHead, Panel, fmt, useLoad } from "../components/ui";
+import { useActiveWorkspaceId } from "../workspace";
 
 export default function Dashboard() {
+  const ws = useActiveWorkspaceId();
   const { data: s, error } = useLoad(() => api.get("/api/system/status"));
-  const { data: best } = useLoad(() => api.get("/api/leaderboards/overall"));
+  const { data: best } = useLoad(() => api.get(`/api/leaderboards/overall${qs({ workspace_id: ws })}`), [ws]);
+  const { data: ov } = useLoad(() => (ws ? api.get(`/api/workspaces/${ws}/analytics`) : Promise.resolve(null)), [ws]);
   if (!s) return <Loading error={error} />;
   const c = s.counts;
   const hw = s.hardware;
@@ -12,11 +15,11 @@ export default function Dashboard() {
   const top = (best?.groups || []).flatMap((g: any) => g.ranked.slice(0, 3).map((e: any) => ({ ...e, benchmarks: g.benchmarks })));
   return (
     <>
-      <PageHead title="Dashboard" desc="Overview of models, documents, benchmarks and experiments on this computer.">
+      <PageHead title="Dashboard" desc="Overview of the active workspace, models, documents, benchmarks and experiments on this computer.">
+        <Link className="btn" to="/datasets">Import dataset</Link>
         <Link className="btn" to="/documents">Import documents</Link>
         <Link className="btn" to="/downloads">Discover models</Link>
-        <Link className="btn" to="/benchmarks">Create benchmark</Link>
-        <Link className="btn primary" to="/evaluate">Run evaluation</Link>
+        <Link className="btn primary" to="/experiments">New experiment</Link>
         <Link className="btn" to="/results">Compare models</Link>
       </PageHead>
 
@@ -57,7 +60,7 @@ export default function Dashboard() {
                 <tbody>
                   {s.recent_experiments.map((e: any) => (
                     <tr key={e.id}>
-                      <td><Link to={`/results/${e.id}`}>{e.name}</Link></td>
+                      <td><Link to={e.kind === "dataset" ? `/experiments/${e.id}` : `/results/${e.id}`}>{e.name}</Link></td>
                       <td><Badge v={e.status} /></td>
                       <td className="muted small">{fmt.date(e.created_at)}</td>
                     </tr>
@@ -70,6 +73,21 @@ export default function Dashboard() {
           </Panel>
         </div>
         <div>
+          <Panel title="Active workspace" actions={<Link to="/workspaces">Switch</Link>}>
+            {!ov ? <div className="muted small">Select a workspace to see its datasets and experiments.</div> : (
+              <dl className="kv">
+                <dt>Name</dt><dd><b>{ov.workspace?.name}</b> <span className="badge info">{ov.workspace?.kind}</span></dd>
+                <dt>Datasets</dt><dd>{ov.datasets?.total ?? 0} · {ov.datasets?.records ?? 0} records</dd>
+                <dt>Experiments</dt><dd>{ov.experiments?.total ?? 0} · {ov.experiments?.completed ?? 0} completed</dd>
+                <dt>Responses</dt><dd>{ov.experiments?.responses ?? 0}</dd>
+              </dl>
+            )}
+            <div className="row" style={{ marginTop: 10 }}>
+              <Link className="btn small" to="/datasets">Datasets</Link>
+              <Link className="btn small" to="/experiments">Experiments</Link>
+              <Link className="btn small" to="/analytics">Analytics</Link>
+            </div>
+          </Panel>
           <Panel title="This computer">
             <dl className="kv">
               <dt>OS</dt><dd>{hw.os} ({hw.machine})</dd>

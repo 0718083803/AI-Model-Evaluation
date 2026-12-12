@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "data" / "real_inference_check"
-os.environ["NEXORA_DATA_DIR"] = str(WORK)
+os.environ["EVAL_DATA_DIR"] = str(WORK)
 sys.path.insert(0, str(ROOT / "backend"))
 
 DEFAULT_MODEL = ROOT / "data" / "models" / "Qwen__Qwen2.5-0.5B-Instruct-GGUF" / "qwen2.5-0.5b-instruct-q4_k_m.gguf"
@@ -71,19 +71,19 @@ def main() -> int:
     WORK.mkdir(parents=True)
     user_settings = json.loads((ROOT / "data" / "settings.json").read_text(encoding="utf-8"))
 
-    from nexora_eval.config import GenerationDefaults, update_settings
-    from nexora_eval.dataset import batches
-    from nexora_eval.dataset.service import import_exam_questions
-    from nexora_eval.dataset.validation import latest_answer, latest_rubric
-    from nexora_eval.db import migrate, session_scope
-    from nexora_eval.jobs import JobContext
-    from nexora_eval.modellab import service as ms
-    from nexora_eval.modellab.compat import hardware_info
-    from nexora_eval.modellab.resources import ResourceBlocked
-    from nexora_eval.orm import (Document, DocumentClassification, DocumentProvenance, ExtractedPage, GenerationBatch,
+    from eval_lab.config import GenerationDefaults, update_settings
+    from eval_lab.dataset import batches
+    from eval_lab.dataset.service import import_exam_questions
+    from eval_lab.dataset.validation import latest_answer, latest_rubric
+    from eval_lab.db import migrate, session_scope
+    from eval_lab.jobs import JobContext
+    from eval_lab.modellab import service as ms
+    from eval_lab.modellab.compat import hardware_info
+    from eval_lab.modellab.resources import ResourceBlocked
+    from eval_lab.orm import (Document, DocumentClassification, DocumentProvenance, ExtractedPage, GenerationBatch,
                                  Question)
-    from nexora_eval.providers.base import ProviderCancelled
-    from nexora_eval.providers.llamacpp import loaded_models
+    from eval_lab.providers.base import ProviderCancelled
+    from eval_lab.providers.llamacpp import loaded_models
 
     migrate()
     update_settings({"llama_server_path": user_settings.get("llama_server_path", ""), "models_dir": str(WORK / "models")})
@@ -113,7 +113,7 @@ def main() -> int:
     if args.use_running_server:
         import httpx
         import psutil
-        from nexora_eval.providers.openai_compat import OpenAICompatProvider
+        from eval_lab.providers.openai_compat import OpenAICompatProvider
         base = args.use_running_server.rstrip("/")
         if not base.startswith(("http://127.0.0.1", "http://localhost")):
             print("Only a local server (127.0.0.1/localhost) may be reused.")

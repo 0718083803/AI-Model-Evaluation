@@ -33,7 +33,7 @@ ORIGINAL_PASSAGE_P2 = (
 # ------------------------------------------------------------------ helpers
 def _doc(session, *, status="ORIGINAL_USER_CREATED", doc_type="textbook", pages=(ORIGINAL_PASSAGE_P1, ORIGINAL_PASSAGE_P2),
          adaptation=None, extraction=None, name="notes.txt"):
-    from nexora_eval.orm import Document, DocumentClassification, DocumentProvenance, ExtractedPage
+    from eval_lab.orm import Document, DocumentClassification, DocumentProvenance, ExtractedPage
 
     d = Document(path=f"C:/fake/{name}-{time.time_ns()}", library_root="C:/fake", filename=name, ext=".txt", size_bytes=10,
                  sha256=hashlib.sha256(name.encode()).hexdigest(), mtime=0.0, page_count=len(pages), extraction_status="extracted",
@@ -52,7 +52,7 @@ def _doc(session, *, status="ORIGINAL_USER_CREATED", doc_type="textbook", pages=
 
 
 def _mock_model(session, name="Mock Generator"):
-    from nexora_eval.orm import LLMModel
+    from eval_lab.orm import LLMModel
 
     m = LLMModel(name=name, source_type="mock", runtime="mock", file_format="remote", verification_status="test_prompt_ok")
     session.add(m)
@@ -61,15 +61,15 @@ def _mock_model(session, name="Mock Generator"):
 
 
 def _register(model_id, responder):
-    from nexora_eval.dataset import batches
-    from nexora_eval.providers.mock import MockProvider
+    from eval_lab.dataset import batches
+    from eval_lab.providers.mock import MockProvider
 
     batches.PROVIDER_OVERRIDES[model_id] = MockProvider("scripted", responder)
 
 
 @pytest.fixture()
 def gen(db_ready):
-    from nexora_eval.dataset import batches
+    from eval_lab.dataset import batches
 
     batches.PROVIDER_OVERRIDES.clear()
     yield db_ready
@@ -77,8 +77,8 @@ def gen(db_ready):
 
 
 def _run(batch_id, retry_failed=False):
-    from nexora_eval.dataset.batches import _job_batch_run
-    from nexora_eval.jobs import JobContext
+    from eval_lab.dataset.batches import _job_batch_run
+    from eval_lab.jobs import JobContext
 
     return _job_batch_run(JobContext(job_id="job_test_none", params={"batch_id": batch_id, "retry_failed": retry_failed}))
 
@@ -106,7 +106,7 @@ def good_textbook_responder(msgs):
 
 # ------------------------------------------------------------------ passages & permissions
 def test_passages_keep_page_refs_and_chapter_boundaries():
-    from nexora_eval.dataset.batches import plan_passages
+    from eval_lab.dataset.batches import plan_passages
 
     ps = plan_passages([(1, ORIGINAL_PASSAGE_P1), (2, ORIGINAL_PASSAGE_P2)], 2000)
     assert len(ps) == 2  # two units are never merged even though they would fit together
@@ -122,9 +122,9 @@ def test_passages_keep_page_refs_and_chapter_boundaries():
     ("ORIGINAL_USER_CREATED", None, True), ("ORIGINAL_USER_CREATED", False, False), ("PUBLIC_DOMAIN", None, True),
 ])
 def test_permission_gate(gen, status, adapt, allowed):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import DocumentProvenance
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import DocumentProvenance
 
     with session_scope() as s:
         did = _doc(s, status=status, adaptation=adapt)
@@ -142,10 +142,10 @@ def test_permission_gate(gen, status, adapt, allowed):
 
 # ------------------------------------------------------------------ textbook workflow
 def test_textbook_generation_metadata_and_labels(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch, Question
-    from nexora_eval.dataset.validation import latest_answer, latest_rubric
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch, Question
+    from eval_lab.dataset.validation import latest_answer, latest_rubric
 
     with session_scope() as s:
         did = _doc(s)
@@ -179,9 +179,9 @@ def test_textbook_generation_metadata_and_labels(gen):
 
 
 def test_malformed_json_and_retry_failed_only(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch, Question
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch, Question
 
     calls = {"n": 0}
 
@@ -214,9 +214,9 @@ def test_malformed_json_and_retry_failed_only(gen):
 
 
 def test_missing_fields_invalid_marks_and_duplicates(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch, Question
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch, Question
 
     item = {"question_text": "Explain how water moves from the soil into a root hair cell.", "question_type": "explanation",
             "difficulty": "medium", "marks": 2, "reference_answer": "By osmosis from the soil into the root hair.",
@@ -253,9 +253,9 @@ def test_missing_fields_invalid_marks_and_duplicates(gen):
 
 
 def test_copied_text_is_rejected(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch
 
     copied = "Transpiration is faster on hot, dry and windy days because water vapour moves away from the leaf more quickly?"
 
@@ -274,9 +274,9 @@ def test_copied_text_is_rejected(gen):
 
 # ------------------------------------------------------------------ batch control
 def test_batch_size_pause_resume_and_interrupted_recovery(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch, Question
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch, Question
 
     with session_scope() as s:
         did = _doc(s)
@@ -298,10 +298,10 @@ def test_batch_size_pause_resume_and_interrupted_recovery(gen):
 
 
 def test_cancellation_stops_generation(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
-    from nexora_eval.jobs import JobCancelled, JobContext
-    from nexora_eval.orm import GenerationBatch, Job
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
+    from eval_lab.jobs import JobCancelled, JobContext
+    from eval_lab.orm import GenerationBatch, Job
 
     with session_scope() as s:
         did = _doc(s)
@@ -324,9 +324,9 @@ def test_cancellation_stops_generation(gen):
 
 
 def test_cancelled_provider_request():
-    from nexora_eval.config import GenerationDefaults
-    from nexora_eval.providers.base import ProviderCancelled
-    from nexora_eval.providers.mock import MockProvider
+    from eval_lab.config import GenerationDefaults
+    from eval_lab.providers.base import ProviderCancelled
+    from eval_lab.providers.mock import MockProvider
 
     ev = threading.Event()
     ev.set()
@@ -363,11 +363,11 @@ def exam_responder(msgs):
 
 
 def test_exam_answers_marks_visuals_uncertainty(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.dataset.service import import_exam_questions
-    from nexora_eval.dataset.validation import latest_answer, latest_rubric
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import GenerationBatch, Question
+    from eval_lab.dataset import batches
+    from eval_lab.dataset.service import import_exam_questions
+    from eval_lab.dataset.validation import latest_answer, latest_rubric
+    from eval_lab.db import session_scope
+    from eval_lab.orm import GenerationBatch, Question
 
     with session_scope() as s:
         did = _doc(s, status="PERMISSION_GRANTED", extraction=True, doc_type="exam_paper", pages=EXAM_PAGES, name="paper.txt")
@@ -407,10 +407,10 @@ def test_exam_answers_marks_visuals_uncertainty(gen):
 
 
 def test_exam_permission_blocks_answer_generation(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.dataset.service import import_exam_questions
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import DocumentProvenance, Question
+    from eval_lab.dataset import batches
+    from eval_lab.dataset.service import import_exam_questions
+    from eval_lab.db import session_scope
+    from eval_lab.orm import DocumentProvenance, Question
 
     with session_scope() as s:
         did = _doc(s, status="UNKNOWN", doc_type="exam_paper", pages=EXAM_PAGES, name="p2.txt")
@@ -429,11 +429,11 @@ def test_exam_permission_blocks_answer_generation(gen):
 
 # ------------------------------------------------------------------ verification, review, benchmarks
 def test_verification_independence_and_review_and_benchmark(gen):
-    from nexora_eval.benchmarks import service as bsvc
-    from nexora_eval.dataset import batches
-    from nexora_eval.dataset.service import ReviewError, review_question
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import Question, QuestionVerification
+    from eval_lab.benchmarks import service as bsvc
+    from eval_lab.dataset import batches
+    from eval_lab.dataset.service import ReviewError, review_question
+    from eval_lab.db import session_scope
+    from eval_lab.orm import Question, QuestionVerification
 
     with session_scope() as s:
         did = _doc(s)
@@ -482,9 +482,9 @@ def test_verification_independence_and_review_and_benchmark(gen):
 
 
 def test_near_duplicates_never_cross_splits(gen):
-    from nexora_eval.benchmarks import service as bsvc
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import Question
+    from eval_lab.benchmarks import service as bsvc
+    from eval_lab.db import session_scope
+    from eval_lab.orm import Question
 
     with session_scope() as s:
         ids = []
@@ -511,7 +511,7 @@ def test_near_duplicates_never_cross_splits(gen):
 
 # ------------------------------------------------------------------ resources & runtime
 def test_resource_gate_blocks_low_ram_and_foreign_runtime():
-    from nexora_eval.modellab.resources import assess_download, assess_model_start
+    from eval_lab.modellab.resources import assess_download, assess_model_start
 
     meta = {"n_layer": 24, "n_embd": 896, "n_head": 14, "n_head_kv": 2}
     hw_low = {"ram_total_mb": 7400, "ram_available_mb": 700}
@@ -532,11 +532,11 @@ def test_resource_gate_blocks_low_ram_and_foreign_runtime():
 
 
 def test_model_loading_refused_by_resource_gate(gen, tmp_path, monkeypatch):
-    from nexora_eval.config import GenerationDefaults, update_settings
-    from nexora_eval.db import session_scope
-    from nexora_eval.modellab import resources, service as ms
-    from nexora_eval.modellab.gguf import write_test_gguf
-    from nexora_eval.modellab.resources import ResourceBlocked
+    from eval_lab.config import GenerationDefaults, update_settings
+    from eval_lab.db import session_scope
+    from eval_lab.modellab import resources, service as ms
+    from eval_lab.modellab.gguf import write_test_gguf
+    from eval_lab.modellab.resources import ResourceBlocked
 
     fake_bin = tmp_path / "llama-server.exe"
     fake_bin.write_bytes(b"not run")
@@ -583,9 +583,9 @@ class _FakeLlamaServer(http.server.BaseHTTPRequestHandler):
 
 
 def test_local_runtime_connection_generation_json_mode_and_cancel():
-    from nexora_eval.config import GenerationDefaults
-    from nexora_eval.providers.base import ProviderCancelled
-    from nexora_eval.providers.openai_compat import OpenAICompatProvider
+    from eval_lab.config import GenerationDefaults
+    from eval_lab.providers.base import ProviderCancelled
+    from eval_lab.providers.openai_compat import OpenAICompatProvider
 
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), _FakeLlamaServer)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -608,7 +608,7 @@ def test_local_runtime_connection_generation_json_mode_and_cancel():
 
 # ------------------------------------------------------------------ download repair
 def test_repair_download_rewrites_only_corrupt_blocks(tmp_path):
-    from nexora_eval.modellab import service as ms
+    from eval_lab.modellab import service as ms
 
     blk = ms.REPAIR_BLOCK
     good = bytes((i * 7) % 251 for i in range(blk * 6 + 1234))
@@ -631,8 +631,8 @@ def test_repair_download_rewrites_only_corrupt_blocks(tmp_path):
 
 
 def test_generation_model_comparison(gen):
-    from nexora_eval.dataset import batches
-    from nexora_eval.db import session_scope
+    from eval_lab.dataset import batches
+    from eval_lab.db import session_scope
 
     with session_scope() as s:
         did = _doc(s)
@@ -649,7 +649,7 @@ def test_generation_model_comparison(gen):
 
 def test_placeholder_echo_rejected():
     """Real Qwen2.5-0.5B output (2026-12-11) copied template values; these must never be stored as content."""
-    from nexora_eval.dataset.validation import is_placeholder, placeholder_issues
+    from eval_lab.dataset.validation import is_placeholder, placeholder_issues
 
     assert is_placeholder("...") and is_placeholder("creditable point") and is_placeholder("the full model answer")
     assert not is_placeholder("Water moves up the xylem by transpiration pull.")

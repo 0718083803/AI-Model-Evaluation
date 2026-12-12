@@ -13,8 +13,8 @@ export default function DeviceTesting() {
   const { busy, run } = useAction();
   return (
     <>
-      <PageHead title="Device Testing" desc="Measure models on the real Android hardware Nexora runs on. Desktop numbers do not represent Android performance. This module only reads from the device — it never installs software." />
-      <div className="note warn">Status: ADB inspection and result import are implemented but have not yet been verified against a real device and the Nexora (Flutter/llamadart) benchmark mode. Treat this module as experimental until that check is done (see docs/DEVICE_TESTING.md). Metrics the device does not report are stored as “unavailable”, never estimated.</div>
+      <PageHead title="Device Testing" desc="Measure models on the real Android hardware the companion education app runs on. Desktop numbers do not represent Android performance. This module only reads from the device — it never installs software." />
+      <div className="note warn">Status: ADB inspection and result import are implemented but have not yet been verified against a real device and the companion app's (Flutter/llamadart) benchmark mode. Treat this module as experimental until that check is done (see docs/DEVICE_TESTING.md). Metrics the device does not report are stored as “unavailable”, never estimated.</div>
       <div className="split">
         <div>
           <Panel title="Connected devices" actions={<button className="btn small" onClick={reload}>Refresh</button>}>
@@ -37,8 +37,8 @@ export default function DeviceTesting() {
             )}
           </Panel>
           <Panel title="Record a device test">
-            <Field label="Nexora result file on the device" hint="JSON written by the app's benchmark mode, e.g. /sdcard/Android/data/<package>/files/bench/result.json"><input value={f.result_path} onChange={(e) => setF({ ...f, result_path: e.target.value })} /></Field>
-            <Field label="App package (to read memory after the test)"><input value={f.package} onChange={(e) => setF({ ...f, package: e.target.value })} placeholder="com.example.nexora" /></Field>
+            <Field label="Companion app result file on the device" hint="JSON written by the app's benchmark mode, e.g. /sdcard/Android/data/<package>/files/bench/result.json"><input value={f.result_path} onChange={(e) => setF({ ...f, result_path: e.target.value })} /></Field>
+            <Field label="App package (to read memory after the test)"><input value={f.package} onChange={(e) => setF({ ...f, package: e.target.value })} placeholder="com.example.studyapp" /></Field>
             <Field label="Model name"><input value={f.model_name} onChange={(e) => setF({ ...f, model_name: e.target.value })} /></Field>
             <h3>Or enter numbers shown by the app</h3>
             <div className="grid3">

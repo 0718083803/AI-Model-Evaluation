@@ -12,7 +12,7 @@ from pathlib import Path
 import httpx
 import pytest
 
-from nexora_eval.modellab.gguf import write_test_gguf
+from eval_lab.modellab.gguf import write_test_gguf
 
 
 # ------------------------------------------------------------------ security
@@ -36,7 +36,7 @@ def test_secrets_never_returned_or_logged(client, caplog, data_dir):
     logging.getLogger("x").info("token is Bearer hf_abcdefghijklmnop")
     log_text = (data_dir / "logs" / "app.log").read_text()
     assert "hf_abcdefghijklmnop" not in log_text and "hf_abcdefghijklmnop" not in caplog.text
-    from nexora_eval.db import db_path
+    from eval_lab.db import db_path
 
     assert b"hf_abcdefghijklmnop" not in db_path().read_bytes()
     client.put("/api/settings", json={"ocr_enabled": True})
@@ -53,8 +53,8 @@ def test_path_validation(client, tmp_path):
 
 
 def test_scanner_skips_app_directory(db_ready, tmp_path, monkeypatch):
-    from nexora_eval.config import PROJECT_MARKER
-    from nexora_eval.documents.service import iter_candidate_files
+    from eval_lab.config import PROJECT_MARKER
+    from eval_lab.documents.service import iter_candidate_files
 
     (tmp_path / "lib" / "app").mkdir(parents=True)
     (tmp_path / "lib" / "app" / PROJECT_MARKER).touch()
@@ -67,7 +67,7 @@ def test_scanner_skips_app_directory(db_ready, tmp_path, monkeypatch):
 
 # ------------------------------------------------------------------ migrations / backup
 def test_migrations_idempotent_and_backup(db_ready):
-    from nexora_eval import db
+    from eval_lab import db
 
     v = db.current_schema_version()
     assert v == db.MIGRATIONS[-1][0]
@@ -76,7 +76,7 @@ def test_migrations_idempotent_and_backup(db_ready):
     db.MIGRATIONS.append((v + 1, "test migration", lambda conn: ran.append(1)))
     try:
         assert db.migrate() == v + 1 and ran == [1]
-        assert list((db_ready / "backups").glob(f"nexora_eval-v{v}-*.sqlite3"))
+        assert list((db_ready / "backups").glob(f"eval_lab-v{v}-*.sqlite3"))
     finally:
         db.MIGRATIONS.pop()
     assert db.backup_database().exists()
@@ -151,7 +151,7 @@ def _wait(client, jid):
 
 
 def test_download_resume_and_checksum(client, http_server, monkeypatch):
-    from nexora_eval.modellab import service as ms
+    from eval_lab.modellab import service as ms
 
     url = f"http://127.0.0.1:{http_server.server_port}/models/tiny-Q4_K_M.gguf"
     data = RangeHandler.payload
@@ -171,14 +171,14 @@ def test_download_resume_and_checksum(client, http_server, monkeypatch):
 
 
 def test_download_duplicates_refused_and_oversized_part_discarded(client, http_server, data_dir):
-    from nexora_eval import jobs
-    from nexora_eval.modellab import service as ms
+    from eval_lab import jobs
+    from eval_lab.modellab import service as ms
 
     url = f"http://127.0.0.1:{http_server.server_port}/m/dup-Q4_K_M.gguf"
     params = {"url": url, "size_bytes": len(RangeHandler.payload)}
     # an active job for the same file makes a second request fail with 400
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import Job
+    from eval_lab.db import session_scope
+    from eval_lab.orm import Job
 
     with session_scope() as s:
         s.add(Job(id="job_fake_active", kind="models.download", status="running", params=params))
@@ -204,7 +204,7 @@ def test_download_duplicates_refused_and_oversized_part_discarded(client, http_s
 
 # ------------------------------------------------------------------ Hugging Face adapter (mocked API)
 def test_hf_adapter_parsing():
-    from nexora_eval.modellab import hf
+    from eval_lab.modellab import hf
 
     def handler(req: httpx.Request) -> httpx.Response:
         if req.url.path == "/api/models":
@@ -232,9 +232,9 @@ def test_hf_adapter_parsing():
 
 # ------------------------------------------------------------------ openai-compatible adapter (mocked SSE)
 def test_openai_compat_streaming_and_errors(monkeypatch):
-    from nexora_eval.config import GenerationDefaults
-    from nexora_eval.providers.base import ProviderError
-    from nexora_eval.providers.openai_compat import OpenAICompatProvider
+    from eval_lab.config import GenerationDefaults
+    from eval_lab.providers.base import ProviderError
+    from eval_lab.providers.openai_compat import OpenAICompatProvider
 
     sse = "".join(f"data: {json.dumps(e)}\n\n" for e in [
         {"choices": [{"delta": {"content": "Hel"}}]}, {"choices": [{"delta": {"content": "lo"}, "finish_reason": "stop"}]},
@@ -263,13 +263,13 @@ def test_openai_compat_streaming_and_errors(monkeypatch):
 
 
 def test_adb_result_normalisation_never_invents():
-    from nexora_eval.devices.adb import REMOTE_PATH_RE, normalise_result
+    from eval_lab.devices.adb import REMOTE_PATH_RE, normalise_result
 
     n = normalise_result({"load_time_ms": 1200, "tokens_per_s": "fast", "model_name": "x"})
     assert n["load_time_ms"]["available"] and not n["tokens_per_s"]["available"] and n["peak_memory_mb"]["value"] is None
-    assert REMOTE_PATH_RE.match("/sdcard/Android/data/com.nexora.app/files/bench/result.json")
+    assert REMOTE_PATH_RE.match("/sdcard/Android/data/com.example.studyapp/files/bench/result.json")
     assert not REMOTE_PATH_RE.match("/data/data/com.x/secret.json")
-    from nexora_eval.devices.adb import AdbError, pull_result_file
+    from eval_lab.devices.adb import AdbError, pull_result_file
 
     with pytest.raises(AdbError):
         pull_result_file("emulator-5554", "/sdcard/Android/data/com.x/files/../../../x.json")

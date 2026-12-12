@@ -96,17 +96,17 @@ def judge_responder(msgs):
 
 @pytest.fixture()
 def scripted(monkeypatch):
-    from nexora_eval.providers import registry
-    from nexora_eval.providers.mock import MockProvider
+    from eval_lab.providers import registry
+    from eval_lab.providers.mock import MockProvider
 
     def fake_build(cfg):
         return MockProvider(cfg.name, {"ref": reference_responder, "judge": judge_responder, "judge2": judge_responder}[cfg.name])
 
     monkeypatch.setattr(registry, "build_provider", fake_build)
-    import nexora_eval.evaluation.runner as runner
+    import eval_lab.evaluation.runner as runner
     monkeypatch.setattr(runner, "build_provider", fake_build)
 
-    from nexora_eval.modellab import service as ms
+    from eval_lab.modellab import service as ms
 
     orig = ms.provider_for_model
 
@@ -127,7 +127,9 @@ def test_full_pipeline(client, tmp_path, scripted):
     notes.write_text(NOTES_TXT)
     before = {p: p.read_bytes() for p in (exam, notes)}
 
-    # ---------------- documents
+    # ---------------- documents (scanning requires an explicitly permitted root)
+    permitted = client.post("/api/documents/roots", json={"root": str(lib)})
+    assert permitted.status_code == 200, permitted.text
     jid = client.post("/api/documents/scan", json={"root": str(lib)}).json()["job_id"]
     assert wait_job(client, jid)["status"] == "completed"
     docs = {d["filename"]: d for d in client.get("/api/documents").json()}
@@ -284,8 +286,8 @@ def test_full_pipeline(client, tmp_path, scripted):
     assert all(p.read_bytes() == b for p, b in before.items())
 
     # retrieval mode: notes are approved learning material, exam paper is excluded
-    from nexora_eval.db import session_scope
-    from nexora_eval.evaluation.retrieval import Retriever
+    from eval_lab.db import session_scope
+    from eval_lab.evaluation.retrieval import Retriever
 
     with session_scope() as s:
         hits = Retriever.build(s, "Biology").search("define osmosis")
@@ -293,9 +295,9 @@ def test_full_pipeline(client, tmp_path, scripted):
 
 
 def test_restart_recovery(db_ready):
-    from nexora_eval import jobs
-    from nexora_eval.db import session_scope
-    from nexora_eval.orm import Job
+    from eval_lab import jobs
+    from eval_lab.db import session_scope
+    from eval_lab.orm import Job
 
     with session_scope() as s:
         s.add(Job(id="job_resumable", kind="documents.reprocess", status="running", resumable=True, params={"document_ids": []}))
@@ -309,7 +311,7 @@ def test_restart_recovery(db_ready):
 
 
 def test_job_cancellation(db_ready):
-    from nexora_eval import jobs
+    from eval_lab import jobs
 
     @jobs.handler("test.slow")
     def slow(ctx):

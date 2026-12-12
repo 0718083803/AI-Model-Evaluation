@@ -135,6 +135,7 @@ function ModelDetail({ id, onClose }: { id: string; onClose: () => void }) {
   const [out, setOut] = useState<any>(null);
   const [logs, setLogs] = useState("");
   const [profileName, setProfileName] = useState("");
+  const [externalConsent, setExternalConsent] = useState(false);
   const { busy, run } = useAction();
   if (!m) return <Modal title="Model" onClose={onClose}><Loading error={error} /></Modal>;
   const g = gen ?? settings?.generation_defaults;
@@ -181,8 +182,16 @@ function ModelDetail({ id, onClose }: { id: string; onClose: () => void }) {
           {m.runtime === "llamacpp_server" && !settings?.llama_server_path && <div className="note warn">Set the path to llama.cpp's <code>llama-server</code> executable in Settings first.</div>}
           <Field label="Prompt"><textarea value={prompt} onChange={(e) => setPrompt(e.target.value)} /></Field>
           <GenerationForm value={g} onChange={setGen} />
+          {m.is_external && (!settings?.external_ai_enabled
+            ? <div className="note warn small">This model is hosted externally{m.provider_name ? ` (${m.provider_name} at ${m.provider_base_url || "an external service"})` : ""}, but external AI is disabled in Settings. Nothing can be sent until you enable it.</div>
+            : (
+              <label className="check">
+                <input type="checkbox" checked={externalConsent} onChange={(e) => setExternalConsent(e.target.checked)} />
+                <span className="err">This model is hosted externally{m.provider_name ? ` (${m.provider_name} at ${m.provider_base_url || "an external service"})` : ""}. The test prompt will be sent there. I confirm this per-run transmission.</span>
+              </label>
+            ))}
           <div className="row">
-            <button className="btn primary" disabled={busy} onClick={() => run(() => api.post(`/api/models/${id}/test`, { prompt, generation: g }).then(setOut)).then(reload)}>Run test prompt</button>
+            <button className="btn primary" disabled={busy || (m.is_external && (!settings?.external_ai_enabled || !externalConsent))} onClick={() => run(() => api.post(`/api/models/${id}/test`, { prompt, generation: g, external_consent: externalConsent }).then(setOut)).then(reload)}>Run test prompt</button>
             <span className="spacer" />
             <input placeholder="Profile name" value={profileName} onChange={(e) => setProfileName(e.target.value)} style={{ width: 200 }} />
             <button className="btn" disabled={!profileName || busy} onClick={() => run(() => api.post("/api/models/profiles", { name: profileName, model_id: id, params: g }), "Saved as experiment profile")}>Save settings as profile</button>

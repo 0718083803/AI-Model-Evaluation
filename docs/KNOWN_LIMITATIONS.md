@@ -47,9 +47,9 @@
 - **OCR** quality depends on Tesseract. OCR is used only for pages without a text layer. Your sampled PDFs all had text layers.
 - **AI judge** scores are estimates. Use the calibration workflow (human marks on a sample) and check agreement before relying on judge-heavy benchmarks. Numeric answers with a wrong final value get 0. Partial credit for working is not yet given.
 - **Deployment metrics**: CPU and GPU utilisation are not sampled. GPU is not auto-detected. RSS is measured for llama-server only (not Ollama or remote endpoints). TTFT includes prompt processing. `cache_prompt` is disabled for fair per-question timing.
-- **Retrieval (Nexora-integrated mode)** is a simple BM25 over approved notes/textbooks. It approximates, but is not, Nexora's own retrieval.
+- **Retrieval (education-integrated mode)** is a simple BM25 over approved notes/textbooks. It approximates, but is not, the companion app's own retrieval.
 - **Hidden test protection** applies to benchmark/experiment views and exports. The Dataset Studio authoring view still shows all questions.
-- **Device testing** has not been verified with a phone. It needs a benchmark mode in the Nexora app (see DEVICE_TESTING.md).
+- **Device testing** has not been verified with a phone. It needs a benchmark mode in the companion app (see DEVICE_TESTING.md).
 - **Scale**: list endpoints load full tables. They are fine for thousands of questions but not yet paginated server-side for very large libraries.
 - **Single user**: no accounts; reviewer recorded as `local-user`.
 - **Licensing**: the app records permissions but cannot determine them. Most of your current PDFs have unknown permission status, so anything derived from them is flagged for private research use only.

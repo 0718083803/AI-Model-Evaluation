@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
-import { api } from "../api";
+import { api, qs } from "../api";
 import { Badge, Empty, Loading, PageHead, Panel, fmt, useAction, useLoad } from "../components/ui";
+import { useActiveWorkspaceId } from "../workspace";
 
 export default function History() {
-  const { data, error, reload } = useLoad(() => api.get("/api/experiments"));
+  const ws = useActiveWorkspaceId();
+  const { data, error, reload } = useLoad(() => api.get(`/api/experiments${qs({ workspace_id: ws })}`), [ws]);
   const { data: audit } = useLoad(() => api.get("/api/audit?limit=60"));
   const { busy, run } = useAction();
   return (
@@ -16,13 +18,13 @@ export default function History() {
             <tbody>
               {data.map((e: any) => (
                 <tr key={e.id}>
-                  <td><Link to={`/results/${e.id}`}>{e.name}</Link><div className="mono muted">{e.id}</div></td>
+                  <td><Link to={e.kind === "dataset" ? `/experiments/${e.id}` : `/results/${e.id}`}>{e.name}</Link><div className="mono muted">{e.id}</div></td>
                   <td><Badge v={e.status} /></td>
                   <td className="small">{e.models.map((m: any) => m.name).join(", ")}</td>
                   <td className="small">{e.mode}</td><td>{e.split}</td><td className="num">{e.repeats}</td>
                   <td className="small">{e.prompt_template}</td><td className="small">{e.judge || "human"}</td>
                   <td className="small">{fmt.date(e.created_at)}</td><td className="small">{fmt.date(e.finished_at)}</td>
-                  <td>{!["running", "queued", "completed"].includes(e.status) && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${e.id}/start`), "Resumed").then(reload)}>Resume</button>}</td>
+                  <td>{!["running", "queued", "completed"].includes(e.status) && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${e.id}/start?workspace_id=${ws}`), "Resumed").then(reload)}>Resume</button>}</td>
                 </tr>
               ))}
             </tbody>

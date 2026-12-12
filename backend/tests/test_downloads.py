@@ -14,9 +14,9 @@ from pathlib import Path
 
 import pytest
 
-from nexora_eval.jobs import JobCancelled
-from nexora_eval.modellab import service as ms
-from nexora_eval.modellab.gguf import write_test_gguf
+from eval_lab.jobs import JobCancelled
+from eval_lab.modellab import service as ms
+from eval_lab.modellab.gguf import write_test_gguf
 
 
 # ------------------------------------------------------------------ fake job context
@@ -201,7 +201,7 @@ def call(state: State, url: str, target_name: str = "tiny-Q4_K_M.gguf", *, sha: 
 
 
 def session():
-    from nexora_eval.db import session_scope
+    from eval_lab.db import session_scope
 
     return session_scope()
 
@@ -220,7 +220,7 @@ def test_normal_download(db_ready, httpd, tmp_path):
     assert ctx.diagnostics["http_status"] == 200
     assert ctx.progress == len(state.payload)
 
-    from nexora_eval.orm import LLMModel
+    from eval_lab.orm import LLMModel
 
     with session() as s:
         m = s.query(LLMModel).one()
@@ -311,7 +311,7 @@ def test_checksum_mismatch_is_quarantined(db_ready, httpd, tmp_path):
     q = ms.quarantined_path(target)
     assert q.exists() and q.stat().st_size == len(state.payload)
 
-    from nexora_eval.orm import LLMModel
+    from eval_lab.orm import LLMModel
 
     with session() as s:
         assert s.query(LLMModel).count() == 0
@@ -327,7 +327,7 @@ def test_no_checksum_verifies_size_only(db_ready, httpd, tmp_path):
     assert target.stat().st_size == len(state.payload)
     assert "No authoritative checksum" in ctx.diagnostics["integrity_note"]
 
-    from nexora_eval.orm import LLMModel
+    from eval_lab.orm import LLMModel
 
     with session() as s:
         assert s.query(LLMModel).one().files[0].provenance["integrity"] == "size_only"
@@ -496,7 +496,7 @@ def test_db_failure_then_reconcile_recovers_file(db_ready, httpd, tmp_path, monk
     rec = ms.reconcile_managed_models()
     assert rec["recovered"] >= 1
 
-    from nexora_eval.orm import LLMModel
+    from eval_lab.orm import LLMModel
 
     with session() as s:
         m = s.query(LLMModel).one()
@@ -507,8 +507,8 @@ def test_db_failure_then_reconcile_recovers_file(db_ready, httpd, tmp_path, monk
 
 # ------------------------------------------------------------------ 18. restart recovery
 def test_restart_requeues_resumable_and_interrupts_others(db_ready):
-    from nexora_eval.jobs import recover_interrupted_jobs
-    from nexora_eval.orm import Job
+    from eval_lab.jobs import recover_interrupted_jobs
+    from eval_lab.orm import Job
 
     with session() as s:
         a = Job(kind="models.download", status="running", resumable=True, params={})
@@ -527,7 +527,7 @@ def test_restart_requeues_resumable_and_interrupts_others(db_ready):
 
 # ------------------------------------------------------------------ 19. restart after move
 def test_restart_after_download_before_metadata(db_ready, client):
-    from nexora_eval.config import get_settings
+    from eval_lab.config import get_settings
 
     orphan = get_settings().resolved_models_dir() / "orphan" / "recovered-Q4_K_M.gguf"
     orphan.parent.mkdir(parents=True, exist_ok=True)
@@ -558,7 +558,7 @@ def test_valid_complete_partial_installs_without_network(db_ready, httpd, tmp_pa
 
 # ------------------------------------------------------------------ 21. duplicates
 def test_duplicate_download_is_refused(client):
-    from nexora_eval.orm import Job
+    from eval_lab.orm import Job
 
     url = "https://example.com/dup-Q4_K_M.gguf"
     with session() as s:
@@ -570,7 +570,7 @@ def test_duplicate_download_is_refused(client):
 
 
 def test_active_download_lock_refuses_second_writer(db_ready, httpd, tmp_path):
-    from nexora_eval.jobs import JobContext
+    from eval_lab.jobs import JobContext
 
     state, base = httpd
     state.payload = make_payload(tmp_path)
@@ -590,9 +590,9 @@ def test_active_download_lock_refuses_second_writer(db_ready, httpd, tmp_path):
 
 # ------------------------------------------------------------------ 22. runtime discovery
 def test_installed_model_is_discoverable_for_runtime(db_ready, httpd, tmp_path):
-    from nexora_eval.api.models import _model_out
-    from nexora_eval.modellab.gguf import read_gguf
-    from nexora_eval.orm import LLMModel
+    from eval_lab.api.models import _model_out
+    from eval_lab.modellab.gguf import read_gguf
+    from eval_lab.orm import LLMModel
 
     state, base = httpd
     state.payload = make_payload(tmp_path)
@@ -650,7 +650,7 @@ def test_invalid_gguf_is_kept_but_not_installed(db_ready, httpd, tmp_path):
 
 # ------------------------------------------------------------------ checksum source rules
 def test_hf_lfs_sha256_rules():
-    from nexora_eval.modellab.hf import lfs_sha256
+    from eval_lab.modellab.hf import lfs_sha256
 
     good = "A" * 64
     assert lfs_sha256({"sha256": good}) == good.lower()
@@ -708,7 +708,7 @@ def test_cross_host_redirect_does_not_leak_authorization():
 
 # ------------------------------------------------------------------ diagnostics
 def test_diagnostics_report_redacts_signed_url():
-    from nexora_eval.orm import Job
+    from eval_lab.orm import Job
 
     job = Job(
         id="job_test", kind="models.download", status="failed",

@@ -12,13 +12,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 @pytest.fixture()
 def data_dir(tmp_path, monkeypatch):
     d = tmp_path / "data"
-    monkeypatch.setenv("NEXORA_DATA_DIR", str(d))
-    from nexora_eval import config, db
+    monkeypatch.setenv("EVAL_DATA_DIR", str(d))
+    from eval_lab import config, db
 
     config.reset_settings_cache()
     db.reset_engine()
     yield d
-    from nexora_eval import jobs
+    from eval_lab import jobs
 
     jobs.runner.stop()
     db.reset_engine()
@@ -29,22 +29,22 @@ def data_dir(tmp_path, monkeypatch):
 def client(data_dir):
     from fastapi.testclient import TestClient
 
-    from nexora_eval.main import create_app
+    from eval_lab.main import create_app
 
-    with TestClient(create_app(), headers={"X-Nexora-Client": "1"}) as c:
+    with TestClient(create_app(), headers={"X-Eval-Client": "1"}) as c:
         yield c
 
 
 @pytest.fixture()
 def db_ready(data_dir):
     """Database migrated, handlers registered, no web server."""
-    from nexora_eval.db import migrate, session_scope
-    from nexora_eval.evaluation.templates import seed_defaults
-    from nexora_eval.main import startup  # noqa: F401  (imports handler modules)
-    import nexora_eval.dataset.service  # noqa: F401
-    import nexora_eval.documents.service  # noqa: F401
-    import nexora_eval.evaluation.runner  # noqa: F401
-    import nexora_eval.modellab.service  # noqa: F401
+    from eval_lab.db import migrate, session_scope
+    from eval_lab.evaluation.templates import seed_defaults
+    from eval_lab.main import startup  # noqa: F401  (imports handler modules)
+    import eval_lab.dataset.service  # noqa: F401
+    import eval_lab.documents.service  # noqa: F401
+    import eval_lab.evaluation.runner  # noqa: F401
+    import eval_lab.modellab.service  # noqa: F401
 
     migrate()
     with session_scope() as s:
@@ -52,4 +52,4 @@ def db_ready(data_dir):
     return data_dir
 
 
-REAL_DOCS = Path(os.environ.get("NEXORA_REAL_DOCS", "/mnt/user-data/uploads/OFFLINE AI BENCHMARK PLATFORM"))
+REAL_DOCS = Path(os.environ.get("EVAL_REAL_DOCS", "/mnt/user-data/uploads/OFFLINE AI BENCHMARK PLATFORM"))

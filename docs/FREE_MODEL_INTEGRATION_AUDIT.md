@@ -1,6 +1,6 @@
 # Free model integration — architecture audit (Phase A)
 
-Date: 11 Dec 2026. Scope: what already exists in Nexora Eval Lab v0.1.0 for running free local
+Date: 11 Dec 2026. Scope: what already exists in Eval Lab v0.1.0 for running free local
 models in Dataset Studio, what is missing, and the smallest plan that closes the gap without
 duplicating runtimes, document processors, job queues or dataset services.
 
@@ -15,7 +15,7 @@ duplicating runtimes, document processors, job queues or dataset services.
 | Python (backend venv) | 3.14.7 |
 | Node / npm | 26.14.0 / 11.21.3 (frontend `node_modules` not installed; `frontend/dist` is prebuilt) |
 | llama.cpp | `tools/llama.cpp/llama-server.exe` configured in Settings; it has already served SmolLM2-135M successfully (log: ~83–96 tokens/s generation) |
-| Running processes | The user's Nexora Eval Lab instance (`python -m nexora_eval`, 2 processes) and one `llama-server.exe` with SmolLM2-135M loaded |
+| Running processes | The user's Eval Lab instance (`python -m eval_lab`, 2 processes) and one `llama-server.exe` with SmolLM2-135M loaded |
 | Backend tests | 45 passed, 1 skipped (baseline before this milestone) |
 | Database | schema v1; 32 documents, 378 extracted exam questions, 0 benchmark suites, 0 provider configs |
 

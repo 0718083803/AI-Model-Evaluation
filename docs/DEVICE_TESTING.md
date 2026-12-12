@@ -1,6 +1,6 @@
 # Android device testing (Phase 8). Not yet verified on a device.
 
-Desktop measurements do not represent phone performance. This module measures what Nexora actually does on the phone, through the app's own inference pipeline (Flutter + llamadart).
+Desktop measurements do not represent phone performance. This module measures what the companion education app actually does on the phone, through the app's own inference pipeline (Flutter + llamadart).
 
 ## What the platform does (read-only)
 
@@ -13,7 +13,9 @@ Desktop measurements do not represent phone performance. This module measures wh
 
 1. Enable *Developer options → USB debugging* on the phone, connect by USB, accept the prompt.
 2. Install Android platform-tools on Windows and set the `adb.exe` path in Settings.
-3. In the Nexora app (not part of this project), add a **benchmark mode** that loads a model, runs a fixed prompt set, logs with tag `NexoraBench` and writes:
+3. In the companion app (not part of this project), add a **benchmark mode** that loads a model, runs a fixed prompt set, logs with tag `NexoraBench` and writes:
+
+> The `NexoraBench` logcat tag is an external contract with the currently shipped companion app. It is intentionally retained until that app is renamed and field devices are updated.
 
 ```json
 {
@@ -40,4 +42,4 @@ Any metric not provided is stored as **unavailable**, never estimated. `app_pss_
 
 ## Status
 
-The ADB commands and parsing are unit-tested, but have not run against a real device, and the Nexora benchmark mode does not exist yet. Do not treat device numbers as validated until both are confirmed.
+The ADB commands and parsing are unit-tested, but have not run against a real device, and the companion app benchmark mode does not exist yet. Do not treat device numbers as validated until both are confirmed.

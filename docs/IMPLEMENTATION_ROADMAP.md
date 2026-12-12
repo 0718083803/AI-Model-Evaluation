@@ -12,7 +12,7 @@ Legend: ✅ implemented and tested here · 🟡 implemented, not yet verified in
 | 5 Benchmark Studio | Suites, versions, membership, seeded stratified splits, hidden test, publish/freeze, new versions | ✅ |
 | 6 Evaluation Centre | Multi-model × multi-benchmark experiments, deterministic grading, AI judge (blind, validated), second judge, resumable execution, failure taxonomy | ✅ (scripted providers) · 🟡 real models |
 | 7 Results & Leaderboards | Summaries, subject/topic/type/difficulty, deployment, consistency, question-level comparison, human adjudication, judge agreement, 8 leaderboards, CSV/JSON/HTML | ✅ |
-| 8 Device Testing | ADB inspection, result-file import, manual entry, logcat, history | 🟡 built; **not verified on a device**; needs a benchmark mode in the Nexora app (see DEVICE_TESTING.md) |
+| 8 Device Testing | ADB inspection, result-file import, manual entry, logcat, history | 🟡 built; **not verified on a device**; needs a benchmark mode in the companion app (see DEVICE_TESTING.md) |
 | 9 QA & release | Regression suite, security checks, backups | ✅ automated tests · 🟡 Windows start/stop, real-model end-to-end, performance on large libraries |
 
 ## Next steps (in order)
@@ -22,5 +22,5 @@ Legend: ✅ implemented and tested here · 🟡 implemented, not yet verified in
 3. Scan the full study-materials folder (all 32 PDFs). Review classifications and record permissions.
 4. Configure a judge provider. Draft answers for a first approved set of Heritage/Biology questions. Mark ~30 answers by hand as calibration to measure judge agreement.
 5. Publish a first formal benchmark and run a 2–3 model comparison.
-6. Add a benchmark mode to the Nexora app that writes `result.json` (schema in DEVICE_TESTING.md), then verify Phase 8 on a real phone.
+6. Add a benchmark mode to the companion app that writes `result.json` (schema in DEVICE_TESTING.md), then verify Phase 8 on a real phone.
 7. Later: LLM-assisted classification fallback, CPU-utilisation sampling, PDF reports, Shona-language benchmark once a reviewed dataset exists.

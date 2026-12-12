@@ -156,12 +156,12 @@ Not verified / still open:
 
 ```bat
 :: 1. isolated data directory with the published smoke benchmark
-set NEXORA_DATA_DIR=%CD%\.phase2-acceptance\data
+set EVAL_DATA_DIR=%CD%\.phase2-acceptance\data
 backend\.venv\Scripts\python.exe scripts\create_smoke_dataset.py
 
 :: 2. start the app on a spare port
 cd backend
-.venv\Scripts\python.exe -m nexora_eval --port 8877 --no-browser
+.venv\Scripts\python.exe -m eval_lab --port 8877 --no-browser
 
 :: 3. register the existing model in place, create and start the experiment with the settings
 ::    in the Run settings table (POST /api/models/import, POST /api/experiments)
@@ -171,7 +171,7 @@ cd ..
 backend\.venv\Scripts\python.exe scripts\generate_smoke_report.py --experiment-id exp_c475ea8ca71443389479
 ```
 
-For the production UI: restart the app (stop the old `python -m nexora_eval` instance started by
+For the production UI: restart the app (stop the old `python -m eval_lab` instance started by
 `start.bat`), open Evaluation Centre, select `QWEN_0.5B_SMOKE_TEST_V1` and the installed Qwen model,
 confirm 10 questions in the validation split, run with the settings above, then open Results, apply
 human review, and use **Generate report**.

@@ -17,7 +17,7 @@ Browser (Chrome/Edge)  ──HTTP 127.0.0.1──▶  FastAPI (uvicorn, single p
                                                ├─ jobs.py          persistent background jobs
                                                └─ db.py / orm.py   SQLite (WAL) + SQLAlchemy 2 + migrations
                                                         │
-                                   data/nexora_eval.sqlite3, data/logs, data/backups, data/models
+                                   data/eval_lab.sqlite3, data/logs, data/backups, data/models
 ```
 
 Modules communicate through the database and small service functions; the evaluation engine only knows the `ChatProvider` interface, so model runtimes, documents and benchmarks are decoupled.
@@ -45,7 +45,7 @@ All IDs are stable prefixed strings (`doc_…`, `q_…`, `exp_…`).
 ## Request flow: one experiment answer
 
 1. Runner loads the model once (`provider_for_model`; one resident llama-server, re-launched if runtime settings differ).
-2. Renders the frozen template with the snapshot (plus BM25-retrieved notes in Nexora-integrated mode).
+2. Renders the frozen template with the snapshot (plus BM25-retrieved notes in education-integrated mode).
 3. Streams the answer, recording TTFT, latency, tokens/s and peak RSS.
 4. Saves the response **before** evaluation.
 5. Evaluation: runtime failure/timeout/empty → recorded outcome; MCQ → exact match; numeric → tolerance; subjective → judge (only if allowed by the external-transmission policy), optional second judge with disagreement flag; otherwise `pending_review`.
@@ -54,7 +54,7 @@ All IDs are stable prefixed strings (`doc_…`, `q_…`, `exp_…`).
 ## Security model
 
 - Binds to `127.0.0.1` only. LAN binding needs an explicit `allow_lan`.
-- Host-header allow-list (DNS-rebinding protection) and an `X-Nexora-Client` header on all state-changing requests (CSRF protection; no CORS enabled).
-- Secrets live in the OS keyring (Windows Credential Manager) or `NEXORA_SECRET_*` env vars. The API only reports `configured: true/false`. Logs pass through a redaction filter.
+- Host-header allow-list (DNS-rebinding protection) and an `X-Eval-Client` header on all state-changing requests (CSRF protection; no CORS enabled).
+- Secrets live in the OS keyring (Windows Credential Manager) or `EVAL_SECRET_*` env vars. The API only reports `configured: true/false`. Logs pass through a redaction filter.
 - The only executables run are the user-configured `llama-server`, `tesseract` and `adb`, with argument lists (`shell=False`). Nothing from a downloaded model is executed. Downloads are limited to `.gguf` files and verified against source SHA-256 when available.
 - External AI calls require a global opt-in **and** per-document `external_processing_permitted=true`. Only question-level content is sent.

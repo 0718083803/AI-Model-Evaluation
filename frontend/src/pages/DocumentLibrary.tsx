@@ -8,7 +8,7 @@ export default function DocumentLibrary() {
   const [filter, setFilter] = useState({ q: "", doc_type: "", review_status: "" });
   const [open, setOpen] = useState<string | null>(null);
   const { data: meta } = useLoad(() => api.get("/api/documents/meta"));
-  const { data: settings } = useLoad(() => api.get("/api/settings"));
+  const { data: settings, reload: reloadSettings } = useLoad(() => api.get("/api/settings"));
   const { data: docs, error, reload } = useLoad(() => api.get(`/api/documents${qs(filter)}`), [filter]);
   const { busy, run } = useAction();
 
@@ -23,22 +23,29 @@ export default function DocumentLibrary() {
 
   const label = (t: string) => meta?.doc_types.find((d: any) => d.value === t)?.label || t;
 
+  const allow = (r: string) =>
+    run(() => api.post("/api/documents/roots", { root: r }), "Folder permitted for scanning").then(reloadSettings);
+
+  const permitted = (r: string) => (settings?.document_roots || []).some((x: string) => x === r);
+
   return (
     <>
       <PageHead
         title="Document Library"
-        desc="Catalogue textbooks, past papers, marking schemes and notes. Files are read in place and never moved or modified. Classifications are proposals with confidence scores until you review them."
+        desc="Catalogue textbooks, past papers, marking schemes and notes. Files are read in place and never moved or modified. Only folders you explicitly permit can be scanned."
       />
       <Panel title="Import folder">
-        <Field label="Source folder (scanned recursively)" hint="Supported: PDF (text or scanned via OCR), DOCX, TXT, Markdown, CSV, PNG/JPG. Legacy .doc files are catalogued but not parsed.">
+        <Field label="Source folder (scanned recursively)" hint="Supported: PDF (text or scanned via OCR), DOCX, TXT, Markdown, CSV, PNG/JPG. Legacy .doc files are catalogued but not parsed. Add the folder as permitted before scanning.">
           <FolderPicker value={root} onChange={setRoot} />
         </Field>
         <div className="row">
-          <button className="btn primary" disabled={!root || busy} onClick={() => scan(root)}>Scan & classify</button>
+          <button className="btn primary" disabled={!root || busy || !permitted(root)} onClick={() => scan(root)}>Scan & classify</button>
+          {root && !permitted(root) && <button className="btn" disabled={busy} onClick={() => allow(root)}>Add as permitted folder</button>}
           {(settings?.document_roots || []).map((r: string) => (
             <button key={r} className="btn small" disabled={busy} onClick={() => scan(r)} title="Rescan (only new or changed files are processed)">↻ {r}</button>
           ))}
         </div>
+        {root && !permitted(root) && <div className="note small" style={{ marginTop: 8 }}>This folder is not permitted yet. Permitting it is an explicit action; files are read in place and never moved.</div>}
         {job && ["queued", "running"].includes(job.status) && (
           <div style={{ marginTop: 10 }}>
             <div className="small muted">{job.message}</div>

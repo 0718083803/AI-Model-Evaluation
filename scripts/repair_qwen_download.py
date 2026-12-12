@@ -9,9 +9,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 
-from nexora_eval.db import migrate, session_scope  # noqa: E402
-from nexora_eval.modellab import service as svc  # noqa: E402
-from nexora_eval.orm import Job  # noqa: E402
+from eval_lab.db import migrate, session_scope  # noqa: E402
+from eval_lab.modellab import service as svc  # noqa: E402
+from eval_lab.orm import Job  # noqa: E402
 
 JOB_ID = "job_f294cdf929b4489da8a0"  # the failed (checksum-mismatch) download job
 

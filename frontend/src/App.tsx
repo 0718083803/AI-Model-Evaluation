@@ -1,8 +1,17 @@
 import { useEffect, useState } from "react";
 import { NavLink, Route, Routes } from "react-router-dom";
 import { api } from "./api";
-import { ToastProvider } from "./components/ui";
+import { useLoad, ToastProvider } from "./components/ui";
+import { setActiveWorkspace, useActiveWorkspaceId, WORKSPACES_CHANGED } from "./workspace";
 import Dashboard from "./pages/Dashboard";
+import Workspaces from "./pages/Workspaces";
+import Datasets from "./pages/Datasets";
+import Experiments from "./pages/Experiments";
+import ExperimentDetail from "./pages/ExperimentDetail";
+import Comparisons from "./pages/Comparisons";
+import HumanReview from "./pages/HumanReview";
+import Analytics from "./pages/Analytics";
+import Reports from "./pages/Reports";
 import ModelLab from "./pages/ModelLab";
 import ModelDownloads from "./pages/ModelDownloads";
 import DocumentLibrary from "./pages/DocumentLibrary";
@@ -14,19 +23,64 @@ import History from "./pages/History";
 import DeviceTesting from "./pages/DeviceTesting";
 import Settings from "./pages/Settings";
 
-export const NAV = [
-  ["/", "Dashboard"],
-  ["/models", "Model Laboratory"],
-  ["/downloads", "Model Downloads"],
-  ["/documents", "Document Library"],
-  ["/dataset", "Dataset Studio"],
-  ["/benchmarks", "Benchmark Studio"],
-  ["/evaluate", "Evaluation Centre"],
-  ["/results", "Results & Leaderboards"],
-  ["/history", "Experiment History"],
-  ["/devices", "Device Testing"],
-  ["/settings", "Settings"],
-] as const;
+export const NAV: { group: string; items: [string, string][] }[] = [
+  {
+    group: "Platform",
+    items: [
+      ["/", "Dashboard"],
+      ["/workspaces", "Workspaces"],
+      ["/datasets", "Datasets"],
+      ["/models", "Models"],
+      ["/experiments", "Experiments"],
+      ["/comparisons", "Comparisons"],
+      ["/evaluate", "Evaluation"],
+      ["/human-review", "Human Review"],
+      ["/analytics", "Analytics"],
+      ["/reports", "Reports"],
+      ["/settings", "Settings"],
+    ],
+  },
+  {
+    group: "Education tools",
+    items: [
+      ["/downloads", "Model Downloads"],
+      ["/documents", "Document Library"],
+      ["/dataset", "Dataset Studio"],
+      ["/benchmarks", "Benchmark Studio"],
+      ["/results", "Results & Leaderboards"],
+      ["/history", "Experiment History"],
+      ["/devices", "Device Testing"],
+    ],
+  },
+];
+
+function WorkspaceSwitch() {
+  const active = useActiveWorkspaceId();
+  const { data, reload } = useLoad(() => api.get("/api/workspaces"));
+  const workspaces = (data || []).filter((w: any) => !w.archived_at);
+  useEffect(() => {
+    if (!data || active) return;
+    const def = data.find((w: any) => w.is_default) || data[0];
+    if (def) setActiveWorkspace(def.id);
+  }, [data, active]);
+  useEffect(() => {
+    const h = () => reload();
+    window.addEventListener(WORKSPACES_CHANGED, h);
+    return () => window.removeEventListener(WORKSPACES_CHANGED, h);
+  }, [reload]);
+  return (
+    <div className="ws">
+      <label htmlFor="ws-select">Workspace</label>
+      <select id="ws-select" value={active} onChange={(e) => setActiveWorkspace(e.target.value)} aria-label="Active workspace">
+        {!active && <option value="">Select…</option>}
+        {workspaces.map((w: any) => (
+          <option key={w.id} value={w.id}>{w.name}{w.is_default ? " (default)" : ""}</option>
+        ))}
+      </select>
+      <NavLink className="wslink" to="/workspaces">Manage workspaces</NavLink>
+    </div>
+  );
+}
 
 function ActiveJobs() {
   const [jobs, setJobs] = useState<any[]>([]);
@@ -66,15 +120,21 @@ export default function App() {
       <div className="shell">
         <aside className="side">
           <div className="brand">
-            <b>Nexora Eval Lab</b>
-            <span>Local model evaluation · 127.0.0.1</span>
+            <b>Eval Lab</b>
+            <span>Local evaluation platform · 127.0.0.1</span>
           </div>
+          <WorkspaceSwitch />
           <nav>
-            {NAV.map(([to, label], i) => (
-              <NavLink key={to} to={to} end={to === "/"}>
-                <span className="ix">{String(i + 1).padStart(2, "0")}</span>
-                {label}
-              </NavLink>
+            {NAV.map((g) => (
+              <div key={g.group}>
+                <div className="navgroup">{g.group}</div>
+                {g.items.map(([to, label], i) => (
+                  <NavLink key={to} to={to} end={to === "/"}>
+                    <span className="ix">{String(i + 1).padStart(2, "0")}</span>
+                    {label}
+                  </NavLink>
+                ))}
+              </div>
             ))}
           </nav>
           <ActiveJobs />
@@ -82,7 +142,15 @@ export default function App() {
         <main className="main">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/workspaces" element={<Workspaces />} />
+            <Route path="/datasets" element={<Datasets />} />
             <Route path="/models" element={<ModelLab />} />
+            <Route path="/experiments" element={<Experiments />} />
+            <Route path="/experiments/:id" element={<ExperimentDetail />} />
+            <Route path="/comparisons" element={<Comparisons />} />
+            <Route path="/human-review" element={<HumanReview />} />
+            <Route path="/analytics" element={<Analytics />} />
+            <Route path="/reports" element={<Reports />} />
             <Route path="/downloads" element={<ModelDownloads />} />
             <Route path="/documents" element={<DocumentLibrary />} />
             <Route path="/dataset" element={<DatasetStudio />} />

@@ -2,13 +2,15 @@ import { Fragment, useEffect, useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { api, qs } from "../api";
 import { Badge, Bars, Empty, Field, Loading, Modal, PageHead, Panel, Tabs, fmt, useAction, useLoad } from "../components/ui";
+import { useActiveWorkspaceId } from "../workspace";
 
 export default function Results() {
   const { id } = useParams();
   const [sp, setSp] = useSearchParams();
   const tab = sp.get("tab") || (id ? "experiment" : "leaderboards");
   const nav = useNavigate();
-  const { data: exps } = useLoad(() => api.get("/api/experiments"));
+  const ws = useActiveWorkspaceId();
+  const { data: exps } = useLoad(() => api.get(`/api/experiments${qs({ workspace_id: ws })}`), [ws]);
   return (
     <>
       <PageHead title="Results & Leaderboards" desc="Academic scores, subject breakdowns, deployment metrics and consistency are reported separately. Unscored answers (pending human marking) are shown as coverage, never silently counted.">
@@ -28,7 +30,8 @@ export default function Results() {
 }
 
 function ExperimentView({ id }: { id: string }) {
-  const { data: s, error, reload } = useLoad(() => api.get(`/api/experiments/${id}`), [id]);
+  const ws = useActiveWorkspaceId();
+  const { data: s, error, reload } = useLoad(() => api.get(`/api/experiments/${id}${qs({ workspace_id: ws })}`), [id, ws]);
   const { busy, run } = useAction();
   const running = s && ["running", "queued"].includes(s.experiment.status);
   useEffect(() => {
@@ -43,15 +46,15 @@ function ExperimentView({ id }: { id: string }) {
     <>
       <Panel title={<>{e.name} <Badge v={e.status} /></>} actions={
         <>
-          {["cancelled", "failed", "completed_with_failures", "draft", "interrupted"].includes(e.status) && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${id}/start`), "Resuming — finished answers are kept").then(reload)}>Resume / re-run missing</button>}
-          <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${id}/rejudge`, {}), "Re-evaluating pending answers")}>Re-evaluate pending</button>
-          <a className="btn small" href={`/api/experiments/${id}/export.html`} target="_blank" rel="noreferrer">HTML report</a>
-          <a className="btn small" href={`/api/experiments/${id}/export.csv`}>CSV</a>
-          <a className="btn small" href={`/api/experiments/${id}/export.json`}>JSON</a>
+          {["cancelled", "failed", "completed_with_failures", "draft", "interrupted"].includes(e.status) && <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${id}/start?workspace_id=${ws}`), "Resuming — finished answers are kept").then(reload)}>Resume / re-run missing</button>}
+          <button className="btn small" disabled={busy} onClick={() => run(() => api.post(`/api/experiments/${id}/rejudge?workspace_id=${ws}`, {}), "Re-evaluating pending answers")}>Re-evaluate pending</button>
+          <a className="btn small" href={`/api/experiments/${id}/export.html?workspace_id=${ws}`} target="_blank" rel="noreferrer">HTML report</a>
+          <a className="btn small" href={`/api/experiments/${id}/export.csv?workspace_id=${ws}`}>CSV</a>
+          <a className="btn small" href={`/api/experiments/${id}/export.json?workspace_id=${ws}`}>JSON</a>
         </>
       }>
         <div className="small muted">
-          Mode <b>{e.mode === "nexora_integrated" ? "Nexora-integrated (retrieval + tutor prompt)" : "model-only"}</b> · split <b>{e.split}</b> · {e.repeats} run(s) · benchmarks {Object.values(e.benchmarks).join(", ")} ·
+          Mode <b>{e.mode === "education_integrated" ? "Education-integrated (retrieval + tutor prompt)" : "model-only"}</b> · split <b>{e.split}</b> · {e.repeats} run(s) · benchmarks {Object.values(e.benchmarks).join(", ")} ·
           prompt {c.prompt_template?.name} v{c.prompt_template?.version} · judge {c.judge ? `${c.judge.name} (${c.judge.model_name})` : "none (human marking)"}{c.second_judge ? ` + ${c.second_judge.name}` : ""} · temp {c.generation?.temperature} · max tokens {c.generation?.max_tokens} · seed {String(c.generation?.seed)} · ctx {c.generation?.n_ctx}
         </div>
         {s.models.some((m: any) => m.is_dry_run) && <div className="note warn" style={{ marginTop: 8 }}>Includes a dry-run placeholder model — its results are not model performance.</div>}
@@ -137,9 +140,10 @@ function ExperimentView({ id }: { id: string }) {
 const OUTCOMES = ["", "correct", "partially_correct", "incorrect", "unanswered", "timeout", "runtime_failure", "evaluation_failure", "pending_review"];
 
 function Responses({ id }: { id: string }) {
-  const { data: s } = useLoad(() => api.get(`/api/experiments/${id}`), [id]);
+  const ws = useActiveWorkspaceId();
+  const { data: s } = useLoad(() => api.get(`/api/experiments/${id}${qs({ workspace_id: ws })}`), [id, ws]);
   const [f, setF] = useState<any>({ model: "", outcome: "", subject: "", needs_review: "", review_status: "", reveal_hidden: false });
-  const { data: rows, error, reload } = useLoad(() => api.get(`/api/experiments/${id}/responses${qs(f)}`), [id, f]);
+  const { data: rows, error, reload } = useLoad(() => api.get(`/api/experiments/${id}/responses${qs({ ...f, workspace_id: ws })}`), [id, f, ws]);
   const [open, setOpen] = useState<string | null>(null);
   return (
     <>
@@ -182,7 +186,8 @@ function Responses({ id }: { id: string }) {
 }
 
 function ResponseDetail({ id, onClose }: { id: string; onClose: () => void }) {
-  const { data: d, error, reload } = useLoad(() => api.get(`/api/responses/${id}`), [id]);
+  const ws = useActiveWorkspaceId();
+  const { data: d, error, reload } = useLoad(() => api.get(`/api/responses/${id}${qs({ workspace_id: ws })}`), [id, ws]);
   const [mark, setMark] = useState({ score: "", comment: "", calibration: false });
   const [review, setReview] = useState({ status: "pending", comment: "" });
   const { busy, run } = useAction();
@@ -233,7 +238,7 @@ function ResponseDetail({ id, onClose }: { id: string; onClose: () => void }) {
             <Field label="Comment"><input value={mark.comment} onChange={(e) => setMark({ ...mark, comment: e.target.value })} /></Field>
           </div>
           <label className="check small"><input type="checkbox" checked={mark.calibration} onChange={(e) => setMark({ ...mark, calibration: e.target.checked })} /> Calibration only (measures judge agreement, does not change the score)</label>
-          <button className="btn primary" disabled={mark.score === "" || busy} onClick={() => run(() => api.post(`/api/responses/${id}/human-mark`, { score: Number(mark.score), comment: mark.comment || null, calibration: mark.calibration }), mark.calibration ? "Calibration mark saved" : "Human mark saved — it now overrides the judge").then(reload)}>Save mark</button>
+          <button className="btn primary" disabled={mark.score === "" || busy} onClick={() => run(() => api.post(`/api/responses/${id}/human-mark?workspace_id=${ws}`, { score: Number(mark.score), comment: mark.comment || null, calibration: mark.calibration }), mark.calibration ? "Calibration mark saved" : "Human mark saved — it now overrides the judge").then(reload)}>Save mark</button>
           <h3>Human review status</h3>
           <div className="note small" style={{ marginBottom: 6 }}>This records your judgement about the answer. It is stored separately from the model score and <b>does not change the score</b>.</div>
           <div className="row inline">
@@ -242,7 +247,7 @@ function ResponseDetail({ id, onClose }: { id: string; onClose: () => void }) {
               <option value="rejected">Rejected</option><option value="needs_correction">Needs correction</option>
             </select>
             <input placeholder="Review comment (optional)" value={review.comment} onChange={(e) => setReview({ ...review, comment: e.target.value })} style={{ flex: 1 }} />
-            <button className="btn" disabled={busy} onClick={() => run(() => api.post(`/api/responses/${id}/review`, { status: review.status, comment: review.comment || null }), "Human review status saved").then(reload)}>Save review status</button>
+            <button className="btn" disabled={busy} onClick={() => run(() => api.post(`/api/responses/${id}/review?workspace_id=${ws}`, { status: review.status, comment: review.comment || null }), "Human review status saved").then(reload)}>Save review status</button>
           </div>
           {r.reviewed_at && <div className="small muted">Last reviewed {r.reviewed_at}</div>}
         </div>
@@ -252,8 +257,9 @@ function ResponseDetail({ id, onClose }: { id: string; onClose: () => void }) {
 }
 
 function Compare({ exps, initial }: { exps: any[]; initial?: string }) {
+  const ws = useActiveWorkspaceId();
   const [ids, setIds] = useState<string[]>(initial ? [initial] : []);
-  const { data, error } = useLoad(() => (ids.length ? api.get(`/api/compare?experiment_ids=${ids.join(",")}`) : Promise.resolve(null)), [ids.join(",")]);
+  const { data, error } = useLoad(() => (ids.length ? api.get(`/api/compare${qs({ experiment_ids: ids.join(","), workspace_id: ws })}`) : Promise.resolve(null)), [ids.join(","), ws]);
   return (
     <>
       <Panel title="Experiments to compare">
@@ -291,9 +297,10 @@ function Compare({ exps, initial }: { exps: any[]; initial?: string }) {
 }
 
 function Leaderboards() {
+  const ws = useActiveWorkspaceId();
   const { data: boards } = useLoad(() => api.get("/api/leaderboards"));
   const [b, setB] = useState("overall");
-  const { data, error } = useLoad(() => api.get(`/api/leaderboards/${b}`), [b]);
+  const { data, error } = useLoad(() => api.get(`/api/leaderboards/${b}${qs({ workspace_id: ws })}`), [b, ws]);
   return (
     <>
       <div className="row" style={{ marginBottom: 10 }}>
@@ -325,7 +332,8 @@ function Leaderboards() {
 }
 
 function JudgeReliability() {
-  const { data, error } = useLoad(() => api.get("/api/judge/agreement"));
+  const ws = useActiveWorkspaceId();
+  const { data, error } = useLoad(() => api.get(`/api/judge/agreement${qs({ workspace_id: ws })}`), [ws]);
   if (!data) return <Loading error={error} />;
   return (
     <Panel title="AI judge vs human marking">

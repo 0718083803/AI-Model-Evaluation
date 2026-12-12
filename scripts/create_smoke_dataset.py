@@ -17,12 +17,12 @@ sys.path.insert(0, str(ROOT / "backend"))
 
 from sqlalchemy import func, select  # noqa: E402
 
-from nexora_eval.benchmarks import service as benchmarks  # noqa: E402
-from nexora_eval.dataset.service import review_question, save_manual_answer  # noqa: E402
-from nexora_eval.dataset.validation import content_hash  # noqa: E402
-from nexora_eval.db import migrate, session_scope  # noqa: E402
-from nexora_eval.evaluation import smoke_specs  # noqa: E402
-from nexora_eval.orm import BenchmarkSuite, Question  # noqa: E402
+from eval_lab.benchmarks import service as benchmarks  # noqa: E402
+from eval_lab.dataset.service import review_question, save_manual_answer  # noqa: E402
+from eval_lab.dataset.validation import content_hash  # noqa: E402
+from eval_lab.db import migrate, session_scope  # noqa: E402
+from eval_lab.evaluation import smoke_specs  # noqa: E402
+from eval_lab.orm import BenchmarkSuite, Question  # noqa: E402
 
 RUBRIC = [
     ("Factual correctness", 5),

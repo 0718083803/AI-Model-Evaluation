@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { api } from "../api";
-import { Badge, Empty, Field, Loading, Modal, PageHead, Panel, useAction, useLoad } from "../components/ui";
+import { Badge, Empty, Field, FolderPicker, Loading, Modal, PageHead, Panel, useAction, useLoad } from "../components/ui";
 import { GenerationForm } from "./ModelLab";
 
 export default function Settings() {
@@ -10,15 +10,18 @@ export default function Settings() {
   const [p, setP] = useState<any>(null);
   const [edit, setEdit] = useState<any>(null);
   const [tok, setTok] = useState("");
+  const [newRoot, setNewRoot] = useState("");
   const { busy, run } = useAction();
   if (!s) return <Loading error={error} />;
   const v = p ?? s;
   const set = (k: string, val: any) => setP({ ...v, [k]: val });
   const save = (patch: any) => run(() => api.put("/api/settings", patch), "Settings saved").then(() => (setP(null), reload()));
+  const addRoot = () => run(() => api.post("/api/documents/roots", { root: newRoot }), "Folder permitted for scanning").then(() => (setNewRoot(""), reload()));
+  const removeRoot = (r: string) => run(() => api.del(`/api/documents/roots?root=${encodeURIComponent(r)}`), "Folder removed from permitted roots (existing documents are kept)").then(reload);
 
   return (
     <>
-      <PageHead title="Settings" desc="Local paths, AI providers and privacy controls. API keys are kept in the Windows Credential Manager (or NEXORA_SECRET_* environment variables) — never in the database, settings file or logs.">
+      <PageHead title="Settings" desc="Local paths, AI providers and privacy controls. API keys are kept in the Windows Credential Manager (or EVAL_SECRET_* environment variables) — never in the database, settings file or logs.">
         <button className="btn" disabled={busy} onClick={() => run(() => api.post("/api/system/backup"), "Database backed up to data/backups")}>Back up database</button>
       </PageHead>
       <div className="grid2">
@@ -28,7 +31,7 @@ export default function Settings() {
           <Field label="Tesseract executable (OCR for scanned PDFs)" hint="Blank = search PATH."><input value={v.tesseract_path} onChange={(e) => set("tesseract_path", e.target.value)} placeholder="C:\Program Files\Tesseract-OCR\tesseract.exe" /></Field>
           <label className="check"><input type="checkbox" checked={v.ocr_enabled} onChange={(e) => set("ocr_enabled", e.target.checked)} /> OCR pages without a text layer</label>
           <Field label="adb executable (Android platform-tools)" hint="Blank = search PATH."><input value={v.adb_path} onChange={(e) => set("adb_path", e.target.value)} /></Field>
-          <Field label="Managed models folder" hint="Downloads go here. Blank = Nexora-Eval-Lab\data\models."><input value={v.models_dir} onChange={(e) => set("models_dir", e.target.value)} /></Field>
+          <Field label="Managed models folder" hint="Downloads go here. Blank = Eval Lab\data\models."><input value={v.models_dir} onChange={(e) => set("models_dir", e.target.value)} /></Field>
           <Field label="Default request timeout (s)"><input type="number" value={v.default_request_timeout_s} onChange={(e) => set("default_request_timeout_s", Number(e.target.value))} /></Field>
           <button className="btn primary" disabled={!p || busy} onClick={() => save({ llama_server_path: v.llama_server_path, ollama_url: v.ollama_url, tesseract_path: v.tesseract_path, ocr_enabled: v.ocr_enabled, adb_path: v.adb_path, models_dir: v.models_dir, default_request_timeout_s: v.default_request_timeout_s })}>Save</button>
         </Panel>
@@ -55,6 +58,28 @@ export default function Settings() {
           <button className="btn primary" disabled={!p || busy} onClick={() => save({ external_ai_enabled: v.external_ai_enabled, local_permission_policy: v.local_permission_policy, huggingface_enabled: v.huggingface_enabled })}>Save</button>
         </Panel>
       </div>
+
+      <Panel title="Permitted document folders">
+        <div className="note small">Scanning is limited to folders explicitly permitted here. Paths are resolved before use; symlinks and <code>..</code> cannot widen access, and the application's own folder is refused. Removing a folder never deletes catalogued documents.</div>
+        <Field label="Add a folder" hint="Absolute path. The folder must exist and be readable.">
+          <FolderPicker value={newRoot} onChange={setNewRoot} />
+        </Field>
+        <div className="row" style={{ marginBottom: 10 }}>
+          <button className="btn primary" disabled={!newRoot || busy} onClick={addRoot}>Permit folder</button>
+        </div>
+        {!(v.document_roots || []).length ? <Empty title="No permitted folders">Add a study-materials folder above, then scan it in Document Library.</Empty> : (
+          <table className="t">
+            <tbody>
+              {(v.document_roots || []).map((r: string) => (
+                <tr key={r}>
+                  <td className="mono small">{r}</td>
+                  <td style={{ width: 110 }}><button className="btn small danger" disabled={busy} onClick={() => removeRoot(r)}>Remove</button></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+      </Panel>
 
       <Panel title="AI providers" actions={<button className="btn small primary" onClick={() => setEdit({ kind: "openai_compat", name: "", base_url: "", model_name: "", timeout_s: 120, max_tokens: 2048, temperature: 0, max_retries: 2, extra: {} })}>Add provider</button>}>
         <div className="note small">Providers are used for three separate roles. The judge must be independent of the models being tested and is never allowed to change answer keys. Any OpenAI-compatible API works (OpenAI, OpenRouter, Together, Groq, a local LM Studio/vLLM/llama-server, …); Ollama is supported natively.</div>

@@ -1,5 +1,5 @@
 @echo off
-REM Nexora Eval Lab - Windows launcher.
+REM Eval Lab - Windows launcher.
 REM First run creates backend\.venv and installs dependencies (needs internet once).
 REM The app is served only on this computer at http://127.0.0.1:8765 . Close this window or press Ctrl+C to stop.
 setlocal
@@ -25,7 +25,7 @@ if not exist ".venv\Scripts\python.exe" (
   if errorlevel 1 goto :pipfail
 )
 
-".venv\Scripts\python.exe" -m nexora_eval %*
+".venv\Scripts\python.exe" -m eval_lab %*
 goto :eof
 
 :nopython

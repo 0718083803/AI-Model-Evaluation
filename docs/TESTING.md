@@ -30,12 +30,16 @@ API, paid service or model load is required for the automated suite.
 
 | Suite | Result |
 |---|---|
-| Backend `pytest tests` | **113 passed, 1 skipped** (68 s) |
+| Backend `pytest tests` | **132 passed, 1 skipped** (Phase 3 release run; baseline before the platform work: 120 passed, 1 skipped) |
+| `tests/test_platform.py` (new) | **10 passed** |
 | `tests/test_downloads.py` | **31 passed** |
 | `tests/test_acceptance.py` (Phase 2) | **11 passed** |
 | Frontend `npm test -- --run` | **8 passed** |
 | `tsc -b` | clean |
-| `npm run build` | 317.35 kB JS, 7.86 kB CSS |
+| `npm run build` | 396.2 kB JS, 8.4 kB CSS (`index-B6xKhggh.js`) |
+
+The single skip is the pre-existing real-document extraction test, because the private
+source documents are not in the repository.
 
 Real model acceptance (not part of the offline suite): Qwen2.5-0.5B Q4_K_M, 10 questions, 10/10
 genuine `llamacpp_server` responses, 91.5/200, survived an app restart with no duplicates. See
@@ -63,14 +67,36 @@ recording without false success; persistence across two app instances; interrupt
 review kept separate from scores (filter, invalid status, no new evaluation result); report
 content; and progress totals.
 
+## What the platform suite covers
+
+Workspace isolation, lifecycle safeguards (default workspace protected, non-empty delete
+refused, duplicate provenance, archive); CSV import preview, mapping, rejected rows,
+content-hash duplicates, freeze/immutability and dataset CSV/JSON export; JSON/JSONL/XLSX
+previews (XLSX skipped only if `openpyxl` is absent); seeded random, stratified and manual
+splits; deterministic evaluators including exact/normalised/numeric/JSON-schema/
+classification/token-F1 and explicit missing-reference and code-test skips; exclusion of
+unscored outcomes from score denominators; a mock end-to-end generic experiment (responses,
+`real_inference=false`, blind reveal, completed-result immutability, duplicate, human
+review/mark, comparison, all 7 export formats); judge self-verification refusal; workspace
+analytics/overview; idempotent migration with exactly one default education workspace;
+legacy database-filename adoption (copy, original retained); and migration 5 neutralization
+of legacy workspace, template and mode branding.
+
 ## Not covered automatically
 
 A fresh internet download; the app-managed llama-server **Load** button (the Phase 2 smoke run used
-the experiment provider path, not that button); Downloads-tab and human-review pointer interactions
-in the in-app Browser (the built UI is current, but the running production instance still serves the
-pre-change backend); OCR on a scanned page; real external judge quality; phone/ADB testing; a
-Windows reboot. The real smoke run itself was executed once through the app API against an isolated
-data directory; it is documented, not replayed by the offline test suite.
+the experiment provider path, not that button); OCR on a scanned page (OCR is unavailable in this
+environment); real external judge quality; a real multi-model run on locally installed models
+(the resource gate blocks a second resident model on 7.4 GB RAM); phone/ADB testing; and a Windows
+reboot. The real smoke run was executed once through the app API against an isolated data directory;
+it is documented, not replayed by the offline test suite.
+
+Phase 3 added browser acceptance over headless Chrome (CDP): workspace creation/editing, dataset
+import and validation, experiment creation, response inspection, human review, exports, reopening
+after restart, the educational workspace regression, and the migrated live database were all
+exercised through the real UI. Evidence is in `data/phase3-evidence/`. The former in-app-browser
+blocker is resolved for testing by using Chrome CDP; details and remaining gaps are in
+`docs/RELEASE_READINESS_REPORT.md`.
 
 ## Free-model dataset generation (real local inference)
 

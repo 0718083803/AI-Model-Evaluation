@@ -1,5 +1,5 @@
 // Thin typed-ish client for the local backend. Every state-changing call carries the
-// X-Nexora-Client header that the backend requires (CSRF protection).
+// X-Eval-Client header that the backend requires (CSRF protection).
 
 export class ApiError extends Error {
   status: number;
@@ -12,7 +12,7 @@ export class ApiError extends Error {
 async function request<T = any>(method: string, url: string, body?: unknown): Promise<T> {
   const res = await fetch(url, {
     method,
-    headers: { "Content-Type": "application/json", "X-Nexora-Client": "1" },
+    headers: { "Content-Type": "application/json", "X-Eval-Client": "1" },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
   const text = await res.text();

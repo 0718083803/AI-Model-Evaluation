@@ -14,10 +14,10 @@ sys.path.insert(0, str(ROOT / "backend"))
 
 from sqlalchemy import func, select  # noqa: E402
 
-from nexora_eval.db import session_scope  # noqa: E402
-from nexora_eval.evaluation.smoke_specs import DATASET_NAME  # noqa: E402
-from nexora_eval.orm import BenchmarkSuite, BenchmarkVersion, Experiment  # noqa: E402
-from nexora_eval.reports.markdown import smoke_markdown  # noqa: E402
+from eval_lab.db import session_scope  # noqa: E402
+from eval_lab.evaluation.smoke_specs import DATASET_NAME  # noqa: E402
+from eval_lab.orm import BenchmarkSuite, BenchmarkVersion, Experiment  # noqa: E402
+from eval_lab.reports.markdown import smoke_markdown  # noqa: E402
 
 OUT = ROOT / "reports" / f"{DATASET_NAME}_REPORT.md"
 

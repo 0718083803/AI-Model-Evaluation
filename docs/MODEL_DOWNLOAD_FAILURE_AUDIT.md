@@ -1,14 +1,14 @@
 # Model download failure audit
 
 Date: 2026-12-11
-Scope: model discovery, download, verification, installation and runtime loading in Nexora Eval Lab.
+Scope: model discovery, download, verification, installation and runtime loading in Eval Lab.
 Method: read the existing code, replay the recorded failure from the SQLite job log and the
 quarantined file on disk, and compare against the Hugging Face API metadata. No code was changed
 before this audit was written.
 
 ## 1. Exact reported failure
 
-From `data/nexora_eval.sqlite3`, job `job_f294cdf929b4489da8a0` (`models.download`):
+From `data/eval_lab.sqlite3`, job `job_f294cdf929b4489da8a0` (`models.download`):
 
 | Field | Value |
 |---|---|
