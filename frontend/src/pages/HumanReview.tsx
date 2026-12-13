@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { api, qs } from "../api";
-import { Badge, Empty, Loading, PageHead, Panel, fmt, useAction, useLoad } from "../components/ui";
+import { Badge, Empty, Loading, PageHead, Panel, fmt, useAction, useLoad, useToast } from "../components/ui";
 import { useActiveWorkspaceId } from "../workspace";
 
 export default function HumanReview() {
@@ -9,6 +9,7 @@ export default function HumanReview() {
   const [sel, setSel] = useState<any>(null);
   const [mark, setMark] = useState({ score: "", comment: "", reviewer: "", calibration: false, status: "accepted" });
   const { busy, run } = useAction();
+  const toast = useToast();
   const detail = useLoad(
     () => (sel ? (sel.kind === "dataset"
       ? api.get(`/api/generic-responses/${sel.response_id}${qs({ workspace_id: ws })}`)
@@ -36,6 +37,19 @@ export default function HumanReview() {
       ? `/api/generic-responses/${sel.response_id}/review${qs({ workspace_id: ws })}`
       : `/api/responses/${sel.response_id}/review`;
     run(() => api.post(url, { status: mark.status, comment: mark.comment || null }), "Review status saved").then(() => (reload(), detail.reload()));
+  };
+
+  const saveMarkAndReview = () => {
+    if (!sel || mark.score === "") return;
+    if (sel.kind !== "dataset") {
+      toast("Combined mark + review is available for dataset experiments only; save the mark and status separately here.", true);
+      return;
+    }
+    const url = `/api/generic-responses/${sel.response_id}/review${qs({ workspace_id: ws })}`;
+    run(() => api.post(url, {
+      status: mark.status, comment: mark.comment || null, score: Number(mark.score),
+      reviewer: mark.reviewer || null, calibration: mark.calibration,
+    }), "Human mark and review status saved together").then(() => (reload(), detail.reload()));
   };
 
   const d = detail.data;
@@ -99,7 +113,13 @@ export default function HumanReview() {
               <label className="f"><span>Comment</span><textarea value={mark.comment} onChange={(e) => setMark({ ...mark, comment: e.target.value })} /></label>
               <div className="check"><input type="checkbox" checked={mark.calibration} onChange={(e) => setMark({ ...mark, calibration: e.target.checked })} /><span>Calibration only (does not override the score)</span></div>
               <div className="row">
-                <button className="btn primary" disabled={busy || mark.score === ""} onClick={saveMark}>Save human score</button>
+                <button className="btn" disabled={busy || mark.score === ""} onClick={saveMark}>Save human score only</button>
+                {sel.kind === "dataset" && (
+                  <button className="btn primary" disabled={busy || mark.score === ""} onClick={saveMarkAndReview}>Save mark + review status</button>
+                )}
+              </div>
+              <div className="small muted" style={{ marginTop: 6 }}>
+                A score saved on its own leaves the item pending until you save a status; the combined button applies both or neither.
               </div>
               <h3>Review status</h3>
               <div className="row">

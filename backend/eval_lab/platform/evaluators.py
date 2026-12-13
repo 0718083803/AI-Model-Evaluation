@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 from typing import Any
@@ -38,6 +39,17 @@ class Verdict:
 
 def normalize(text: str) -> str:
     return " ".join(str(text or "").strip().lower().split())
+
+
+def normalize_answer(text: str) -> str:
+    """Punctuation-insensitive lexical normalisation for normalised matching.
+
+    This remains deterministic and is not semantic equivalence: punctuation is treated as a
+    separator, while extra or substituted words still make the answer different.
+    """
+    folded = unicodedata.normalize("NFKC", str(text or "")).casefold()
+    separated = re.sub(r"[^\w\s]", " ", folded, flags=re.UNICODE)
+    return " ".join(separated.split())
 
 
 def tokens(text: str) -> list[str]:
@@ -215,9 +227,10 @@ def evaluate(record: Any, schema: dict[str, Any], text: str, *, status: str = "o
                        "Exact text match." if ok else "Text does not exactly match the reference.", confidence=1.0,
                        raw={"reference": ref})
     if method == "normalized_match":
-        ok = normalize(text) == normalize(ref)
+        ok = normalize_answer(text) == normalize_answer(ref)
         return Verdict(True, method, "correct" if ok else "incorrect", max_score if ok else 0.0, max_score,
-                       "Normalised text matches the reference." if ok else "Normalised text differs from the reference.",
+                       "Normalised text matches the reference (case, punctuation and whitespace ignored)."
+                       if ok else "Normalised text differs from the reference (case, punctuation and whitespace ignored).",
                        confidence=0.95, raw={"reference": ref})
     if method == "contains":
         ok = normalize(ref) in normalize(text)

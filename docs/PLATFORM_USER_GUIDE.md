@@ -4,6 +4,34 @@ This guide covers the general-purpose workspace/dataset/experiment workflow. The
 Education (ZIMSEC) workflow is unchanged and remains under **Education tools** in the sidebar;
 its guide is the original README workflow and [ARCHITECTURE.md](ARCHITECTURE.md).
 
+## Pilot notes (2026-12-12, Phase 6)
+
+Eval Lab is **ready for a supervised external pilot**, not a public or multi-user release. No
+external participant has used it yet, so external human validation is **not yet completed**. Read
+these points before using it with real participants:
+
+- **Evaluator choice matters.** `normalized_match` now ignores case, punctuation and extra spaces,
+  but it still requires the same words. "The capital of France is Paris." is stored as incorrect
+  when the reference is "Paris". Use `contains`, a judge, or human review for open QA, and read the
+  evaluator explanation next to the score.
+- **Two review actions, with a combined option.** A human mark is separate from review status.
+  For dataset experiments, **Save mark + review status** applies both atomically; the separate
+  actions remain, and a mark saved alone leaves the item pending.
+- **Counts have units.** **Response rows** count model × question × repeat; **question rows** count
+  distinct questions answered. Read coverage and both counts together.
+- **A fully rejected import creates nothing.** If every row is rejected, the import returns an error
+  and no dataset or version is created. Partial imports keep the accepted rows and list the
+  rejected ones in the error report.
+- **Known limits:** external AI is off by default; OCR is unavailable; real multi-model comparison
+  is RAM-gated; physical reboot and ADB/device testing are not verified.
+- **Data safety:** take a verified backup before a pilot, keep external AI off unless separately
+  approved, and never test destructive operations against the live database.
+
+Evidence and limitations: [PHASE_6_FINAL_REPORT.md](PHASE_6_FINAL_REPORT.md),
+[PHASE_6_ISSUE_REMEDIATION.md](PHASE_6_ISSUE_REMEDIATION.md) and
+[PHASE_6_RELEASE_DECISION.md](PHASE_6_RELEASE_DECISION.md). Phase 5 evidence remains in
+[PHASE_5_PILOT_REPORT.md](PHASE_5_PILOT_REPORT.md).
+
 ## 1. Start the app
 
 Windows: double-click `start.bat`. The app opens at `http://127.0.0.1:8765`.
@@ -65,7 +93,7 @@ Evaluation settings live with the dataset version/schema:
 | Method | Use | What it reports |
 |---|---|---|
 | `exact_match` | fixed strings | correct/incorrect |
-| `normalized_match` | casing/whitespace-insensitive | correct/incorrect |
+| `normalized_match` | casing, punctuation and whitespace ignored | correct/incorrect (paraphrases still fail) |
 | `contains` | key phrase expected | correct/incorrect |
 | `numeric` | numeric answer with tolerance | score |
 | `json_schema` | structured output | valid/invalid with errors |
@@ -106,7 +134,8 @@ for a safe unload. Memory/disk gates are not bypassed.
 
 **Experiment detail** shows:
 
-- Responses, models, dataset records and real-inference counts.
+- **Response rows** (one per model × question × repeat), **question rows** (distinct questions
+  answered), models and real-inference counts.
 - A model comparison table: scored/total, coverage, score, failures, unscored, median
   latency, tokens/s, peak RAM, review status.
 - Category and difficulty breakdowns from record metadata.
@@ -125,9 +154,10 @@ Interpretation rules used by the platform:
 - Cross-provider comparisons show runtime, quantization and settings; if they differ, treat
   the comparison as non-equivalent. GPU/VRAM and CPU utilisation are not measured here.
 
-**Human Review** lists responses needing attention. Set review status/comment and, where
-appropriate, a human mark. The human verdict is shown in preference to the primary
-evaluation, and the original verdict is retained.
+**Human Review** lists responses needing attention. For dataset experiments, **Save mark + review
+status** applies the human score and the review decision together; a mark saved alone leaves the
+item pending. The human verdict is shown in preference to the primary evaluation, and the original
+verdict is retained.
 
 **Comparisons** shows per-record cells across models, wins/ties and unscored counts.
 **Analytics** summarises the active workspace (datasets, records, experiments, responses).
@@ -163,3 +193,8 @@ and separate measured facts from interpretation.
 | “Completed results are immutable” | Duplicate the experiment or use Re-evaluate |
 | Workspace not listed | It may be archived; switch kind/filter in Workspaces, or unarchive deliberately |
 | Judge not usable for a model | The judge cannot evaluate its own model; choose another judge |
+| Correct answer stored as `incorrect` | `normalized_match` ignores case/punctuation/whitespace but still rejects paraphrases; use `contains`, a judge, or human review, and read the evaluator explanation |
+| Import rejected or dataset missing | A fully rejected import now returns 400 and creates nothing; download `errors.csv` for a partial import and fix the required fields |
+| Dataset link does not reopen | Use `/datasets/<id>?version=<version-id>`; the list route shows no detail until a dataset is selected |
+| Human mark saved but item still pending | Review status is separate; save the review status as well (PX5-04) |
+| Summary rows differ from question count | `n_rows` counts responses; comparison rows count questions (PX5-03) |

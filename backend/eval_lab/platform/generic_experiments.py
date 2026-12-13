@@ -417,29 +417,34 @@ def _job_run(ctx: JobContext) -> dict[str, Any]:
             "message": f"{done} responses recorded; {runtime_failures} runtime failures/timeouts"}
 
 
-def human_mark(session: Session, response_id: str, score: float, comment: str | None = None,
-               reviewer: str | None = None, calibration: bool = False) -> GenericEvaluation:
-    resp = session.get(GenericResponse, response_id)
-    if resp is None:
-        raise GenericExperimentError("Response not found")
+def _add_human_evaluation(session: Session, resp: GenericResponse, score: float,
+                          comment: str | None, reviewer: str | None, calibration: bool) -> GenericEvaluation:
     exp = session.get(Experiment, resp.experiment_id)
     assert exp is not None
     max_score = float((exp.evaluation_config or {}).get("max_score", 1.0) or 1.0)
     if not 0 <= score <= max_score:
         raise GenericExperimentError(f"Score must be between 0 and {max_score:g}")
     role = "calibration" if calibration else "human"
-    ev = GenericEvaluation(response_id=response_id, role=role, method="human", evaluator="human", evaluator_version="1",
+    ev = GenericEvaluation(response_id=resp.id, role=role, method="human", evaluator="human", evaluator_version="1",
                            outcome=("correct" if score >= max_score - 1e-9 else ("incorrect" if score <= 1e-9 else "partially_correct")),
                            score=score, max_score=max_score, explanation=comment, reviewer=reviewer or "local-user", confidence=1.0)
     session.add(ev)
     session.flush()
     if not calibration:
-        for old in session.scalars(select(GenericEvaluation).where(GenericEvaluation.response_id == response_id,
+        for old in session.scalars(select(GenericEvaluation).where(GenericEvaluation.response_id == resp.id,
                                                                    GenericEvaluation.role == "human",
                                                                    GenericEvaluation.id != ev.id)):
             old.is_current = False
-    audit(session, f"evaluation.{role}_mark_dataset", "generic_response", response_id, score=score)
+    audit(session, f"evaluation.{role}_mark_dataset", "generic_response", resp.id, score=score)
     return ev
+
+
+def human_mark(session: Session, response_id: str, score: float, comment: str | None = None,
+               reviewer: str | None = None, calibration: bool = False) -> GenericEvaluation:
+    resp = session.get(GenericResponse, response_id)
+    if resp is None:
+        raise GenericExperimentError("Response not found")
+    return _add_human_evaluation(session, resp, score, comment, reviewer, calibration)
 
 
 def review_status(session: Session, response_id: str, status: str, comment: str | None = None) -> GenericResponse:
@@ -453,6 +458,25 @@ def review_status(session: Session, response_id: str, status: str, comment: str 
     resp.reviewed_at = utcnow() if status != "pending" else None
     audit(session, "generic_response.review", "generic_response", response_id, status=status)
     return resp
+
+
+def review_with_mark(session: Session, response_id: str, status: str, comment: str | None = None,
+                     score: float | None = None, reviewer: str | None = None,
+                     calibration: bool = False) -> tuple[GenericResponse, GenericEvaluation | None]:
+    """Save a human mark and review status in one transaction; either both succeed or neither does."""
+    if status not in ("pending", "accepted", "rejected", "needs_correction"):
+        raise GenericExperimentError("Invalid review status")
+    resp = session.get(GenericResponse, response_id)
+    if resp is None:
+        raise GenericExperimentError("Response not found")
+    ev = _add_human_evaluation(session, resp, score, comment, reviewer, calibration) if score is not None else None
+    resp.review_status = status
+    resp.review_comment = comment
+    resp.reviewed_at = utcnow() if status != "pending" else None
+    audit(session, "generic_response.review", "generic_response", response_id, status=status,
+          with_mark=score is not None)
+    session.flush()
+    return resp, ev
 
 
 @handler("generic_experiments.rejudge")

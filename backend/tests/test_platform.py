@@ -57,9 +57,10 @@ def make_mock_model(name="Mock candidate"):
         return m.id
 
 
-def run_generic_experiment(client, ws_id, version_id, model_id, *, name="Mock run", blind=False, evaluation=None):
+def run_generic_experiment(client, ws_id, version_id, model_id, *, name="Mock run", blind=False, evaluation=None,
+                           repeats=1):
     body = {"name": name, "workspace_id": ws_id, "dataset_version_id": version_id,
-            "model_ids": [model_id], "split": "all", "repeats": 1, "blind": blind}
+            "model_ids": [model_id], "split": "all", "repeats": repeats, "blind": blind}
     if evaluation:
         body["evaluation"] = evaluation
     created = client.post("/api/experiments", json=body)
@@ -170,6 +171,67 @@ def test_import_preview_rejections_dedupe_freeze_and_export(client):
     assert "What is 2+2?" in exported.text
     js = client.get(f"/api/dataset-versions/{imported['version_id']}/export.json?workspace_id={ws['id']}")
     assert js.status_code == 200 and "records" in js.text
+
+
+def test_fully_rejected_import_creates_no_dataset_or_version(client):
+    ws = default_ws(client)
+    before = client.get(f"/api/datasets?workspace_id={ws['id']}").json()
+    rejected_csv = ("id,question,answer,category,difficulty\n"
+                    "1,Question one?,,arithmetic,easy\n"
+                    "2,Question two?,,science,easy\n")
+    body = {"workspace_id": ws["id"], "dataset_name": "Rejected set", "task_type": "qa",
+            "filename": "bad.csv", "content_text": rejected_csv, "fields": QA_FIELDS,
+            "require_reference": True, "deduplicate": False}
+    failed = client.post("/api/datasets/import", json=body)
+    assert failed.status_code == 400, failed.text
+    detail = failed.json()["detail"]
+    assert "No rows were accepted" in detail and "no dataset or version was created" in detail
+    after = client.get(f"/api/datasets?workspace_id={ws['id']}").json()
+    assert len(after) == len(before)
+    assert all(d["name"] != "Rejected set" for d in after)
+
+    good = import_csv(client, ws["id"], "id,question,answer,category,difficulty\n1,What is 2+2?,4,arithmetic,easy\n",
+                      name="Existing target")
+    versions_before = client.get(f"/api/datasets/{good['dataset_id']}?workspace_id={ws['id']}").json()["versions"]
+    body["dataset_id"] = good["dataset_id"]
+    failed_existing = client.post("/api/datasets/import", json=body)
+    assert failed_existing.status_code == 400
+    versions_after = client.get(f"/api/datasets/{good['dataset_id']}?workspace_id={ws['id']}").json()["versions"]
+    assert len(versions_after) == len(versions_before)
+
+
+def test_partial_import_still_accepts_valid_rows(client):
+    ws = default_ws(client)
+    mixed = ("id,question,answer,category,difficulty\n"
+             "1,What is 2+2?,4,arithmetic,easy\n"
+             "2,Question without answer?,,science,easy\n"
+             "3,Capital of Zimbabwe?,Harare,geography,easy\n")
+    imported = import_csv(client, ws["id"], mixed, name="Partial set", require_reference=True, deduplicate=False)
+    assert imported["imported"] == 2
+    assert imported["rejected"] == 1
+    assert imported["status"] == "completed_with_rejections"
+    ds = client.get(f"/api/datasets/{imported['dataset_id']}?workspace_id={ws['id']}").json()
+    assert ds["latest_version"]["record_count"] == 2
+
+
+def test_import_rejects_invalid_headers_and_malformed_data(client):
+    ws = default_ws(client)
+    before = client.get(f"/api/datasets?workspace_id={ws['id']}").json()
+    cases = [
+        ("wrong_headers.csv", "id,answer\n1,4\n"),
+        ("malformed.json", "{not valid json"),
+        ("empty.csv", ""),
+    ]
+    for filename, text in cases:
+        resp = client.post("/api/datasets/import", json={
+            "workspace_id": ws["id"], "dataset_name": f"Bad {filename}", "task_type": "qa",
+            "filename": filename, "content_text": text, "fields": QA_FIELDS,
+            "require_reference": True, "deduplicate": False,
+        })
+        assert resp.status_code == 400, (filename, resp.text)
+        assert resp.json()["detail"]
+    after = client.get(f"/api/datasets?workspace_id={ws['id']}").json()
+    assert len(after) == len(before)
 
 
 def test_preview_supports_json_jsonl_and_xlsx(client):
@@ -344,6 +406,59 @@ def test_generic_experiment_mock_end_to_end_review_and_immutability(client, mock
         exported = client.get(f"/api/experiments/{exp_id}/export.{fmt}?include_hidden=true")
         assert exported.status_code == 200, (fmt, exported.text[:200])
         assert len(exported.content) > 0
+
+
+def test_review_with_mark_is_atomic_and_keeps_automatic_evidence(client, mock_model):
+    ws = default_ws(client)
+    imported = import_csv(client, ws["id"], "id,question,answer,category,difficulty\n1,What is 2+2?,4,arithmetic,easy\n")
+    client.post(f"/api/dataset-versions/{imported['version_id']}/freeze?workspace_id={ws['id']}")
+    exp_id = run_generic_experiment(client, ws["id"], imported["version_id"], mock_model)
+    rid = client.get(f"/api/experiments/{exp_id}/responses?reveal_hidden=true").json()[0]["response_id"]
+    before = client.get(f"/api/responses/{rid}?workspace_id={ws['id']}").json()
+    automatic_before = [e for e in before["evaluations"] if e["role"] != "human"]
+    assert before["response"]["review_status"] == "pending" and automatic_before
+
+    bad_score = client.post(f"/api/generic-responses/{rid}/review?workspace_id={ws['id']}",
+                            json={"status": "accepted", "score": 99.0})
+    assert bad_score.status_code == 400
+    unchanged = client.get(f"/api/responses/{rid}?workspace_id={ws['id']}").json()
+    assert unchanged["response"]["review_status"] == "pending"
+    assert not [e for e in unchanged["evaluations"] if e["role"] == "human"]
+    assert len(unchanged["evaluations"]) == len(before["evaluations"])
+
+    bad_status = client.post(f"/api/generic-responses/{rid}/review?workspace_id={ws['id']}",
+                             json={"status": "not-a-status", "score": 0.5})
+    assert bad_status.status_code == 400
+    still = client.get(f"/api/responses/{rid}?workspace_id={ws['id']}").json()
+    assert still["response"]["review_status"] == "pending"
+    assert not [e for e in still["evaluations"] if e["role"] == "human"]
+
+    saved = client.post(f"/api/generic-responses/{rid}/review?workspace_id={ws['id']}",
+                        json={"status": "accepted", "score": 0.25, "comment": "partly right",
+                              "reviewer": "reviewer-2"})
+    assert saved.status_code == 200, saved.text
+    payload = saved.json()
+    assert payload["review_status"] == "accepted" and payload["human_evaluation"]["score"] == 0.25
+    after = client.get(f"/api/responses/{rid}?workspace_id={ws['id']}").json()
+    assert after["response"]["review_status"] == "accepted"
+    assert len([e for e in after["evaluations"] if e["role"] == "human"]) == 1
+    assert [e["id"] for e in automatic_before] == [e["id"] for e in after["evaluations"] if e["role"] != "human"]
+
+
+def test_summary_counts_distinguish_response_and_question_rows(client, mock_model):
+    ws = default_ws(client)
+    imported = import_csv(client, ws["id"],
+                          "id,question,answer,category,difficulty\n"
+                          "1,What is 2+2?,4,arithmetic,easy\n"
+                          "2,Capital of Zimbabwe?,Harare,geography,easy\n")
+    client.post(f"/api/dataset-versions/{imported['version_id']}/freeze?workspace_id={ws['id']}")
+    exp_id = run_generic_experiment(client, ws["id"], imported["version_id"], mock_model, repeats=2)
+    summary = client.get(f"/api/experiments/{exp_id}?workspace_id={ws['id']}").json()
+    assert summary["n_response_rows"] == 4
+    assert summary["n_question_rows"] == 2
+    assert summary["n_rows"] == summary["n_response_rows"] == 4
+    assert summary["counts"]["response_rows"] == 4
+    assert summary["counts"]["question_rows"] == 2
 
 
 def test_judge_may_not_evaluate_its_own_model(client, mock_model):

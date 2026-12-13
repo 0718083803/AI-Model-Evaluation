@@ -53,7 +53,7 @@ describe("app shell", () => {
   it("renders the platform and education navigation groups", () => {
     globalThis.fetch = vi.fn(async () => new Response("[]", { status: 200 })) as any;
     render(<MemoryRouter initialEntries={["/history"]}><App /></MemoryRouter>);
-    for (const l of ["Dashboard", "Workspaces", "Datasets", "Models", "Experiments", "Comparisons", "Evaluation", "Human Review", "Analytics", "Reports", "Settings"])
+    for (const l of ["Dashboard", "Workspaces", "Datasets", "Models", "Dataset experiments", "Comparisons", "Benchmark evaluation", "Human Review", "Analytics", "Reports", "Settings"])
       expect(screen.getAllByText(l).length).toBeGreaterThan(0);
     for (const l of ["Education tools", "Model Downloads", "Document Library", "Dataset Studio", "Benchmark Studio", "Results & Leaderboards", "Experiment History", "Device Testing"])
       expect(screen.getAllByText(l).length).toBeGreaterThan(0);

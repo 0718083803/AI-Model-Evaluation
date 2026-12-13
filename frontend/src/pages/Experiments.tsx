@@ -6,6 +6,16 @@ import { useActiveWorkspaceId } from "../workspace";
 
 const METHODS = ["auto", "exact_match", "normalized_match", "contains", "reference_tokens", "numeric", "json_schema", "classification", "judge", "human", "none"];
 const SPLITS = ["test", "validation", "train", "all"];
+const EVALUATOR_HINTS: Record<string, string> = {
+  auto: "Uses the frozen version's evaluator.",
+  exact_match: "Exact text after trimming outer whitespace; punctuation and wording matter.",
+  normalized_match: "Ignores case, punctuation and whitespace, but still requires the same words; paraphrases score incorrect.",
+  contains: "Reference must appear inside the response; lexical, not semantic.",
+  reference_tokens: "Word-overlap F1; describes lexical similarity only.",
+  judge: "Model-based estimate from the rubric; requires an independent configured judge.",
+  human: "Waits for human marking; no automatic score.",
+  none: "No automatic score.",
+};
 
 export default function Experiments() {
   const ws = useActiveWorkspaceId();
@@ -58,11 +68,11 @@ export default function Experiments() {
   return (
     <>
       <PageHead
-        title="Experiments"
+        title="Dataset experiments"
         desc="Run one frozen dataset version against several models with identical instructions and generation settings. Every response keeps its prompt, timing, provider and evaluation evidence; completed results are immutable."
         children={<button className="btn primary" onClick={() => setOpen(true)}>New experiment</button>}
       />
-      <Panel tight title={`Experiments (${data?.length ?? 0})`}>
+      <Panel tight title={`Dataset experiments (${data?.length ?? 0})`}>
         {!data ? <Loading error={error} /> : !data.length ? <Empty title="No experiments in this workspace">Create one from a frozen dataset version.</Empty> : (
           <table className="t">
             <thead><tr><th>Name</th><th>Kind</th><th>Task</th><th>Status</th><th>Models</th><th>Split</th><th className="num">Repeats</th><th>Created</th><th /></tr></thead>
@@ -146,6 +156,7 @@ export default function Experiments() {
               <select value={form.method} onChange={(e) => setForm({ ...form, method: e.target.value })}>{METHODS.map((m) => <option key={m}>{m}</option>)}</select>
             </Field>
           </div>
+          {EVALUATOR_HINTS[form.method] && <div className="note small">{EVALUATOR_HINTS[form.method]}</div>}
           {form.method !== "auto" && <Field label="Maximum score"><input type="number" min={0.01} value={form.max_score} onChange={(e) => setForm({ ...form, max_score: Number(e.target.value) })} /></Field>}
           {externalTargets.length > 0 && (
             <div className="check">

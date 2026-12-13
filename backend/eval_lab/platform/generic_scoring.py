@@ -188,6 +188,17 @@ def summary(session: Session, exp: Experiment, reveal: bool = False) -> dict[str
                     key=lambda m: m["academic"]["score_pct"], reverse=True)
     for i, m in enumerate(ranked, 1):
         m["rank"] = i
+    selected_records = (exp.config.get("dataset") or {}).get("selected_records")
+    counts = {
+        "dataset_records": v.record_count if v else None,
+        "selected_records": selected_records,
+        "question_rows": len({r["record_id"] for r in rows}),
+        "response_rows": len(rows),
+        "scored_response_rows": sum(1 for r in rows if r["outcome"] not in UNSCORED_OUTCOMES and r["score"] is not None and r["max_score"]),
+        "failed_response_rows": sum(1 for r in rows if r["response_status"] in ("timeout", "runtime_failure")),
+        "unscored_response_rows": sum(1 for r in rows if r["outcome"] in UNSCORED_OUTCOMES or r["score"] is None),
+        "reviewed_response_rows": sum(1 for r in rows if r["review_status"] != "pending"),
+    }
     return {
         "experiment": {
             "id": exp.id, "name": exp.name, "status": exp.status, "kind": "dataset", "mode": exp.mode,
@@ -202,8 +213,17 @@ def summary(session: Session, exp: Experiment, reveal: bool = False) -> dict[str
             "record_count": v.record_count if v else None, "split_counts": (v.stats or {}).get("splits") if v else None,
             "schema": exp.config.get("dataset", {}).get("schema"), "source": exp.config.get("dataset", {}).get("source"),
         },
-        "models": models, "ranked": ranked, "n_rows": len(rows),
+        "models": models, "ranked": ranked,
+        "n_rows": counts["response_rows"],
+        "n_response_rows": counts["response_rows"],
+        "n_question_rows": counts["question_rows"],
+        "n_scored_response_rows": counts["scored_response_rows"],
+        "n_failed_response_rows": counts["failed_response_rows"],
+        "n_unscored_response_rows": counts["unscored_response_rows"],
+        "n_reviewed_response_rows": counts["reviewed_response_rows"],
+        "counts": counts,
         "notes": [
+            "n_rows is the number of response rows; n_question_rows counts distinct dataset records with at least one response.",
             "Percentages use only responses with a numeric score; coverage is shown separately.",
             "Timeouts, runtime failures, skipped items and pending reviews are not converted to zero.",
             "Classification precision/recall/F1 are descriptive for this sample, not a population estimate.",

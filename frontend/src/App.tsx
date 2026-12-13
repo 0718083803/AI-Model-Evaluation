@@ -31,9 +31,9 @@ export const NAV: { group: string; items: [string, string][] }[] = [
       ["/workspaces", "Workspaces"],
       ["/datasets", "Datasets"],
       ["/models", "Models"],
-      ["/experiments", "Experiments"],
+      ["/experiments", "Dataset experiments"],
       ["/comparisons", "Comparisons"],
-      ["/evaluate", "Evaluation"],
+      ["/evaluate", "Benchmark evaluation"],
       ["/human-review", "Human Review"],
       ["/analytics", "Analytics"],
       ["/reports", "Reports"],
@@ -144,6 +144,7 @@ export default function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/workspaces" element={<Workspaces />} />
             <Route path="/datasets" element={<Datasets />} />
+            <Route path="/datasets/:id" element={<Datasets />} />
             <Route path="/models" element={<ModelLab />} />
             <Route path="/experiments" element={<Experiments />} />
             <Route path="/experiments/:id" element={<ExperimentDetail />} />

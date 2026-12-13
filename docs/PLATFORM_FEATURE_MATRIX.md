@@ -4,7 +4,15 @@ Status key: **✅ implemented and verified** · **🟡 implemented with a stated
 **⛔ not implemented / not possible in this environment**. "Verified by" refers to the
 automated tests in `backend/tests/test_platform.py` unless stated otherwise.
 
-Date: 2026-12-12 (updated after Phase 4 hardening).
+Date: 2026-12-12 (updated after Phase 6 external-pilot preparation).
+
+> **Phase 6 update.** Six Phase 5 issues were fixed: all-rejected imports now create nothing;
+> `normalized_match` ignores case, punctuation and whitespace (but not paraphrase); experiment
+> summaries state response rows and question rows separately; dataset experiments support an atomic
+> human mark + review status; dataset detail has a URL deep link; and the two workflows are labelled
+> **Dataset experiments** and **Benchmark evaluation**. Regression: 193 backend passed / 1 skipped,
+> 32 evaluator reliability cases, 8 frontend passed, clean build. External human validation is
+> **not yet completed**; no participant has been observed.
 
 ## Workspaces
 
@@ -23,11 +31,11 @@ Date: 2026-12-12 (updated after Phase 4 hardening).
 |---|---|---|
 | CSV/JSON/JSONL/XLSX/manual import | ✅ | `importers.py`; tests for CSV, JSON/JSONL, XLSX (optional `openpyxl`), manual JSON preview |
 | Preview, field detection/mapping, schema, validation | ✅ | Preview endpoint returns rows, detected columns, rejected rows; mapping wizard in Datasets page |
-| Rejected records + error report | ✅ | Counts stored in `DatasetImport`, up to 200 rows kept, `errors.csv` download |
+| Rejected records + error report | ✅ | Counts stored in `DatasetImport`, up to 200 rows kept, `errors.csv` download. A fully rejected import now returns 400 and creates no dataset/version (`test_fully_rejected_import_creates_no_dataset_or_version`); partial imports still keep accepted rows |
 | Streaming/chunking/limits | 🟡 | Hard limits (10 MB file, 50 k rows, 100 k chars/cell) bound memory; XLSX workbooks declaring > 200 MB expansion are refused (`test_import_limits.py`); parsing is bounded but not a streaming ingest pipeline |
 | Task types | ✅ | qa, text_generation, classification, structured_output, translation, summarisation, code_generation, custom |
 | Explicit field roles | ✅ | Input/reference/metadata roles with alias detection |
-| Dataset CRUD / duplicate / version / safe delete | ✅ | Delete refused when referenced by an experiment; archive; frozen versions immutable |
+| Dataset CRUD / duplicate / version / safe delete | ✅ | Delete refused when referenced by an experiment; archive; frozen versions immutable; `/datasets/:id?version=…` deep link restores the selected dataset and version |
 | Record and bulk edit | 🟡 | Backend record patch and bulk-update endpoint exist; the UI exposes single-record editing, not a bulk-edit grid |
 | Search / filter | 🟡 | Search across record fields and split filter are in the UI; no tag filter |
 | Tags | ⛔ | Not implemented |
@@ -44,23 +52,24 @@ Date: 2026-12-12 (updated after Phase 4 hardening).
 | Requirement | Status | Evidence / limitation |
 |---|---|---|
 | Pluggable task types | ✅ | `default_evaluation` per task; prompt/system instruction per task |
-| Exact / normalised / contains / numeric tolerance | ✅ | Deterministic evaluator tests |
+| Exact / normalised / contains / numeric tolerance | ✅ | Deterministic evaluator tests plus a 32-case reliability suite; normalised matching ignores case, punctuation and whitespace but explicitly rejects paraphrase, extra words and negation |
 | Math | 🟡 | Numeric tolerance covers numeric answers; there is no symbolic math equivalence engine |
 | JSON-schema validation | ✅ | Subset validator (type, required, properties, items, enum); not a full JSON Schema implementation |
 | Classification accuracy/precision/recall/F1/confusion matrix | ✅ | `classification_metrics`; UI and Markdown report; labelled descriptive |
 | Programmatic tests | ⛔ | `code_tests` explicitly returns `skipped`; no untrusted code is executed on the host |
 | Model-based evaluator records identity/version/prompt/rubric/score/explanation/confidence | ✅ | Judge snapshot stored in `raw` and rendered in inspection |
 | No self-verification by generator | ✅ | Judge model is rejected as judge for its own responses; test |
-| Human evaluation, blind mode, multiple reviewers, history | ✅ | `GenericEvaluation(role=human)` history, review status, audited reveal |
+| Human evaluation, blind mode, multiple reviewers, history | ✅ | `GenericEvaluation(role=human)` history, review status, audited reveal. Dataset experiments support an atomic mark + review status transaction (`test_review_with_mark_is_atomic_and_keeps_automatic_evidence`). Phase 5 verified mechanics with an **internal reviewer simulation only**; Phase 6 prepared but did not execute external validation |
 | Versioned custom rubrics | 🟡 | Rubric text and judge prompt version are recorded per evaluation; there is no separate rubric library/version UI |
 | Missing references / invalid / partial / uncertain / failed evaluations and retries | ✅ | `skipped`/`evaluation_failure`/`pending_review`, no zero conversion; rejudge |
-| Report scored/unscored/skipped/failed separately | ✅ | Summary, UI columns, reports |
+| Report scored/unscored/skipped/failed separately | ✅ | Summary, UI columns, reports. Summary exposes `n_response_rows`, `n_question_rows`, scored/failed/unscored/reviewed counts and a `counts` object; `n_rows` remains a response-row alias |
 
 ## Multi-model comparison
 
 | Requirement | Status | Evidence / limitation |
 |---|---|---|
 | Multiple models in one experiment | ✅ | Generic experiment e2e test; per-response model attribution verified with two mock models (`test_multi_model_identity.py`) |
+| Real single-model local run | ✅ | Phase 5 ran one SmolLM2 question through the normal resource gate: `real_inference: true`, 331.8 ms, correct text; the strict evaluator scored it 0 and an internal reviewer override set 1.0. This is a mechanics check, not a benchmark |
 | Real local multi-model run | 🟡 | Two installed models were identified, but the run was refused by the RAM gate at test time; no gate bypassed. Mocks verify identity plumbing only |
 | Providers: llama.cpp, Ollama, OpenAI-compatible, custom | ✅ | Existing provider layer; mock for tests |
 | Equivalent inputs/settings | ✅ | Same prompt construction, generation defaults stored per response |
@@ -123,7 +132,7 @@ Date: 2026-12-12 (updated after Phase 4 hardening).
 | Navigation: Dashboard, Workspaces, Datasets, Models, Experiments, Comparisons, Evaluation, Human Review, Analytics, Reports, Settings | ✅ | `App.tsx` NAV groups; app-shell test asserts labels |
 | Specialised Education tools remain | ✅ | Second NAV group; legacy routes unchanged |
 | Loading/empty/error/confirmation states, no dead controls | 🟡 | Shared primitives used; destructive actions confirm. Not manually exercised in a browser this session (see below) |
-| Browser verification | ✅ | Phase 4 loaded the production build under the new CSP: dashboard, navigation, workspace selector, Datasets empty state and Settings (permitted folders) rendered with no console errors. Full manual walkthrough remains in `RELEASE_READINESS_REPORT.md` |
+| Browser verification | 🟡 | Phase 5 loaded the production build and verified dashboard, datasets, dry-run and real experiment detail, human review, reports and settings through accessibility snapshots, with no console errors and only local requests. The in-app browser surface had no attached viewport for pointer clicks (`NATIVE_BROWSER_VIEWPORT_UNAVAILABLE`), so click-driven dialogs were not independently re-exercised; data operations used the same API. External non-developer walkthrough is still outstanding |
 
 ## Security and privacy
 
@@ -166,3 +175,24 @@ Date: 2026-12-12 (updated after Phase 4 hardening).
 | Qwen smoke dataset/history | ✅ | Migration rehearsal preserved all rows and IDs |
 | Failed generation never shown as success | ✅ | Legacy status/error handling unchanged; generic dry runs marked |
 | Historical results immutable | ✅ | Completed experiments read-only; no overwrite path added |
+
+## Phase 5 controlled-pilot verification (2026-12-12)
+
+| Area | Status | Evidence / limitation |
+|---|---|---|
+| Workspace → dataset → freeze → experiment → results → review → export → reopen | ✅ | Live API workflow with two synthetic workspaces, four frozen versions and four experiments; `PHASE_5_PILOT_REPORT.md` |
+| Seven experiment export formats | ✅ | CSV 7,222 B; JSON 33,083 B; JSONL 15,867 B; MD 16,825 B; HTML 17,515 B; XLSX 10,801 B; PDF 3,721 B; JSON matched 20 stored responses |
+| Failure recording | ✅ | Unreachable local provider produced `runtime_failure: 1`, `n_scored: 0`, no zero conversion |
+| Blind mode / audited reveal | ✅ | Hidden `Candidate-1`; revealed `Phase 3 Dry Run` |
+| Human review mechanics | ✅ | Automatic 0 → human 1.0; original retained; summary 100%; internal simulation, not external validation |
+| Workspace isolation | ✅ | Cross-workspace experiment/dataset/export/start 404; list excluded |
+| Live security | ✅ | 18/18 checks; CSP, CSRF, Host guard, roots, consent, DB integrity |
+| Backup / restore | ✅ | Pre/post backups integrity ok; isolated port-8799 restore passed |
+| Automated regression | ✅ | Backend 193 passed / 1 skipped; frontend 8 passed; build clean |
+| Fully rejected import | 🟡 | Returns 200 with `imported:0`, creates an empty dataset (PX5-01); delete and inspect errors |
+| Strict normalized match | 🟡 | Semantically correct sentence can score 0 (PX5-02); use appropriate evaluator/human review |
+| Summary row unit | 🟡 | `n_rows` counts responses (20), comparison counts questions (10) (PX5-03) |
+| Human review workflow | 🟡 | Human mark and review status are separate saves; save both (PX5-04) |
+| External independent human validation | ⛔ | Not performed; required before expanded validation |
+| Real multi-model comparison | ⛔ | RAM gate; single real model only, no bypass |
+| OCR / physical reboot / ADB | ⛔ | Not verified in Phase 5 |

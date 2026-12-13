@@ -48,9 +48,9 @@ export default function ExperimentDetail() {
       {!s ? <Loading error={summary.error} /> : (
         <>
           <div className="stats">
-            <div className="stat"><div className="k">Responses</div><div className="v">{s.n_rows}</div><div className="s">stored evidence</div></div>
+            <div className="stat"><div className="k">Response rows</div><div className="v">{s.n_response_rows ?? s.n_rows}</div><div className="s">one per model × record × repeat</div></div>
+            <div className="stat"><div className="k">Question rows</div><div className="v">{s.n_question_rows ?? "—"}</div><div className="s">distinct dataset records answered</div></div>
             <div className="stat"><div className="k">Models</div><div className="v">{s.models.length}</div><div className="s">same prompts/settings</div></div>
-            <div className="stat"><div className="k">Records</div><div className="v">{s.dataset?.record_count ?? "—"}</div><div className="s">{s.dataset?.version_id ? `v${s.dataset.version}` : "—"}</div></div>
             <div className="stat"><div className="k">Real inference</div><div className="v">{s.models.reduce((a: number, m: any) => a + (m.academic.real_inference_responses || 0), 0)}</div><div className="s">responses from real runtimes</div></div>
           </div>
 

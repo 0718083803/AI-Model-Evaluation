@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { api, qs } from "../api";
 import { Badge, Empty, Field, Loading, Modal, PageHead, Panel, fmt, useAction, useLoad, useToast } from "../components/ui";
 import { useActiveWorkspaceId } from "../workspace";
@@ -6,6 +7,19 @@ import { useActiveWorkspaceId } from "../workspace";
 const TASKS = ["qa", "text_generation", "classification", "structured_output", "translation", "summarisation", "code_generation", "custom"];
 const METHODS = ["auto", "exact_match", "normalized_match", "contains", "reference_tokens", "numeric", "json_schema", "classification", "judge", "human", "none"];
 const SPLITS = ["train", "validation", "test"];
+const METHOD_HINTS: Record<string, string> = {
+  auto: "Task default: QA uses normalized_match; open-ended tasks use a judge only if configured.",
+  exact_match: "Character-for-character comparison after trimming outer whitespace. Punctuation and wording must match.",
+  normalized_match: "Case, punctuation and whitespace are ignored, but wording must still match. Paraphrases score incorrect.",
+  contains: "The reference text must appear inside the response. This is lexical and can accept a sentence that contradicts the reference elsewhere.",
+  reference_tokens: "Lexical token F1. It measures word overlap, not meaning, and is reported as partially correct at the threshold.",
+  judge: "A configured model judge estimates correctness from the rubric. It is not ground truth and can be biased or self-consistent.",
+  numeric: "Extracts the final number and applies the configured absolute/relative tolerance and optional unit.",
+  json_schema: "Parses JSON and checks the configured schema subset: required, type, properties, items, enum and bounds.",
+  classification: "Compares the predicted label with the expected label after normalisation; it does not judge explanations.",
+  human: "No automatic score. The response waits for a human mark and review decision.",
+  none: "No automatic score. Use this only when the task cannot be evaluated automatically.",
+};
 
 type Mapping = { source: string; target: string; role: string; required?: boolean };
 
@@ -30,8 +44,19 @@ export default function Datasets() {
   const { data, error, reload } = useLoad(() => api.get(`/api/datasets${qs({ workspace_id: ws })}`), [ws]);
   const { busy, run } = useAction();
   const toast = useToast();
-  const [sel, setSel] = useState("");
-  const [ver, setVer] = useState("");
+  const { id: routeId = "" } = useParams();
+  const nav = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const sel = routeId;
+  const ver = searchParams.get("version") || "";
+  const setVer = (versionId: string) => {
+    const next = new URLSearchParams(searchParams);
+    if (versionId) next.set("version", versionId);
+    else next.delete("version");
+    setSearchParams(next, { replace: true });
+  };
+  const openDataset = (datasetId: string, versionId?: string) =>
+    nav(`/datasets/${datasetId}${versionId ? `?version=${encodeURIComponent(versionId)}` : ""}`);
   const [search, setSearch] = useState("");
   const [creating, setCreating] = useState(false);
   const [newName, setNewName] = useState("");
@@ -53,11 +78,6 @@ export default function Datasets() {
     () => (sel ? api.get(`/api/datasets/${sel}/imports${qs({ workspace_id: ws })}`) : Promise.resolve([])),
     [sel, ws],
   );
-  const records = useLoad(
-    () => (ver ? api.get(`/api/dataset-versions/${ver}/records${qs({ workspace_id: ws, limit: 100, search: recSearch, split: recSplit })}`) : Promise.resolve(null)),
-    [ver, ws, recSearch, recSplit],
-  );
-
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
     return (data || []).filter((d: any) => !q || d.name.toLowerCase().includes(q) || (d.description || "").toLowerCase().includes(q));
@@ -65,13 +85,18 @@ export default function Datasets() {
 
   const versions = detail.data?.versions || [];
   const current = versions.find((v: any) => v.id === ver) || versions[versions.length - 1];
+  const recordVersion = ver || current?.id || "";
+  const records = useLoad(
+    () => (recordVersion ? api.get(`/api/dataset-versions/${recordVersion}/records${qs({ workspace_id: ws, limit: 100, search: recSearch, split: recSplit })}`) : Promise.resolve(null)),
+    [recordVersion, ws, recSearch, recSplit],
+  );
 
   const createDataset = () =>
     run(() => api.post("/api/datasets", { workspace_id: ws, name: newName.trim(), task_type: newTask }), "Dataset created").then((r) => {
       if (r) {
         setCreating(false);
         setNewName("");
-        setSel(r.id);
+        openDataset(r.id);
         reload();
       }
     });
@@ -107,7 +132,7 @@ export default function Datasets() {
   const archiveDataset = () => {
     if (!sel || !confirm("Archive this dataset? It will be hidden from the list but its records and experiment links are kept.")) return;
     run(() => api.post(`/api/datasets/${sel}/archive${qs({ workspace_id: ws })}`), "Dataset archived").then(() => {
-      setSel("");
+      nav("/datasets");
       reload();
     });
   };
@@ -115,7 +140,7 @@ export default function Datasets() {
   const deleteDataset = () => {
     if (!sel || !confirm("Delete this dataset? Datasets used by an experiment are refused; frozen versions cannot be deleted.")) return;
     run(() => api.del(`/api/datasets/${sel}${qs({ workspace_id: ws })}`), "Dataset deleted").then(() => {
-      setSel("");
+      nav("/datasets");
       reload();
     });
   };
@@ -156,8 +181,7 @@ export default function Datasets() {
     ).then((r) => {
       if (r) {
         setWiz({ ...wiz, result: r });
-        setSel(r.dataset_id);
-        setVer(r.version_id);
+        openDataset(r.dataset_id, r.version_id);
         reload();
         detail.reload();
         imports.reload();
@@ -222,7 +246,7 @@ export default function Datasets() {
                     <td className="num">{d.latest_version?.record_count ?? 0}</td>
                     <td className="small mono">{d.latest_version?.stats?.splits ? JSON.stringify(d.latest_version.stats.splits) : "—"}</td>
                     <td className="small">{fmt.date(d.updated_at)}</td>
-                    <td><button className="btn small" onClick={() => { setSel(d.id); setVer(d.latest_version?.id || ""); }}>Open</button></td>
+                    <td><button className="btn small" onClick={() => openDataset(d.id, d.latest_version?.id)}>Open</button></td>
                   </tr>
                 ))}
               </tbody>
@@ -367,6 +391,7 @@ export default function Datasets() {
                   {METHODS.map((m) => <option key={m}>{m}</option>)}
                 </select>
               </Field>
+              {METHOD_HINTS[importOpts.evaluation] && <div className="note small">{METHOD_HINTS[importOpts.evaluation]}</div>}
               <div className="grid2">
                 <Field label="Maximum score"><input type="number" min={0.01} value={importOpts.max_score} onChange={(e) => setImportOpts({ ...importOpts, max_score: Number(e.target.value) })} /></Field>
                 <Field label="Default split"><select value={importOpts.split} onChange={(e) => setImportOpts({ ...importOpts, split: e.target.value })}><option value="">Assign later</option>{SPLITS.map((s) => <option key={s}>{s}</option>)}</select></Field>

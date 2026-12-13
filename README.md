@@ -8,6 +8,37 @@ Everything runs on your computer at `http://127.0.0.1:8765`. Internet is only us
 
 Repository: **https://github.com/0718083803/AI-Model-Evaluation**
 
+## Phase 6 status (2026-12-12)
+
+**Release decision: READY FOR SUPERVISED EXTERNAL PILOT.** External human validation is **not yet
+completed** — no independent participant has used the application. Phase 6 fixed the six Phase 5
+usability/correctness issues, added an evaluator reliability suite and prepared two frozen pilot
+datasets plus the general and education protocols, participant guides and observation/feedback
+templates. Backend tests are **193 passed, 1 skipped**; the evaluator reliability suite is **32
+passed**; frontend tests are **8 passed**; the production build is clean. Pre/post backups were
+verified and an isolated restore served healthily.
+
+This is not a public or multi-user release. See [PHASE_6_FINAL_REPORT.md](docs/PHASE_6_FINAL_REPORT.md),
+[PHASE_6_ISSUE_REMEDIATION.md](docs/PHASE_6_ISSUE_REMEDIATION.md),
+[PHASE_6_EVALUATOR_RELIABILITY.md](docs/PHASE_6_EVALUATOR_RELIABILITY.md) and
+[PHASE_6_RELEASE_DECISION.md](docs/PHASE_6_RELEASE_DECISION.md). The Phase 5 internal pilot evidence
+remains in [PHASE_5_PILOT_REPORT.md](docs/PHASE_5_PILOT_REPORT.md).
+
+## Phase 5 status (2026-12-12)
+
+**Release decision: READY FOR LIMITED, SUPERVISED PILOT.** The internal Phase 5 pilot verified the
+workspace → dataset → frozen version → experiment → results → human review → export → reopen
+workflow on the live installation, including a one-question real SmolLM2 inference, honest failure
+recording, workspace isolation and 18/18 live security checks. This section is retained as the
+history of the internal pilot; the Phase 6 decision above supersedes it.
+
+This is not a public or multi-user release. External human validation, real multi-model comparison,
+OCR, physical-reboot and ADB/device testing remain outstanding. Known P2/P3 usability issues and the
+pilot evidence are documented in [PHASE_5_PILOT_REPORT.md](docs/PHASE_5_PILOT_REPORT.md),
+[PHASE_5_TEST_RESULTS.md](docs/PHASE_5_TEST_RESULTS.md),
+[PHASE_5_ISSUE_REGISTER.md](docs/PHASE_5_ISSUE_REGISTER.md) and
+[PHASE_5_RELEASE_DECISION.md](docs/PHASE_5_RELEASE_DECISION.md).
+
 This is a local-first application. There is no hosted public instance: each tester runs it on their own computer. The repository does not contain model files, databases, your documents or experiment results; those stay in the ignored `data/` folder.
 
 ## Quick start (Windows)
@@ -31,11 +62,11 @@ The frontend is pre-built (`frontend/dist`), so Node.js is not needed to run the
 
 ## General evaluation platform
 
-The sidebar has two groups. **Platform** covers Dashboard, Workspaces, Datasets, Models, Experiments, Comparisons, Evaluation, Human Review, Analytics, Reports and Settings. **Education tools** keeps the original Document Library, Dataset Studio, Benchmark Studio, Results/Leaderboards, Model Downloads, History and Device Testing.
+The sidebar has two groups. **Platform** covers Dashboard, Workspaces, Datasets, Models, Dataset experiments, Comparisons, Benchmark evaluation, Human Review, Analytics, Reports and Settings. **Education tools** keeps the original Document Library, Dataset Studio, Benchmark Studio, Results/Leaderboards, Model Downloads, History and Device Testing.
 
 1. **Workspaces** → the seeded *education* workspace owns all pre-existing records. Create a general workspace for unrelated work; datasets and experiments are isolated per workspace.
 2. **Datasets** → import CSV/JSON/JSONL/XLSX or paste JSON, map input/reference/metadata fields, review rejected rows, assign reproducible splits, freeze the version.
-3. **Experiments → New experiment** → choose a frozen dataset version, split, models, generation settings and evaluator; run live or as a marked dry run.
+3. **Dataset experiments → New experiment** → choose a frozen dataset version, split, models, generation settings and evaluator; run live or as a marked dry run.
 4. **Experiment detail** → compare models by score, coverage, failures, latency, tokens/s and memory; inspect prompts/responses/evaluations; reveal blind identities only when audited.
 5. **Human Review → Analytics → Reports** → adjudicate uncertain items and export CSV/JSON/JSONL/XLSX/Markdown/HTML/PDF.
 
@@ -68,7 +99,7 @@ Then in **Evaluation Centre**: select the installed Qwen model, benchmark `QWEN_
 | Path | Contents |
 |---|---|
 | `backend/eval_lab/` | FastAPI app, services, job system |
-| `backend/tests/` | pytest suite (130 passed, 1 skipped) |
+| `backend/tests/` | pytest suite (193 passed, 1 skipped) |
 | `frontend/` | React + TypeScript UI (`dist/` is what is served) |
 | `data/` (created on first run) | SQLite database, logs, backups, downloaded models |
 | `docs/` | Architecture, decisions, roadmap, reports, limitations |

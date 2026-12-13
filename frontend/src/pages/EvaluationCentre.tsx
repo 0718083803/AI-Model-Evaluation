@@ -39,7 +39,7 @@ export default function EvaluationCentre() {
 
   return (
     <>
-      <PageHead title="Evaluation Centre" desc="Run selected benchmarks against one or more models under identical prompts, generation settings and marking rules. Completed responses are saved as they are produced; cancelled or interrupted experiments resume where they stopped." />
+      <PageHead title="Benchmark evaluation" desc="Run selected benchmarks against one or more models under identical prompts, generation settings and marking rules. Completed responses are saved as they are produced; cancelled or interrupted experiments resume where they stopped." />
       <RunningExperiments />
       <div className="split">
         <div>

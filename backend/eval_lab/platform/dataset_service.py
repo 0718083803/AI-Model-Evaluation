@@ -194,29 +194,27 @@ def import_version(session: Session, *, workspace_id: str, dataset_id: str | Non
         raise DatasetError("Unknown task type")
     if split is not None and split not in SPLITS:
         raise DatasetError(f"split must be one of {', '.join(SPLITS)}")
+    ds = None
     if dataset_id:
         ds = _get_dataset(session, dataset_id, ws.id)
         if ds.task_type != task_type:
             raise DatasetError(f"Dataset task type is {ds.task_type}; create a new dataset to change the task type")
-    else:
-        ds = create_dataset(session, ws.id, dataset_name or Path(filename).stem, task_type, description)
-    latest = session.scalar(select(DatasetVersion).where(DatasetVersion.dataset_id == ds.id).order_by(DatasetVersion.version.desc()))
-    eval_cfg = {**default_evaluation(ds.task_type), **(evaluation or {})}
+    effective_task = ds.task_type if ds else task_type
+    eval_cfg = {**default_evaluation(effective_task), **(evaluation or {})}
     method = eval_cfg.get("method", "none")
     if method not in EVALUATION_METHODS:
         raise DatasetError("Unknown evaluation method")
     schema = {
-        "task_type": ds.task_type,
+        "task_type": effective_task,
         "fields": {"input": mapping["input"], "reference": mapping["reference"], "metadata": mapping["metadata"]},
         "required_reference": bool(require_reference),
         "evaluation": eval_cfg,
-        "instruction": instruction or DEFAULT_INSTRUCTIONS.get(ds.task_type, ""),
+        "instruction": instruction or DEFAULT_INSTRUCTIONS.get(effective_task, ""),
     }
-    v = new_version(session, ds, schema, {
-        "kind": parsed["format"], "filename": Path(filename).name[:500], "size_bytes": len(data),
-        "sha256": hashlib.sha256(data).hexdigest(), "imported_at": utcnow().isoformat(), "mapping": fields,
-    })
+    # Validate every row before creating a dataset/version. A fully rejected file must not leave an
+    # empty container behind; a partial import keeps the valid rows and the per-row error report.
     seen: set[str] = set()
+    prepared: list[dict[str, Any]] = []
     imported, rejected, duplicate = 0, 0, 0
     errors: list[dict[str, Any]] = []
     for index, row in enumerate(parsed["rows"], start=1):
@@ -236,12 +234,26 @@ def import_version(session: Session, *, workspace_id: str, dataset_id: str | Non
             if len(errors) < MAX_ERRORS_STORED:
                 errors.append({"row": index, "errors": row_errors, "sample": {k: str(v)[:200] for k, v in row.items() if v not in (None, "")}})
             continue
+        prepared.append(rec)
+        imported += 1
+    if imported == 0:
+        sample = "; ".join(f"row {e['row']}: {', '.join(e['errors'])}" for e in errors[:3])
+        detail = f"No rows were accepted; no dataset or version was created. {rejected} of {parsed['row_count']} rows were rejected."
+        if sample:
+            detail += f" First errors: {sample}"
+        raise DatasetError(detail)
+    if ds is None:
+        ds = create_dataset(session, ws.id, dataset_name or Path(filename).stem, task_type, description)
+    v = new_version(session, ds, schema, {
+        "kind": parsed["format"], "filename": Path(filename).name[:500], "size_bytes": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(), "imported_at": utcnow().isoformat(), "mapping": fields,
+    })
+    for rec in prepared:
         session.add(DatasetRecord(version_id=v.id, external_id=rec["external_id"], input=rec["input"], reference=rec["reference"],
                                   metadata_json=rec["metadata"], split=rec["split"], content_hash=rec["content_hash"]))
-        imported += 1
     v.record_count = imported
     v.stats = {"imported": imported, "rejected": rejected, "duplicates": duplicate, "source_rows": parsed["row_count"]}
-    v.status = "ready" if imported else "draft"
+    v.status = "ready"
     imp = DatasetImport(dataset_id=ds.id, version_id=v.id, filename=Path(filename).name[:500], format=parsed["format"],
                         size_bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
                         status="completed" if rejected == 0 else "completed_with_rejections",

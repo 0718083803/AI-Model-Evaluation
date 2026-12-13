@@ -585,6 +585,9 @@ def generic_response(rid: str, reveal: bool = False, workspace_id: str | None = 
 class ReviewBody(BaseModel):
     status: str
     comment: str | None = None
+    score: float | None = None
+    reviewer: str | None = None
+    calibration: bool = False
 
 
 @router.post("/generic-responses/{rid}/review")
@@ -595,10 +598,14 @@ def generic_review(rid: str, body: ReviewBody, workspace_id: str | None = None,
         raise not_found("Response")
     _experiment_in_ws(s, resp.experiment_id, workspace_id)
     try:
-        r = generic_experiments.review_status(s, rid, body.status, body.comment)
+        if body.score is None:
+            r = generic_experiments.review_status(s, rid, body.status, body.comment)
+            return row(r)
+        r, ev = generic_experiments.review_with_mark(
+            s, rid, body.status, body.comment, body.score, body.reviewer, body.calibration)
     except generic_experiments.GenericExperimentError as e:
         raise bad(str(e)) from e
-    return row(r)
+    return {**row(r), "human_evaluation": row(ev) if ev else None}
 
 
 class HumanScoreIn(BaseModel):
