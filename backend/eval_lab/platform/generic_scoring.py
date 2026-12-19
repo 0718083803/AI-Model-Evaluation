@@ -71,7 +71,8 @@ def collect(session: Session, exp: Experiment, reveal: bool = False) -> list[dic
             "method": ev.method if ev else None, "evaluator": ev.evaluator if ev else None,
             "explanation": ev.explanation if ev else None, "needs_human_review": ev.needs_human_review if ev else True,
             "evaluation_raw": ev.raw if ev else None, "evaluation_id": ev.id if ev else None,
-            "ttft_ms": r.ttft_ms, "latency_ms": r.latency_ms, "tokens": r.completion_tokens,
+            "ttft_ms": r.ttft_ms, "latency_ms": r.latency_ms,
+            "input_tokens": r.input_tokens, "tokens": r.completion_tokens,
             "tokens_per_s": r.tokens_per_s, "peak_rss_mb": r.peak_rss_mb,
             "started_at": r.started_at.isoformat() if r.started_at else None,
             "finished_at": r.finished_at.isoformat() if r.finished_at else None,
@@ -154,9 +155,32 @@ def model_metrics(session: Session, exp: Experiment, em: Any, rows: list[dict[st
     rs = [r for r in rows if r["experiment_model_id"] == em.id]
     ok = [r for r in rs if r["response_status"] in ("ok", "empty")]
     tps = [r["tokens_per_s"] for r in ok if r["tokens_per_s"]]
+    inp = [r["input_tokens"] for r in rs if r.get("input_tokens") is not None]
     rss = [r["peak_rss_mb"] for r in rs if r["peak_rss_mb"]]
     reviews = Counter(r["review_status"] for r in rs)
     hidden = bool(exp.config.get("blind")) and not reveal
+    remote = (em.runtime_info or {}).get("remote_cloud") or {}
+    hardware = remote.get("hardware") or {}
+    deployment = {
+        "load_time_ms": em.load_time_ms, "load_status": em.status, "load_error": em.error,
+        "median_ttft_ms": _median([r["ttft_ms"] for r in ok]),
+        "median_latency_ms": _median([r["latency_ms"] for r in ok]),
+        "mean_tokens_per_s": round(statistics.mean(tps), 2) if tps else None,
+        "mean_input_tokens": round(statistics.mean(inp), 1) if inp else None,
+        "total_input_tokens": sum(inp) if inp else None,
+        "peak_rss_mb": round(max(rss), 1) if rss else None,
+        "timeouts": sum(1 for r in rs if r["response_status"] == "timeout"),
+        "runtime_failures": sum(1 for r in rs if r["response_status"] == "runtime_failure"),
+        "unavailable_metrics": (["CPU utilisation is not sampled"] if exp.mode == "remote_cloud"
+                                else ["CPU utilisation is not sampled",
+                                      "GPU/VRAM metrics are not captured by this runtime"]),
+    }
+    if exp.mode == "remote_cloud":
+        deployment["cloud"] = {
+            "provider": remote.get("provider"), "runtime": remote.get("runtime"),
+            "hardware": hardware, "repo_id": remote.get("repo_id"),
+            "revision": remote.get("revision"), "imported_at": (em.runtime_info or {}).get("imported_at"),
+        }
     return {
         "experiment_model_id": em.id, "model_id": em.model_id,
         "model_name": em.blind_label if hidden else em.model_snapshot.get("name"),
@@ -165,16 +189,7 @@ def model_metrics(session: Session, exp: Experiment, em: Any, rows: list[dict[st
         "parameter_count": em.model_snapshot.get("parameter_count"), "is_dry_run": em.model_snapshot.get("is_dry_run", False),
         "academic": _academic(rs), "classification": classification_metrics(rs),
         "by_category": _by(rs, "category"), "by_difficulty": _by(rs, "difficulty"), "by_split": _by(rs, "split"),
-        "deployment": {
-            "load_time_ms": em.load_time_ms, "load_status": em.status, "load_error": em.error,
-            "median_ttft_ms": _median([r["ttft_ms"] for r in ok]),
-            "median_latency_ms": _median([r["latency_ms"] for r in ok]),
-            "mean_tokens_per_s": round(statistics.mean(tps), 2) if tps else None,
-            "peak_rss_mb": round(max(rss), 1) if rss else None,
-            "timeouts": sum(1 for r in rs if r["response_status"] == "timeout"),
-            "runtime_failures": sum(1 for r in rs if r["response_status"] == "runtime_failure"),
-            "unavailable_metrics": ["CPU utilisation is not sampled", "GPU/VRAM metrics are not captured by this runtime"],
-        },
+        "deployment": deployment,
         "reviews": dict(reviews), "real_inference_responses": sum(1 for r in rs if r["real_inference"]),
     }
 

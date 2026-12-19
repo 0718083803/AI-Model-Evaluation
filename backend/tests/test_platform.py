@@ -554,7 +554,7 @@ def test_migration_5_neutralizes_legacy_branding(data_dir):
     conn.commit()
     conn.close()
 
-    assert db.migrate() == 5
+    assert db.migrate() == db.MIGRATIONS[-1][0]
     engine = db.get_engine()
     with engine.connect() as c:
         ws = c.execute(text("SELECT name, slug, kind FROM workspaces WHERE id = 'ws_old'")).one()

@@ -1,0 +1,42 @@
+{
+  "subject": "English",
+  "subject_code": "ENG",
+  "dataset_version": "1.0.0",
+  "question_count": 50,
+  "split_seed": 20261213,
+  "split_counts": {
+    "train": 30,
+    "dev": 10,
+    "test": 10
+  },
+  "difficulty_counts": {
+    "easy": 28,
+    "medium": 22
+  },
+  "topic_counts": {
+    "Grammar": 10,
+    "Parts of speech": 5,
+    "Tenses": 5,
+    "Sentence construction": 5,
+    "Punctuation": 5,
+    "Vocabulary": 5,
+    "Reading comprehension": 5,
+    "Error correction": 5,
+    "Summary writing": 2,
+    "Composition": 3
+  },
+  "method_counts": {
+    "normalized_match": 45,
+    "human": 5
+  },
+  "verification_status_counts": {
+    "automatically_checked": 50
+  },
+  "review_status_counts": {
+    "pending_human_review": 50
+  },
+  "source_rows_sha256": "84c00831f5a2abfce0d61895155ba65ef18de74051888627bfc03f4f5283635f",
+  "canonical_dataset_sha256": "5b633b1cd79a501e0b184f64bbb2dd1f9b1a0433e1c988ae8622b7eb51ecc2fc",
+  "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+  "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+}

@@ -1,0 +1,104 @@
+{
+  "generated_at_utc": "2026-12-13",
+  "host": "Windows 10.0.26300, x64, 7,399 MB RAM, llama.cpp at tools/llama.cpp/llama-server.exe",
+  "policy": "Official repositories only. A model is installed only after file integrity, load and basic inference are verified.",
+  "models": [
+    {
+      "name": "Qwen3 0.6B",
+      "repository": "Qwen/Qwen3-0.6B-GGUF",
+      "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+      "filename": "Qwen3-0.6B-Q8_0.gguf",
+      "quantisation": "Q8_0",
+      "size_bytes": 639446688,
+      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+      "licence": "Apache-2.0",
+      "runtime": "llamacpp_server",
+      "installation_status": "downloaded_integrity_verified",
+      "tested_status": "blocked_by_host_ram",
+      "notes": "Only official GGUF quantisation available in this repository. SHA-256 and size verified; llama.cpp load gate required ~1,506 MB free RAM at n_ctx=512 and was not satisfied."
+    },
+    {
+      "name": "Qwen2.5 1.5B Instruct",
+      "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "quantisation": "Q4_K_M",
+      "size_bytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "licence": "Apache-2.0",
+      "runtime": "llamacpp_server",
+      "installation_status": "downloaded_integrity_verified",
+      "tested_status": "blocked_by_host_ram",
+      "notes": "Q4_K_M chosen over Q2_K for quality. SHA-256 and size verified; llama.cpp load gate required ~1,948 MB free RAM at n_ctx=512 and only ~797 MB was available."
+    },
+    {
+      "name": "Gemma 3 1B IT",
+      "repository": "google/gemma-3-1b-it",
+      "revision": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+      "filename": null,
+      "quantisation": null,
+      "size_bytes": null,
+      "sha256": null,
+      "licence": "Gemma Terms of Use",
+      "runtime": "llamacpp_server",
+      "installation_status": "blocked_gated_no_official_gguf",
+      "tested_status": "not_tested",
+      "notes": "Official repository is gated (manual access) and contains no GGUF file. No unofficial conversion used."
+    },
+    {
+      "name": "Llama 3.2 1B Instruct",
+      "repository": "meta-llama/Llama-3.2-1B-Instruct",
+      "revision": "9213176726f574b556790deb65791e0c5aa438b6",
+      "filename": null,
+      "quantisation": null,
+      "size_bytes": null,
+      "sha256": null,
+      "licence": "Llama 3.2 Community Licence",
+      "runtime": "llamacpp_server",
+      "installation_status": "blocked_gated_no_official_gguf",
+      "tested_status": "not_tested",
+      "notes": "Official repository is gated (manual access) and contains no GGUF file. No unofficial conversion used."
+    },
+    {
+      "name": "SmolLM2 1.7B Instruct",
+      "repository": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": null,
+      "quantisation": null,
+      "size_bytes": null,
+      "sha256": null,
+      "licence": "Apache-2.0",
+      "runtime": "llamacpp_server",
+      "installation_status": "blocked_no_official_gguf",
+      "tested_status": "not_tested",
+      "notes": "Official repository contains no GGUF file. No unofficial conversion used."
+    }
+  ],
+  "preexisting_models": [
+    {
+      "name": "Qwen2.5 0.5B Instruct",
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "quantisation": "Q4_K_M",
+      "size_bytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "licence": "Apache-2.0",
+      "installation_status": "installed",
+      "tested_status": "test_prompt_ok"
+    },
+    {
+      "name": "SmolLM2 135M Instruct",
+      "repository": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+      "filename": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "quantisation": "Q4_K_M",
+      "size_bytes": 105454432,
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "licence": "Apache-2.0",
+      "installation_status": "installed",
+      "tested_status": "test_prompt_ok",
+      "notes": "Pre-existing third-party conversion. Not part of the Phase 8 required set and not used for official benchmarking."
+    }
+  ]
+}

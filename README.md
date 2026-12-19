@@ -8,6 +8,61 @@ Everything runs on your computer at `http://127.0.0.1:8765`. Internet is only us
 
 Repository: **https://github.com/0718083803/AI-Model-Evaluation**
 
+## Remote cloud benchmarking — Kaggle-only four-model configuration (2026-12-15)
+
+**Implemented and tested locally; real Kaggle inference is still pending.** Nexora can export an
+approved, frozen benchmark split as a checksummed JSONL bundle (with subject and `timeout_s`), run
+**1–4 pinned models sequentially, one at a time, in a user-controlled Kaggle GPU notebook**, and
+import the raw results back. Import re-validates the bundle and dataset hashes, record and prompt
+hashes, model repository/revision, generation settings, timeout and complete question × repeat
+coverage before storing anything; mock, tampered or incomplete files are refused. Academic scores
+are computed locally on the imported text, while first-token latency, total latency, tokens/s,
+input and output token counts, GPU peak and system RAM are reported separately as cloud deployment
+metrics (not comparable with Android phone performance).
+
+The local computer never downloads, installs, loads or hosts the four models for this workflow;
+remote model entries are marked `remote_only`. The application exposes no inference endpoint and
+uploads nothing by itself. Bundle preparation requires a frozen version with every selected record
+approved for benchmarking. The configured catalogue is exactly four models — Qwen3-0.6B,
+Gemma 3 1B IT (gated, Gemma Terms of Use), Qwen2.5-1.5B-Instruct and SmolLM2-1.7B-Instruct —
+all pinned to verified Hugging Face revisions; **Llama 3.2 1B is excluded** from this initial
+experiment. On 2026-12-15 the Mathematics version was approved on operator instruction (after an
+automated correctness pre-check, not independent subject-expert validation) and frozen, and a
+10-question Qwen3-0.6B smoke bundle was prepared (`exp_85311d043f3a4d918cf6`); the other four
+subjects remain pending. **No remote smoke test has been run yet**, so no cloud benchmark result is
+claimed. Use the **Remote cloud** sidebar page (or the API/CLI) to prepare bundles, open the
+notebook, select models and subjects, and import results. Automated coverage is **204 passed,
+1 skipped** backend and **8 passed** frontend.
+
+See [docs/REMOTE_CLOUD_BENCHMARKING.md](docs/REMOTE_CLOUD_BENCHMARKING.md) and the Kaggle notebook
+at `remote/kaggle/nexora_remote_benchmark.ipynb`.
+
+## Phase 8 status (2026-12-13)
+
+**Five-subject benchmark datasets built; human approval and model runtime tests remain pending.**
+Five independent v1.0.0 datasets (Mathematics, English, Geography, History, Chemistry), 50 original
+questions each with 30/10/10 splits, are installed in the **Nexora Five-Subject Benchmarks**
+workspace. All 250 questions are structurally checked and explicitly **pending human review**; none
+is approved and no subject version is frozen. The new **Subject benchmarks** page enforces the
+approval gate and runs only the `test` split.
+
+Qwen3 0.6B Q8_0 and Qwen2.5 1.5B Instruct Q4_K_M were downloaded from pinned official commits and
+verified against their Hugging Face SHA-256 digests. Both are registered, but llama.cpp loading was
+blocked by the RAM safety gate on this 7.4 GB host (needs ~1.5 GB and ~1.9 GB free respectively), so
+neither is claimed as runtime-tested. Gemma 3 1B, Llama 3.2 1B and SmolLM2 1.7B are blocked because
+their official repositories are gated or contain no GGUF; no unofficial substitute was used. Android
+deployment is still unvalidated (no project and no attached device). Backend tests are **197 passed,
+1 skipped**; frontend tests are **8 passed**.
+
+See [MODEL_BENCHMARK_FINAL_REPORT.md](docs/MODEL_BENCHMARK_FINAL_REPORT.md),
+[FIVE_SUBJECT_DATASET_REPORT.md](docs/FIVE_SUBJECT_DATASET_REPORT.md),
+[DATASET_QUALITY_AND_PROVENANCE.md](docs/DATASET_QUALITY_AND_PROVENANCE.md),
+[MODEL_INSTALLATION_REPORT.md](docs/MODEL_INSTALLATION_REPORT.md),
+[BENCHMARK_SELECTION_GUIDE.md](docs/BENCHMARK_SELECTION_GUIDE.md),
+[MODEL_EVALUATION_PROTOCOL.md](docs/MODEL_EVALUATION_PROTOCOL.md) and
+[ANDROID_DEVICE_COMPATIBILITY.md](docs/ANDROID_DEVICE_COMPATIBILITY.md). The Phase A audit is in
+[MODEL_BENCHMARK_PHASE_A_AUDIT.md](docs/MODEL_BENCHMARK_PHASE_A_AUDIT.md).
+
 ## Phase 6 status (2026-12-12)
 
 **Release decision: READY FOR SUPERVISED EXTERNAL PILOT.** External human validation is **not yet
@@ -62,7 +117,7 @@ The frontend is pre-built (`frontend/dist`), so Node.js is not needed to run the
 
 ## General evaluation platform
 
-The sidebar has two groups. **Platform** covers Dashboard, Workspaces, Datasets, Models, Dataset experiments, Comparisons, Benchmark evaluation, Human Review, Analytics, Reports and Settings. **Education tools** keeps the original Document Library, Dataset Studio, Benchmark Studio, Results/Leaderboards, Model Downloads, History and Device Testing.
+The sidebar has two groups. **Platform** covers Dashboard, Workspaces, Datasets, Models, Dataset experiments, Subject benchmarks, Comparisons, Benchmark evaluation, Human Review, Analytics, Reports and Settings. **Education tools** keeps the original Document Library, Dataset Studio, Benchmark Studio, Results/Leaderboards, Model Downloads, History and Device Testing.
 
 1. **Workspaces** → the seeded *education* workspace owns all pre-existing records. Create a general workspace for unrelated work; datasets and experiments are isolated per workspace.
 2. **Datasets** → import CSV/JSON/JSONL/XLSX or paste JSON, map input/reference/metadata fields, review rejected rows, assign reproducible splits, freeze the version.

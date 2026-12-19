@@ -687,6 +687,7 @@ class GenericResponse(Base):
     error: Mapped[str | None] = mapped_column(Text)
     ttft_ms: Mapped[float | None] = mapped_column(Float)
     latency_ms: Mapped[float | None] = mapped_column(Float)
+    input_tokens: Mapped[int | None] = mapped_column(Integer)
     completion_tokens: Mapped[int | None] = mapped_column(Integer)
     tokens_per_s: Mapped[float | None] = mapped_column(Float)
     peak_rss_mb: Mapped[float | None] = mapped_column(Float)

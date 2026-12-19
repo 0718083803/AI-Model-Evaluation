@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "HIST-001",
+    "subject": "History",
+    "question": "Who was the first Prime Minister of independent Zimbabwe in 1980?",
+    "reference_answer": "Robert Mugabe",
+    "reference_explanation": "Robert Mugabe became Prime Minister when Zimbabwe gained independence in 1980.",
+    "topic": "Historical knowledge",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-002",
+    "subject": "History",
+    "question": "What was the Lancaster House Agreement of 1979?",
+    "reference_answer": "a negotiated settlement that produced Zimbabwe's independence constitution and transitional arrangements",
+    "reference_explanation": "The Lancaster House Conference negotiated the transition to independence and a constitution.",
+    "topic": "Historical knowledge",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Negotiated settlement",
+        "marks": 1
+      },
+      {
+        "criterion": "Independence constitution or transition",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-003",
+    "subject": "History",
+    "question": "Name the two main liberation movements in Zimbabwe's independence struggle.",
+    "reference_answer": "ZANU and ZAPU",
+    "reference_explanation": "ZANU and ZAPU were the principal liberation movements.",
+    "topic": "Historical knowledge",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-004",
+    "subject": "History",
+    "question": "What was the Mfecane?",
+    "reference_answer": "a period of widespread migration, conflict and state formation in southern Africa in the early nineteenth century",
+    "reference_explanation": "The Mfecane refers to the upheavals and migrations associated with state-building in southern Africa.",
+    "topic": "Historical knowledge",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Migration or conflict",
+        "marks": 1
+      },
+      {
+        "criterion": "Southern Africa or nineteenth century",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-005",
+    "subject": "History",
+    "question": "Who founded the Ndebele kingdom in the area that became south-western Zimbabwe?",
+    "reference_answer": "Mzilikazi",
+    "reference_explanation": "Mzilikazi led the Ndebele into the region and established their kingdom.",
+    "topic": "Historical knowledge",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-006",
+    "subject": "History",
+    "question": "What was the purpose of the Berlin Conference of 1884-1885?",
+    "reference_answer": "to regulate European colonial claims and partition much of Africa",
+    "reference_explanation": "The conference set rules for European acquisition of African territory, accelerating partition.",
+    "topic": "Historical knowledge",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "European claims or rules",
+        "marks": 1
+      },
+      {
+        "criterion": "Partition of Africa",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-007",
+    "subject": "History",
+    "question": "Who was Nelson Mandela?",
+    "reference_answer": "an anti-apartheid leader who became the first black president of South Africa",
+    "reference_explanation": "Mandela led the struggle against apartheid and became South Africa's first black president in 1994.",
+    "topic": "Historical knowledge",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-008",
+    "subject": "History",
+    "question": "What was the Cold War?",
+    "reference_answer": "a prolonged political, ideological and military rivalry between the United States and the Soviet Union",
+    "reference_explanation": "The Cold War was a global rivalry short of direct major war between the USA and USSR and their allies.",
+    "topic": "Historical knowledge",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "US-Soviet rivalry",
+        "marks": 1
+      },
+      {
+        "criterion": "Ideological or global dimension",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-009",
+    "subject": "History",
+    "question": "Arrange these events in order: 1890 Pioneer Column, 1965 UDI, 1980 independence.",
+    "reference_answer": "1890 Pioneer Column, 1965 UDI, 1980 independence",
+    "reference_explanation": "The Pioneer Column arrived in 1890, UDI occurred in 1965 and independence came in 1980.",
+    "topic": "Chronology",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-010",
+    "subject": "History",
+    "question": "Which came first: the First World War or the Second World War?",
+    "reference_answer": "the First World War",
+    "reference_explanation": "The First World War lasted from 1914 to 1918; the Second World War from 1939 to 1945.",
+    "topic": "Chronology",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-011",
+    "subject": "History",
+    "question": "In which year did Rhodesia declare unilateral independence (UDI)?",
+    "reference_answer": "1965",
+    "reference_explanation": "Ian Smith's government declared UDI on 11 November 1965.",
+    "topic": "Chronology",
+    "difficulty": "easy",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-012",
+    "subject": "History",
+    "question": "On what date did Zimbabwe gain independence?",
+    "reference_answer": "18 April 1980",
+    "reference_explanation": "Zimbabwe became independent on 18 April 1980.",
+    "topic": "Chronology",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-013",
+    "subject": "History",
+    "question": "Which happened first: the Lancaster House Agreement or Zimbabwe's independence?",
+    "reference_answer": "the Lancaster House Agreement",
+    "reference_explanation": "Lancaster House (1979) preceded independence (1980).",
+    "topic": "Chronology",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-014",
+    "subject": "History",
+    "question": "State one cause of the First Chimurenga of 1896-1897.",
+    "reference_answer": "land dispossession and forced labour or taxation",
+    "reference_explanation": "African grievances included land loss, forced labour, cattle seizure and taxation. Other valid causes are accepted in review.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-015",
+    "subject": "History",
+    "question": "State one consequence of the Berlin Conference for Africa.",
+    "reference_answer": "arbitrary colonial borders that divided or combined African communities",
+    "reference_explanation": "European partition created boundaries that ignored African political and ethnic geography.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-016",
+    "subject": "History",
+    "question": "State one cause of the Great Depression of the 1930s.",
+    "reference_answer": "the 1929 crash of the United States stock market and financial collapse",
+    "reference_explanation": "The Wall Street crash, bank failures and falling demand contributed to the Depression.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-017",
+    "subject": "History",
+    "question": "State one consequence of the First World War for African colonies.",
+    "reference_answer": "economic hardship and forced recruitment of African labour and soldiers",
+    "reference_explanation": "African colonies experienced recruitment, requisitioning and economic disruption.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-018",
+    "subject": "History",
+    "question": "State one cause of the Mfecane.",
+    "reference_answer": "competition for land, trade and political control in southern Africa",
+    "reference_explanation": "Historians debate the Mfecane's causes, including trade competition, drought and state expansion.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-019",
+    "subject": "History",
+    "question": "State one consequence of Rhodesia's UDI in 1965.",
+    "reference_answer": "international sanctions and increased isolation",
+    "reference_explanation": "UDI led to sanctions, diplomatic isolation and armed conflict.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-020",
+    "subject": "History",
+    "question": "State one cause of the 1994 genocide in Rwanda.",
+    "reference_answer": "political instability and ethnic polarisation exploited by extremists",
+    "reference_explanation": "The genocide followed political crisis, ethnic propaganda and the assassination of the president. This is a sensitive topic requiring careful, factual treatment.",
+    "topic": "Causes and consequences",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-021",
+    "subject": "History",
+    "question": "State one change brought by colonial rule in Zimbabwe.",
+    "reference_answer": "the spread of a cash economy and wage labour",
+    "reference_explanation": "Colonialism introduced new administration, railways, taxation and wage labour.",
+    "topic": "Change and continuity",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-022",
+    "subject": "History",
+    "question": "State one continuity in rural African society during colonial rule.",
+    "reference_answer": "continued reliance on subsistence farming",
+    "reference_explanation": "Many rural households continued subsistence agriculture and local authority structures.",
+    "topic": "Change and continuity",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-023",
+    "subject": "History",
+    "question": "State one change in Zimbabwe after 1980.",
+    "reference_answer": "the expansion of majority-rule government and education",
+    "reference_explanation": "Independence brought majority rule and expanded education and health provision.",
+    "topic": "Change and continuity",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-024",
+    "subject": "History",
+    "question": "State one way communication changed between the nineteenth and twentieth centuries.",
+    "reference_answer": "the spread of telegraph, telephone and radio",
+    "reference_explanation": "New technologies greatly increased the speed of long-distance communication.",
+    "topic": "Change and continuity",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-025",
+    "subject": "History",
+    "question": "State one continuity in the use of cattle in southern African societies.",
+    "reference_answer": "cattle remained central to wealth, marriage payments and farming",
+    "reference_explanation": "Cattle retained economic, social and ceremonial importance across the period.",
+    "topic": "Change and continuity",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-026",
+    "subject": "History",
+    "question": "Why do historians sometimes disagree about the past?",
+    "reference_answer": "they use different sources, ask different questions and interpret evidence differently",
+    "reference_explanation": "Interpretation depends on available evidence, perspective and the questions asked.",
+    "topic": "Historical interpretation",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Different evidence",
+        "marks": 1
+      },
+      {
+        "criterion": "Different interpretation or perspective",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-027",
+    "subject": "History",
+    "question": "What is bias in a historical source?",
+    "reference_answer": "a one-sided or partial perspective that favours a particular view",
+    "reference_explanation": "Bias is a slant that selects or presents evidence to support a particular position.",
+    "topic": "Historical interpretation",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-028",
+    "subject": "History",
+    "question": "State the difference between a primary and a secondary source.",
+    "reference_answer": "A primary source comes from the period studied; a secondary source interprets it later.",
+    "reference_explanation": "Primary sources are contemporary evidence; secondary sources are later accounts or analyses.",
+    "topic": "Historical interpretation",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Primary contemporary",
+        "marks": 1
+      },
+      {
+        "criterion": "Secondary later interpretation",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-029",
+    "subject": "History",
+    "question": "Why are oral sources valuable to historians?",
+    "reference_answer": "they preserve memories, voices and experiences that written records may omit",
+    "reference_explanation": "Oral history can recover perspectives missing from official documents, but needs corroboration.",
+    "topic": "Historical interpretation",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-030",
+    "subject": "History",
+    "question": "What does historical revisionism mean?",
+    "reference_answer": "the re-examination and reinterpretation of accepted history using new evidence or perspectives",
+    "reference_explanation": "Revisionism challenges established accounts by re-reading evidence or asking new questions.",
+    "topic": "Historical interpretation",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-031",
+    "subject": "History",
+    "question": "Source: 'The hut tax forced many men to leave their villages to find wage work.' What does this source suggest?",
+    "reference_answer": "taxation created pressure for labour migration",
+    "reference_explanation": "The source links a colonial tax to men seeking wage employment.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Tax pressure",
+        "marks": 1
+      },
+      {
+        "criterion": "Labour migration",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-032",
+    "subject": "History",
+    "question": "Source: 'The railway reached Bulawayo in 1897.' What does this indicate about transport?",
+    "reference_answer": "rail transport was expanding into the interior",
+    "reference_explanation": "The statement shows railway construction linking Bulawayo to wider transport networks.",
+    "topic": "Source analysis",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-033",
+    "subject": "History",
+    "question": "A 1965 newspaper describes sanctions as 'a heavy blow to Rhodesia'. Whose perspective might this represent?",
+    "reference_answer": "opponents of sanctions or the Rhodesian government and its supporters",
+    "reference_explanation": "The wording presents sanctions negatively, suggesting a perspective opposed to them.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-034",
+    "subject": "History",
+    "question": "Source: 'The chief said the land had belonged to his people before the survey.' What grievance does this reveal?",
+    "reference_answer": "African resentment of land loss and colonial surveying",
+    "reference_explanation": "The statement expresses a claim to prior ownership and distrust of colonial land measurement.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Land loss",
+        "marks": 1
+      },
+      {
+        "criterion": "Colonial survey or ownership dispute",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-035",
+    "subject": "History",
+    "question": "Why should a historian check a government propaganda poster against other sources?",
+    "reference_answer": "it may be biased or selective, so corroboration is needed",
+    "reference_explanation": "Propaganda aims to persuade and may omit or distort evidence.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-036",
+    "subject": "History",
+    "question": "Two sources give different casualty figures for the same event. What should a historian do?",
+    "reference_answer": "compare their origins and purposes and seek corroborating evidence",
+    "reference_explanation": "Conflicting figures require source evaluation and further evidence before a conclusion.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-037",
+    "subject": "History",
+    "question": "Give one example of a primary source for studying a nineteenth-century African kingdom.",
+    "reference_answer": "oral traditions recorded from elders",
+    "reference_explanation": "Oral traditions, archaeological remains and contemporary documents can be primary sources.",
+    "topic": "Source analysis",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-038",
+    "subject": "History",
+    "question": "State one limitation of using a photograph as historical evidence.",
+    "reference_answer": "it may be staged, selected or lack context",
+    "reference_explanation": "Photographs can be posed, cropped or unrepresentative without supporting information.",
+    "topic": "Source analysis",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-039",
+    "subject": "History",
+    "question": "Explain two effects of colonial rule on Zimbabwean society.",
+    "reference_answer": "Colonial rule introduced wage labour, taxation and new administration, disrupted landholding and created racial inequalities in education and land ownership.",
+    "reference_explanation": "A strong answer identifies two effects and explains each with evidence.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Effect one explained",
+        "marks": 2
+      },
+      {
+        "criterion": "Effect two explained",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-040",
+    "subject": "History",
+    "question": "Explain why the Berlin Conference was important for African history.",
+    "reference_answer": "It set rules for European partition, accelerated conquest and created boundaries that ignored African societies.",
+    "reference_explanation": "A strong answer explains both the process and its consequences.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Partition rules",
+        "marks": 2
+      },
+      {
+        "criterion": "Consequences for Africa",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-041",
+    "subject": "History",
+    "question": "Explain one cause and one consequence of the Mfecane.",
+    "reference_answer": "Causes included competition for trade and land; consequences included migration, state formation and conflict.",
+    "reference_explanation": "A strong answer links a debated cause to a specific consequence.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Cause explained",
+        "marks": 2
+      },
+      {
+        "criterion": "Consequence explained",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-042",
+    "subject": "History",
+    "question": "Explain why international sanctions were imposed on Rhodesia after UDI.",
+    "reference_answer": "UDI was seen as an illegal rebellion against British authority and majority rule, so states imposed economic and diplomatic sanctions.",
+    "reference_explanation": "A strong answer explains the illegality and the international response.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Illegality or majority-rule issue",
+        "marks": 2
+      },
+      {
+        "criterion": "Sanctions response",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-043",
+    "subject": "History",
+    "question": "Explain how the Second World War affected African nationalism.",
+    "reference_answer": "African soldiers' experiences, wartime propaganda about freedom and economic change strengthened demands for self-rule.",
+    "reference_explanation": "A strong answer connects wartime experience to postwar nationalist organisation.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Wartime experience",
+        "marks": 2
+      },
+      {
+        "criterion": "Nationalist consequence",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-044",
+    "subject": "History",
+    "question": "Explain one continuity and one change in Zimbabwe between 1890 and 1980.",
+    "reference_answer": "Continuity: rural subsistence farming remained important. Change: colonial rule was replaced by majority-rule independence.",
+    "reference_explanation": "A strong answer clearly distinguishes continuity from change and supports both.",
+    "topic": "Structured explanations",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 4,
+    "rubric": [
+      {
+        "criterion": "Continuity explained",
+        "marks": 2
+      },
+      {
+        "criterion": "Change explained",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-045",
+    "subject": "History",
+    "question": "Name two types of evidence a historian could use to study Great Zimbabwe.",
+    "reference_answer": "archaeology and oral traditions",
+    "reference_explanation": "Archaeology, oral traditions, written records and artefacts can all be used, with limitations.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-046",
+    "subject": "History",
+    "question": "Why are dates alone insufficient for a historical explanation?",
+    "reference_answer": "they show when something happened but not why or how it mattered",
+    "reference_explanation": "Dates establish sequence but explanation requires causes, context and consequences.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "HIST-047",
+    "subject": "History",
+    "question": "Name two factors to consider when assessing a source's reliability.",
+    "reference_answer": "its origin and purpose",
+    "reference_explanation": "Reliability depends on origin, purpose, audience, bias, corroboration and proximity to events.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-048",
+    "subject": "History",
+    "question": "State one limitation of oral history.",
+    "reference_answer": "memory can change or be selective over time",
+    "reference_explanation": "Oral testimony can be affected by memory, later influence and selective recall.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "HIST-049",
+    "subject": "History",
+    "question": "What makes a historical argument evidence-based?",
+    "reference_answer": "claims are supported with relevant sources that are evaluated and cited",
+    "reference_explanation": "An evidence-based argument links claims to sources and assesses their strength.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "HIST-050",
+    "subject": "History",
+    "question": "Why should historians avoid claiming a single cause for a complex event?",
+    "reference_answer": "complex events usually have multiple interacting causes and consequences",
+    "reference_explanation": "Single-cause explanations oversimplify events shaped by several factors.",
+    "topic": "Evidence-based answers",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  }
+]

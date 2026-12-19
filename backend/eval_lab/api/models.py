@@ -283,6 +283,9 @@ def test(mid: str, body: TestIn, s: Session = Depends(get_session)) -> dict[str,
     m = s.get(LLMModel, mid)
     if not m:
         raise not_found("Model")
+    if m.runtime == "remote_cloud":
+        raise bad("This is a remote-cloud identity, not a locally installed model. Run it with the "
+                  "Kaggle notebook and import the result file; nothing is loaded on this computer.")
     if m.runtime == "openai_compat" and m.provider_config_id:
         cfg = s.get(ProviderConfig, m.provider_config_id)
         if cfg is None or cfg.is_external:
@@ -304,6 +307,9 @@ def load(mid: str, body: TestIn | None = None, s: Session = Depends(get_session)
     m = s.get(LLMModel, mid)
     if not m:
         raise not_found("Model")
+    if m.runtime == "remote_cloud":
+        return {"ok": False, "error": "Remote-cloud identity only; it is not installed locally. "
+                                      "Use the Kaggle notebook and import its result file."}
     if m.runtime != "llamacpp_server":
         return {"ok": True, "note": f"{m.runtime} models are loaded by their own server on first request"}
     active = s.scalar(select(Job).where(Job.resource_key == "inference", Job.status == "running"))

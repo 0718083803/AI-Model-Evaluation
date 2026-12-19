@@ -110,10 +110,10 @@ def create_app(start_background: bool = True) -> FastAPI:
         resp.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=(), payment=()"
         return resp
 
-    from .api import benchmarks, devices, documents, experiments, generation, models, platform, questions, system
+    from .api import benchmarks, devices, documents, experiments, generation, models, platform, questions, remote, subjects, system
 
     for r in (system.router, documents.router, questions.router, benchmarks.router, models.router, experiments.router, devices.router,
-              generation.router, platform.router):
+              generation.router, platform.router, subjects.router, remote.router):
         app.include_router(r)
 
     if (FRONTEND_DIST / "index.html").exists():

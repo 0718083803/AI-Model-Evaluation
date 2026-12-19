@@ -18,6 +18,9 @@ from ..orm import (
 from . import importers, workspaces
 
 SPLITS = ("train", "dev", "validation", "test")
+VERIFICATION_STATUSES = ("draft", "automatically_checked", "independently_verified",
+                         "approved_for_benchmarking", "rejected")
+APPROVED = "approved_for_benchmarking"
 DEFAULT_RATIOS = {"train": 0.7, "validation": 0.15, "test": 0.15}
 MAX_ERRORS_STORED = 200
 
@@ -400,6 +403,47 @@ def assign_splits(session: Session, v: DatasetVersion, *, strategy: str = "rando
     return version_stats(v)
 
 
+def set_review_status(session: Session, v: DatasetVersion, record_ids: list[str], status: str,
+                      note: str | None = None) -> dict[str, Any]:
+    if v.status == "frozen":
+        raise DatasetError("Frozen versions are immutable; create a new version to change review status")
+    if status not in VERIFICATION_STATUSES:
+        raise DatasetError(f"Unknown verification status; use one of {', '.join(VERIFICATION_STATUSES)}")
+    if not record_ids:
+        raise DatasetError("Select at least one record to review")
+    changed = 0
+    for rid in dict.fromkeys(record_ids):
+        r = session.get(DatasetRecord, rid)
+        if r is None or r.version_id != v.id:
+            raise DatasetError(f"Record {rid} is not in this version")
+        meta = dict(r.metadata_json or {})
+        meta["verification_status"] = status
+        meta["review_status"] = "approved" if status == APPROVED else (
+            "rejected" if status == "rejected" else "pending_human_review")
+        if note:
+            meta["review_note"] = str(note)[:2000]
+        meta["reviewed_at"] = utcnow().isoformat()
+        r.metadata_json = meta
+        r.content_hash = _canonical_hash({"input": r.input, "reference": r.reference, "metadata": r.metadata_json})
+        changed += 1
+    v.stats = {**(v.stats or {}), "review": {status: changed, "at": utcnow().isoformat()}}
+    audit(session, "dataset.review_status", "dataset_version", v.id, status=status, records=changed)
+    return {"updated": changed, "status": status}
+
+
+def _approval_gate(recs: list[DatasetRecord]) -> None:
+    declared = [r for r in recs if (r.metadata_json or {}).get("verification_status")]
+    if not declared:
+        return  # legacy datasets predate the status field
+    statuses = Counter(str((r.metadata_json or {}).get("verification_status") or "missing") for r in recs)
+    blocked = {k: n for k, n in statuses.items() if k != APPROVED}
+    if blocked:
+        detail = ", ".join(f"{k}={n}" for k, n in sorted(blocked.items()))
+        raise DatasetError(
+            "Cannot freeze: only questions approved for benchmarking may enter an official benchmark "
+            f"({detail}). Approve or reject every record first; rejected records must be removed in a new version.")
+
+
 def freeze(session: Session, v: DatasetVersion) -> DatasetVersion:
     if v.status == "frozen":
         return v
@@ -408,6 +452,7 @@ def freeze(session: Session, v: DatasetVersion) -> DatasetVersion:
     recs = list(session.scalars(select(DatasetRecord).where(DatasetRecord.version_id == v.id)))
     if not recs:
         raise DatasetError("Cannot freeze an empty version")
+    _approval_gate(recs)
     if any(r.split is None for r in recs):
         assign_splits(session, v, strategy="random", seed=1234)
     v.status = "frozen"

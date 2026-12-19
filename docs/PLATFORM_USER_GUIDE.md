@@ -60,6 +60,58 @@ unrelated evaluation work:
 Datasets, experiments, reviews and analytics are scoped to the selected workspace.
 Switching workspace reloads dependent pages.
 
+## 2a. Subject benchmarks (Phase 8)
+
+The **Subject benchmarks** page holds five independent datasets (Mathematics, English, Geography,
+History, Chemistry), 50 original questions each. They live in the **Nexora Five-Subject Benchmarks**
+workspace; the page offers to switch there if the current workspace has none, and never reads across
+workspaces.
+
+1. Select a subject and open questions to inspect the reference answer, explanation and rubric.
+2. Approve or reject selected questions. Approval is recorded and audited; it is not automatic.
+3. Freeze only when all 50 records are approved.
+4. Choose one or more ready models, set repeats and start the `test`-split benchmark.
+
+The canonical dataset hash on the page matches the API. The separately shown source-artifact hash
+identifies the imported JSON file. All questions are **pending human review** until someone approves
+them; no model may be described as benchmarked before that.
+
+## 2b. Remote cloud benchmark (optional)
+
+When local RAM cannot load a model, you can run 1–4 pinned models sequentially, one at a time, in
+a private Kaggle GPU notebook. Nexora stays local, never downloads or loads these models, and does
+not expose an endpoint. The Remote cloud page states: **“Models run remotely on Kaggle. They are
+not installed on this computer.”**
+
+1. Approve every record in the version you want to use and freeze it. Prepare one remote run
+   (bundle) per subject.
+2. Open **Remote cloud** in the sidebar. It lists the four configured models (Qwen3-0.6B,
+   Gemma 3 1B IT, Qwen2.5-1.5B-Instruct, SmolLM2-1.7B-Instruct; Llama 3.2 1B is excluded), remote
+   execution status, prepared bundles and imported experiments with completed/failed/pending model
+   counts. Use **Prepare a remote run** (or `POST /api/remote/runs`) with the workspace, frozen
+   version, split, 1–4 model keys, repeats and an optional question filter for a small smoke test.
+3. Download each bundle, upload the bundle JSONL file(s) privately to Kaggle with a GPU accelerator
+   and Internet enabled, and open `remote/kaggle/nexora_remote_benchmark.ipynb`. In the config
+   cell set `MODEL_KEYS` (1–4 models, or leave empty for all four) and `BUNDLE_PATHS` (one or more
+   subject bundles, or leave empty for auto-discovery). The notebook preflights GPU/RAM/disk per
+   model, verifies the pinned revision and file hashes, runs one model at a time, releases memory
+   between models, and resumes without duplicating finished responses. Run the finalise cell to
+   write `nexora_results_<subject>_<experiment>_<model>.jsonl` (+ `.zip`).
+4. Download each final result JSONL and import it with **Import results** on the Remote cloud page,
+   or `scripts/import_remote_results.py --experiment-id … --file …`. Repeat for each model/subject
+   file. The run becomes complete only when every selected model has been imported; a model with
+   timeouts/runtime failures is shown as failed and the run as `completed_with_failures`.
+5. The imported run appears under Dataset experiments; scores are computed locally, and cloud
+   latency, tokens/s, input/output token counts, GPU/RAM metrics and hardware metadata are shown
+   separately in the model comparison.
+
+Only approved questions are exported. Import refuses changed bundles, wrong revisions, missing
+rows, duplicate imports, duplicate/unknown question IDs and mock results. A partial model file
+(`*.partial.jsonl`) must be resumed in Kaggle, not imported. Do not compare Kaggle GPU timings with
+Android phone performance. See [REMOTE_CLOUD_BENCHMARKING.md](REMOTE_CLOUD_BENCHMARKING.md) for the
+full procedure, validation rules, stop/resume behaviour and limitations. No real remote smoke test
+has been performed yet.
+
 ## 3. Build a dataset
 
 **Datasets → New dataset** (or **Import**). Steps:

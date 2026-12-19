@@ -1,0 +1,46 @@
+{
+  "subject": "Mathematics",
+  "subject_code": "MATH",
+  "dataset_version": "1.0.0",
+  "question_count": 50,
+  "split_seed": 20261213,
+  "split_counts": {
+    "dev": 10,
+    "train": 30,
+    "test": 10
+  },
+  "difficulty_counts": {
+    "easy": 31,
+    "medium": 19
+  },
+  "topic_counts": {
+    "Arithmetic": 5,
+    "Fractions": 3,
+    "Percentages": 1,
+    "Decimals": 1,
+    "Ratio": 4,
+    "Proportion": 1,
+    "Algebra": 5,
+    "Equations": 3,
+    "Inequalities": 2,
+    "Geometry": 5,
+    "Mensuration": 5,
+    "Statistics": 5,
+    "Probability": 5,
+    "Word problems": 5
+  },
+  "method_counts": {
+    "numeric": 33,
+    "normalized_match": 17
+  },
+  "verification_status_counts": {
+    "automatically_checked": 50
+  },
+  "review_status_counts": {
+    "pending_human_review": 50
+  },
+  "source_rows_sha256": "1ab685b0e317298c7eb2565c8f541ea8585232596210e3800a42c2d5b94cb583",
+  "canonical_dataset_sha256": "9bb60ed82f5a6de3a23eba4d86d3eb7e8b9e7335062f9506cc32fb7c77a1d5cb",
+  "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+  "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+}

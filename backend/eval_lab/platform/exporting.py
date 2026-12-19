@@ -151,7 +151,8 @@ def experiment_rows(session: Session, exp: Experiment, reveal: bool = False) -> 
             "response_status": r["response_status"], "outcome": r["outcome"], "score": r["score"],
             "max_score": r["max_score"], "method": r["method"], "evaluator": r["evaluator"],
             "explanation": r["explanation"], "response_text": r["response_text"], "error": r["error"],
-            "latency_ms": r["latency_ms"], "ttft_ms": r["ttft_ms"], "tokens_per_s": r["tokens_per_s"],
+            "latency_ms": r["latency_ms"], "ttft_ms": r["ttft_ms"], "input_tokens": r["input_tokens"],
+            "completion_tokens": r["tokens"], "tokens_per_s": r["tokens_per_s"],
             "peak_rss_mb": r["peak_rss_mb"], "real_inference": r["real_inference"],
             "inference_provider": r["inference_provider"], "review_status": r["review_status"],
             "started_at": r["started_at"], "finished_at": r["finished_at"],
@@ -171,7 +172,8 @@ def summary_rows(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "runtime_failures": a["runtime_failures"], "timeouts": a["timeouts"], "skipped": a["skipped"],
             "evaluation_failures": a["evaluation_failures"], "pending_review": a["pending_review"],
             "median_latency_ms": d["median_latency_ms"], "median_ttft_ms": d["median_ttft_ms"],
-            "mean_tokens_per_s": d["mean_tokens_per_s"], "peak_rss_mb": d["peak_rss_mb"],
+            "mean_tokens_per_s": d["mean_tokens_per_s"], "mean_input_tokens": d.get("mean_input_tokens"),
+            "total_input_tokens": d.get("total_input_tokens"), "peak_rss_mb": d["peak_rss_mb"],
             "real_inference_responses": m["real_inference_responses"],
         })
     return out

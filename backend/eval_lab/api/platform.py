@@ -336,6 +336,22 @@ class BulkIn(BaseModel):
     updates: list[dict[str, Any]]
 
 
+class ReviewIn(BaseModel):
+    record_ids: list[str]
+    status: str
+    note: str | None = None
+
+
+@router.post("/dataset-versions/{vid}/review")
+def review_records(vid: str, body: ReviewIn, workspace_id: str | None = None,
+                   s: Session = Depends(get_session)) -> dict[str, Any]:
+    v = _version_in_ws(s, vid, workspace_id)
+    try:
+        return dataset_service.set_review_status(s, v, body.record_ids, body.status, body.note)
+    except dataset_service.DatasetError as e:
+        raise bad(str(e)) from e
+
+
 @router.post("/dataset-versions/{vid}/bulk-update")
 def bulk_update(vid: str, body: BulkIn, workspace_id: str | None = None, s: Session = Depends(get_session)) -> dict[str, Any]:
     v = _version_in_ws(s, vid, workspace_id)

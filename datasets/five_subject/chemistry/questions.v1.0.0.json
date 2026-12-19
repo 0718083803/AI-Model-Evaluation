@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "CHEM-001",
+    "subject": "Chemistry",
+    "question": "What does the proton number (atomic number) of an element represent?",
+    "reference_answer": "the number of protons in the nucleus of its atoms",
+    "reference_explanation": "Atomic number is the proton count and determines the element's identity.",
+    "topic": "Atomic structure",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-002",
+    "subject": "Chemistry",
+    "question": "In a neutral atom, how does the number of electrons compare with the number of protons?",
+    "reference_answer": "they are equal",
+    "reference_explanation": "Neutral atoms have equal numbers of protons and electrons.",
+    "topic": "Atomic structure",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-003",
+    "subject": "Chemistry",
+    "question": "What are isotopes?",
+    "reference_answer": "atoms of the same element with the same number of protons but different numbers of neutrons",
+    "reference_explanation": "Isotopes have identical proton numbers but different mass numbers.",
+    "topic": "Atomic structure",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Same protons or element",
+        "marks": 1
+      },
+      {
+        "criterion": "Different neutrons",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-004",
+    "subject": "Chemistry",
+    "question": "Write the electron configuration of sodium (atomic number 11).",
+    "reference_answer": "2,8,1",
+    "reference_explanation": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+    "topic": "Atomic structure",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-005",
+    "subject": "Chemistry",
+    "question": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+    "reference_answer": "23",
+    "reference_explanation": "Mass number = protons + neutrons = 11 + 12 = 23.",
+    "topic": "Atomic structure",
+    "difficulty": "easy",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-006",
+    "subject": "Chemistry",
+    "question": "State the difference between an element and a compound.",
+    "reference_answer": "An element contains one type of atom; a compound contains two or more elements chemically combined.",
+    "reference_explanation": "Elements are pure substances of one atom type; compounds are chemically bonded combinations.",
+    "topic": "Elements and compounds",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "One atom type",
+        "marks": 1
+      },
+      {
+        "criterion": "Chemically combined elements",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-007",
+    "subject": "Chemistry",
+    "question": "Write the chemical symbol for iron.",
+    "reference_answer": "Fe",
+    "reference_explanation": "The symbol for iron is Fe.",
+    "topic": "Elements and compounds",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-008",
+    "subject": "Chemistry",
+    "question": "Write the chemical formula of water.",
+    "reference_answer": "H2O",
+    "reference_explanation": "A water molecule contains two hydrogen atoms and one oxygen atom.",
+    "topic": "Elements and compounds",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-009",
+    "subject": "Chemistry",
+    "question": "State the difference between a mixture and a compound.",
+    "reference_answer": "A mixture contains substances not chemically combined; a compound has elements chemically bonded.",
+    "reference_explanation": "Mixtures can be separated by physical means and retain component properties; compounds cannot.",
+    "topic": "Elements and compounds",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Not chemically combined",
+        "marks": 1
+      },
+      {
+        "criterion": "Chemically bonded",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-010",
+    "subject": "Chemistry",
+    "question": "What is the name of Group 1 of the periodic table?",
+    "reference_answer": "alkali metals",
+    "reference_explanation": "Group 1 elements (excluding hydrogen) are the alkali metals.",
+    "topic": "Periodic table",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-011",
+    "subject": "Chemistry",
+    "question": "What is the name of Group 7 of the periodic table?",
+    "reference_answer": "halogens",
+    "reference_explanation": "Group 7 elements are the halogens.",
+    "topic": "Periodic table",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-012",
+    "subject": "Chemistry",
+    "question": "Why are noble gases unreactive?",
+    "reference_answer": "they have a full outer electron shell",
+    "reference_explanation": "Full outer shells make noble gases stable and unlikely to gain or lose electrons.",
+    "topic": "Periodic table",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-013",
+    "subject": "Chemistry",
+    "question": "Which element is in Period 3, Group 2 of the periodic table?",
+    "reference_answer": "magnesium",
+    "reference_explanation": "Period 3 Group 2 is magnesium.",
+    "topic": "Periodic table",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-014",
+    "subject": "Chemistry",
+    "question": "What happens to atomic radius across a period from left to right?",
+    "reference_answer": "it generally decreases",
+    "reference_explanation": "Increasing nuclear charge pulls electrons closer, so atomic radius decreases across a period.",
+    "topic": "Periodic table",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-015",
+    "subject": "Chemistry",
+    "question": "Describe how an ionic bond forms.",
+    "reference_answer": "electrons are transferred from a metal atom to a non-metal atom, forming oppositely charged ions",
+    "reference_explanation": "Ionic bonding involves electron transfer and electrostatic attraction between ions.",
+    "topic": "Chemical bonding",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Electron transfer",
+        "marks": 1
+      },
+      {
+        "criterion": "Oppositely charged ions",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-016",
+    "subject": "Chemistry",
+    "question": "Describe how a covalent bond forms.",
+    "reference_answer": "atoms share one or more pairs of electrons",
+    "reference_explanation": "Covalent bonds form by sharing electron pairs between atoms.",
+    "topic": "Chemical bonding",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-017",
+    "subject": "Chemistry",
+    "question": "What type of bond is present in sodium chloride?",
+    "reference_answer": "ionic",
+    "reference_explanation": "Sodium chloride is an ionic compound of Na+ and Cl- ions.",
+    "topic": "Chemical bonding",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-018",
+    "subject": "Chemistry",
+    "question": "Why does graphite conduct electricity?",
+    "reference_answer": "it has delocalised electrons between layers of carbon atoms",
+    "reference_explanation": "Graphite's delocalised electrons are free to move and carry charge.",
+    "topic": "Chemical bonding",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-019",
+    "subject": "Chemistry",
+    "question": "What type of bond joins hydrogen and oxygen in a water molecule?",
+    "reference_answer": "covalent",
+    "reference_explanation": "Water contains covalent bonds between hydrogen and oxygen atoms.",
+    "topic": "Chemical bonding",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-020",
+    "subject": "Chemistry",
+    "question": "Write the formula of magnesium chloride.",
+    "reference_answer": "MgCl2",
+    "reference_explanation": "Mg forms 2+ ions and Cl forms 1- ions, so two chloride ions balance one magnesium ion.",
+    "topic": "Formulae",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-021",
+    "subject": "Chemistry",
+    "question": "Write the formula of aluminium oxide.",
+    "reference_answer": "Al2O3",
+    "reference_explanation": "Al3+ and O2- ions balance in the ratio 2:3.",
+    "topic": "Formulae",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-022",
+    "subject": "Chemistry",
+    "question": "Write the formula of calcium hydroxide.",
+    "reference_answer": "Ca(OH)2",
+    "reference_explanation": "Ca2+ is balanced by two hydroxide ions.",
+    "topic": "Formulae",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-023",
+    "subject": "Chemistry",
+    "question": "Write the formula of sulfuric acid.",
+    "reference_answer": "H2SO4",
+    "reference_explanation": "Sulfuric acid contains two hydrogen atoms, one sulfur and four oxygen atoms.",
+    "topic": "Formulae",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-024",
+    "subject": "Chemistry",
+    "question": "Write the formula of sodium carbonate.",
+    "reference_answer": "Na2CO3",
+    "reference_explanation": "Two Na+ ions balance one carbonate ion.",
+    "topic": "Formulae",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-025",
+    "subject": "Chemistry",
+    "question": "Balance: H2 + O2 → H2O",
+    "reference_answer": "2H2 + O2 → 2H2O",
+    "reference_explanation": "Two hydrogen molecules and one oxygen molecule produce two water molecules.",
+    "topic": "Chemical equations",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-026",
+    "subject": "Chemistry",
+    "question": "Balance: C + O2 → CO2",
+    "reference_answer": "C + O2 → CO2",
+    "reference_explanation": "The equation is already balanced: one carbon and two oxygen atoms on each side.",
+    "topic": "Chemical equations",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-027",
+    "subject": "Chemistry",
+    "question": "Balance: CH4 + O2 → CO2 + H2O",
+    "reference_answer": "CH4 + 2O2 → CO2 + 2H2O",
+    "reference_explanation": "Two oxygen molecules are needed to balance four hydrogen and four oxygen atoms.",
+    "topic": "Chemical equations",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-028",
+    "subject": "Chemistry",
+    "question": "Balance: Na + Cl2 → NaCl",
+    "reference_answer": "2Na + Cl2 → 2NaCl",
+    "reference_explanation": "Two sodium atoms are needed for one chlorine molecule.",
+    "topic": "Chemical equations",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-029",
+    "subject": "Chemistry",
+    "question": "Write the word equation for zinc reacting with hydrochloric acid.",
+    "reference_answer": "zinc + hydrochloric acid → zinc chloride + hydrogen",
+    "reference_explanation": "Zinc displaces hydrogen from hydrochloric acid, forming zinc chloride and hydrogen.",
+    "topic": "Chemical equations",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-030",
+    "subject": "Chemistry",
+    "question": "Write the balanced equation for magnesium burning in oxygen to form magnesium oxide.",
+    "reference_answer": "2Mg + O2 → 2MgO",
+    "reference_explanation": "Two magnesium atoms react with one oxygen molecule to form two magnesium oxide units.",
+    "topic": "Chemical equations",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-031",
+    "subject": "Chemistry",
+    "question": "Is the pH of an acid below or above 7?",
+    "reference_answer": "below 7",
+    "reference_explanation": "Acidic solutions have pH values below 7.",
+    "topic": "Acids, bases and salts",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-032",
+    "subject": "Chemistry",
+    "question": "What are the products of a neutralisation reaction between an acid and a base?",
+    "reference_answer": "a salt and water",
+    "reference_explanation": "Acid plus base produces a salt and water.",
+    "topic": "Acids, bases and salts",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-033",
+    "subject": "Chemistry",
+    "question": "What colour does blue litmus turn in an acid?",
+    "reference_answer": "red",
+    "reference_explanation": "Acids turn blue litmus red.",
+    "topic": "Acids, bases and salts",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-034",
+    "subject": "Chemistry",
+    "question": "Name the salt formed when hydrochloric acid reacts with sodium hydroxide.",
+    "reference_answer": "sodium chloride",
+    "reference_explanation": "HCl + NaOH → NaCl + H2O.",
+    "topic": "Acids, bases and salts",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-035",
+    "subject": "Chemistry",
+    "question": "Name an amphoteric oxide.",
+    "reference_answer": "aluminium oxide",
+    "reference_explanation": "Aluminium oxide and zinc oxide can react with both acids and bases.",
+    "topic": "Acids, bases and salts",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-036",
+    "subject": "Chemistry",
+    "question": "What is an exothermic reaction?",
+    "reference_answer": "a reaction that releases heat to the surroundings",
+    "reference_explanation": "Exothermic reactions transfer thermal energy to the surroundings.",
+    "topic": "Chemical reactions",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-037",
+    "subject": "Chemistry",
+    "question": "What does a catalyst do?",
+    "reference_answer": "it speeds up a reaction without being used up",
+    "reference_explanation": "A catalyst provides an alternative pathway and remains chemically unchanged.",
+    "topic": "Chemical reactions",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-038",
+    "subject": "Chemistry",
+    "question": "What gas is needed for combustion?",
+    "reference_answer": "oxygen",
+    "reference_explanation": "Combustion requires oxygen and a fuel.",
+    "topic": "Chemical reactions",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-039",
+    "subject": "Chemistry",
+    "question": "Name the two substances needed for iron to rust.",
+    "reference_answer": "oxygen and water",
+    "reference_explanation": "Rusting requires both oxygen and water.",
+    "topic": "Chemical reactions",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-040",
+    "subject": "Chemistry",
+    "question": "Write the equation for the thermal decomposition of calcium carbonate.",
+    "reference_answer": "CaCO3 → CaO + CO2",
+    "reference_explanation": "Heating calcium carbonate produces calcium oxide and carbon dioxide.",
+    "topic": "Chemical reactions",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-041",
+    "subject": "Chemistry",
+    "question": "Which technique separates an insoluble solid from a liquid?",
+    "reference_answer": "filtration",
+    "reference_explanation": "Filtration traps the solid while the liquid passes through.",
+    "topic": "Separation techniques",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-042",
+    "subject": "Chemistry",
+    "question": "Which technique separates miscible liquids with different boiling points?",
+    "reference_answer": "fractional distillation",
+    "reference_explanation": "Fractional distillation separates liquids by differences in boiling point.",
+    "topic": "Separation techniques",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-043",
+    "subject": "Chemistry",
+    "question": "Which technique separates coloured dyes in ink?",
+    "reference_answer": "chromatography",
+    "reference_explanation": "Chromatography separates substances based on how far they travel in a solvent.",
+    "topic": "Separation techniques",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "CHEM-044",
+    "subject": "Chemistry",
+    "question": "Which technique obtains salt from a salt solution?",
+    "reference_answer": "evaporation",
+    "reference_explanation": "Evaporation removes the solvent and leaves the dissolved salt.",
+    "topic": "Separation techniques",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-045",
+    "subject": "Chemistry",
+    "question": "Which apparatus separates two immiscible liquids?",
+    "reference_answer": "a separating funnel",
+    "reference_explanation": "A separating funnel allows immiscible liquids to settle and be drawn off separately.",
+    "topic": "Separation techniques",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-046",
+    "subject": "Chemistry",
+    "question": "State the formula linking moles, mass and molar mass.",
+    "reference_answer": "moles = mass ÷ molar mass",
+    "reference_explanation": "n = m/M relates amount in moles, mass and molar mass.",
+    "topic": "Quantitative chemistry",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.5
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-047",
+    "subject": "Chemistry",
+    "question": "What is the molar mass of carbon dioxide, CO2? (C = 12, O = 16)",
+    "reference_answer": "44",
+    "reference_explanation": "12 + 2 × 16 = 44 g/mol.",
+    "topic": "Quantitative chemistry",
+    "difficulty": "easy",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-048",
+    "subject": "Chemistry",
+    "question": "How many moles are in 18 g of water? (H = 1, O = 16)",
+    "reference_answer": "1",
+    "reference_explanation": "Molar mass of H2O = 18 g/mol; 18 ÷ 18 = 1 mol.",
+    "topic": "Quantitative chemistry",
+    "difficulty": "easy",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "CHEM-049",
+    "subject": "Chemistry",
+    "question": "A solution contains 0.5 mol of solute in 2 litres. Find its concentration in mol/L.",
+    "reference_answer": "0.25",
+    "reference_explanation": "Concentration = moles ÷ volume = 0.5 ÷ 2 = 0.25 mol/L.",
+    "topic": "Quantitative chemistry",
+    "difficulty": "medium",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1,
+      "tolerance": 0.001
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "CHEM-050",
+    "subject": "Chemistry",
+    "question": "Find the percentage by mass of oxygen in water, H2O. (H = 1, O = 16)",
+    "reference_answer": "88.9",
+    "reference_explanation": "Mass of oxygen = 16; molar mass = 18; 16/18 × 100 = 88.9%.",
+    "topic": "Quantitative chemistry",
+    "difficulty": "medium",
+    "question_type": "calculation",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Correct masses",
+        "marks": 1
+      },
+      {
+        "criterion": "Correct percentage",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 2,
+      "tolerance": 0.2
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  }
+]

@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "GEO-001",
+    "subject": "Geography",
+    "question": "What is erosion?",
+    "reference_answer": "the wearing away and removal of rock or soil by water, wind or ice",
+    "reference_explanation": "Erosion is the wearing away and transport of material by natural agents such as water, wind or ice.",
+    "topic": "Physical geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Wearing away",
+        "marks": 1
+      },
+      {
+        "criterion": "Transport or removal",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-002",
+    "subject": "Geography",
+    "question": "Name the three main types of weathering.",
+    "reference_answer": "physical, chemical and biological",
+    "reference_explanation": "Weathering is commonly grouped into physical (mechanical), chemical and biological processes.",
+    "topic": "Physical geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-003",
+    "subject": "Geography",
+    "question": "State the difference between weather and climate.",
+    "reference_answer": "Weather is the short-term condition of the atmosphere; climate is the long-term average pattern.",
+    "reference_explanation": "Weather describes short-term atmospheric conditions; climate is the average pattern over many years.",
+    "topic": "Physical geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Weather short-term",
+        "marks": 1
+      },
+      {
+        "criterion": "Climate long-term average",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-004",
+    "subject": "Geography",
+    "question": "Explain what causes most earthquakes.",
+    "reference_answer": "movement of tectonic plates and the sudden release of built-up energy",
+    "reference_explanation": "Earthquakes are mainly caused by movement along plate boundaries and the sudden release of stored energy.",
+    "topic": "Physical geography",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Plate movement",
+        "marks": 1
+      },
+      {
+        "criterion": "Energy release",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-005",
+    "subject": "Geography",
+    "question": "Name a fold mountain range in Africa.",
+    "reference_answer": "Atlas Mountains",
+    "reference_explanation": "The Atlas Mountains in North Africa are a major fold mountain range.",
+    "topic": "Physical geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-006",
+    "subject": "Geography",
+    "question": "What is a delta?",
+    "reference_answer": "a low-lying area of deposited sediment at the mouth of a river",
+    "reference_explanation": "A delta forms where a river deposits sediment as it enters a slower body of water.",
+    "topic": "Physical geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-007",
+    "subject": "Geography",
+    "question": "Define population density.",
+    "reference_answer": "the number of people per unit area, usually per square kilometre",
+    "reference_explanation": "Population density is the number of people living in a given area, commonly per square kilometre.",
+    "topic": "Human geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-008",
+    "subject": "Geography",
+    "question": "Give one example of a push factor in migration.",
+    "reference_answer": "drought",
+    "reference_explanation": "Push factors such as drought, war or unemployment encourage people to leave an area. Other valid examples are accepted in review.",
+    "topic": "Human geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-009",
+    "subject": "Geography",
+    "question": "Give one example of a pull factor in migration.",
+    "reference_answer": "employment opportunities",
+    "reference_explanation": "Pull factors such as jobs, schools or safety attract people to an area. Other valid examples are accepted in review.",
+    "topic": "Human geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-010",
+    "subject": "Geography",
+    "question": "What is urbanisation?",
+    "reference_answer": "the increase in the proportion of a population living in towns and cities",
+    "reference_explanation": "Urbanisation is the growing share of people living in urban areas.",
+    "topic": "Human geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-011",
+    "subject": "Geography",
+    "question": "Name one service usually found in a central business district.",
+    "reference_answer": "banks",
+    "reference_explanation": "Central business districts typically contain banks, shops, offices and administrative services.",
+    "topic": "Human geography",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-012",
+    "subject": "Geography",
+    "question": "Name three elements of weather.",
+    "reference_answer": "temperature, rainfall and wind",
+    "reference_explanation": "Temperature, rainfall, wind, humidity and air pressure are common weather elements.",
+    "topic": "Weather and climate",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-013",
+    "subject": "Geography",
+    "question": "Explain how relief rainfall forms.",
+    "reference_answer": "moist air is forced to rise over mountains, cools, condenses and falls as rain",
+    "reference_explanation": "Relief rainfall occurs when moist air is forced over high land, cools and condenses.",
+    "topic": "Weather and climate",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Air forced to rise",
+        "marks": 1
+      },
+      {
+        "criterion": "Cooling, condensation and rain",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-014",
+    "subject": "Geography",
+    "question": "Which climate zone has very high temperatures and very low rainfall?",
+    "reference_answer": "hot desert",
+    "reference_explanation": "Hot desert climates have high temperatures and low annual rainfall.",
+    "topic": "Weather and climate",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-015",
+    "subject": "Geography",
+    "question": "What is a drought?",
+    "reference_answer": "a prolonged period of abnormally low rainfall",
+    "reference_explanation": "Drought is an extended period with much less rainfall than normal, causing water shortage.",
+    "topic": "Weather and climate",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-016",
+    "subject": "Geography",
+    "question": "Explain the greenhouse effect.",
+    "reference_answer": "atmospheric gases trap heat radiated from the Earth's surface",
+    "reference_explanation": "Greenhouse gases absorb and re-emit outgoing heat, warming the lower atmosphere.",
+    "topic": "Weather and climate",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Gases trap heat",
+        "marks": 1
+      },
+      {
+        "criterion": "Warming effect",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-017",
+    "subject": "Geography",
+    "question": "What is a floodplain?",
+    "reference_answer": "the flat land beside a river that is covered with water during a flood",
+    "reference_explanation": "A floodplain is low-lying land adjacent to a river that is periodically flooded.",
+    "topic": "Landforms",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-018",
+    "subject": "Geography",
+    "question": "Explain how a waterfall forms.",
+    "reference_answer": "a river flows over resistant rock and drops where softer rock has been eroded",
+    "reference_explanation": "Waterfalls often form where a river crosses resistant rock; softer rock downstream is eroded more quickly.",
+    "topic": "Landforms",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Resistant and soft rock",
+        "marks": 1
+      },
+      {
+        "criterion": "Drop or erosion process",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-019",
+    "subject": "Geography",
+    "question": "Name one landform created by glacial erosion.",
+    "reference_answer": "cirque",
+    "reference_explanation": "Cirques, arêtes, U-shaped valleys and hanging valleys are formed by glacial erosion.",
+    "topic": "Landforms",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-020",
+    "subject": "Geography",
+    "question": "What is a plateau?",
+    "reference_answer": "an elevated area of relatively flat land",
+    "reference_explanation": "A plateau is a raised, relatively flat upland area.",
+    "topic": "Landforms",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-021",
+    "subject": "Geography",
+    "question": "State the difference between a tributary and a distributary.",
+    "reference_answer": "A tributary flows into a main river; a distributary flows away from it.",
+    "reference_explanation": "Tributaries join a main river, while distributaries branch away, often near a delta.",
+    "topic": "Landforms",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Tributary flows in",
+        "marks": 1
+      },
+      {
+        "criterion": "Distributary flows away",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-022",
+    "subject": "Geography",
+    "question": "Name two causes of soil erosion.",
+    "reference_answer": "deforestation and overgrazing",
+    "reference_explanation": "Deforestation, overgrazing and poor farming methods expose soil to erosion.",
+    "topic": "Environmental processes",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-023",
+    "subject": "Geography",
+    "question": "State one effect of deforestation.",
+    "reference_answer": "loss of wildlife habitat",
+    "reference_explanation": "Deforestation can cause habitat loss, soil erosion and changes to the water cycle.",
+    "topic": "Environmental processes",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-024",
+    "subject": "Geography",
+    "question": "What is conservation?",
+    "reference_answer": "the careful management and protection of natural resources",
+    "reference_explanation": "Conservation is the planned protection and sustainable management of the environment.",
+    "topic": "Environmental processes",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-025",
+    "subject": "Geography",
+    "question": "Name one renewable source of energy.",
+    "reference_answer": "solar energy",
+    "reference_explanation": "Solar, wind, hydro and geothermal energy are renewable. Other valid examples are accepted in review.",
+    "topic": "Environmental processes",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-026",
+    "subject": "Geography",
+    "question": "What is pollution?",
+    "reference_answer": "the introduction of harmful substances into the environment",
+    "reference_explanation": "Pollution is the release of harmful substances or energy into the environment.",
+    "topic": "Environmental processes",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-027",
+    "subject": "Geography",
+    "question": "What does birth rate measure?",
+    "reference_answer": "the number of live births per 1,000 people per year",
+    "reference_explanation": "Birth rate is usually expressed as live births per 1,000 of the population per year.",
+    "topic": "Population",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-028",
+    "subject": "Geography",
+    "question": "What does a population pyramid show?",
+    "reference_answer": "the age and sex structure of a population",
+    "reference_explanation": "A population pyramid displays the distribution of males and females by age group.",
+    "topic": "Population",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-029",
+    "subject": "Geography",
+    "question": "Explain one effect of rapid population growth on services.",
+    "reference_answer": "pressure on schools and hospitals because demand rises faster than provision",
+    "reference_explanation": "Rapid growth can strain education, health, housing and water services.",
+    "topic": "Population",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Service named",
+        "marks": 1
+      },
+      {
+        "criterion": "Pressure or demand explained",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-030",
+    "subject": "Geography",
+    "question": "What is migration?",
+    "reference_answer": "the movement of people from one place to another",
+    "reference_explanation": "Migration is the movement of people between places, temporarily or permanently.",
+    "topic": "Population",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-031",
+    "subject": "Geography",
+    "question": "State one difference between a rural and an urban settlement.",
+    "reference_answer": "Rural areas are mainly countryside with dispersed homes; urban areas are towns and cities with dense buildings.",
+    "reference_explanation": "Rural settlements are associated with countryside and primary activities; urban settlements are towns and cities.",
+    "topic": "Settlement",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-032",
+    "subject": "Geography",
+    "question": "What is a squatter settlement?",
+    "reference_answer": "an informal settlement built on land without legal permission",
+    "reference_explanation": "Squatter settlements are unplanned, often unserviced housing on illegally occupied land.",
+    "topic": "Settlement",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-033",
+    "subject": "Geography",
+    "question": "Name one function of a town.",
+    "reference_answer": "market centre",
+    "reference_explanation": "Towns may serve as market, industrial, administrative, transport or tourism centres.",
+    "topic": "Settlement",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-034",
+    "subject": "Geography",
+    "question": "What is land use?",
+    "reference_answer": "the way land is used, for example for farming, housing or industry",
+    "reference_explanation": "Land use describes the human purpose for which an area of land is used.",
+    "topic": "Settlement",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-035",
+    "subject": "Geography",
+    "question": "State the difference between subsistence and commercial farming.",
+    "reference_answer": "Subsistence farming produces mainly for the farmer's own use; commercial farming produces mainly for sale.",
+    "reference_explanation": "Subsistence farming is for family consumption; commercial farming is for profit and sale.",
+    "topic": "Agriculture",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Subsistence for own use",
+        "marks": 1
+      },
+      {
+        "criterion": "Commercial for sale",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-036",
+    "subject": "Geography",
+    "question": "Name one cash crop grown in Zimbabwe.",
+    "reference_answer": "tobacco",
+    "reference_explanation": "Tobacco and cotton are major cash crops in Zimbabwe. Other valid examples are accepted in review.",
+    "topic": "Agriculture",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-037",
+    "subject": "Geography",
+    "question": "What is irrigation?",
+    "reference_answer": "the artificial supply of water to farmland",
+    "reference_explanation": "Irrigation supplies water to crops when rainfall is insufficient.",
+    "topic": "Agriculture",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.45
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-038",
+    "subject": "Geography",
+    "question": "State one effect of drought on farmers.",
+    "reference_answer": "crop failure",
+    "reference_explanation": "Drought can cause crop failure, livestock deaths and loss of income.",
+    "topic": "Agriculture",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-039",
+    "subject": "Geography",
+    "question": "What is a non-renewable resource?",
+    "reference_answer": "a resource that is used up faster than it can be replaced",
+    "reference_explanation": "Non-renewable resources such as coal and minerals are finite.",
+    "topic": "Natural resources",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-040",
+    "subject": "Geography",
+    "question": "Name one mineral mined in Zimbabwe.",
+    "reference_answer": "gold",
+    "reference_explanation": "Gold, platinum, lithium and nickel are mined in Zimbabwe. Other valid examples are accepted in review.",
+    "topic": "Natural resources",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-041",
+    "subject": "Geography",
+    "question": "Explain what sustainable use of a resource means.",
+    "reference_answer": "using a resource so that it is not depleted and remains available for future generations",
+    "reference_explanation": "Sustainable use balances present needs with the resource's capacity to renew or last.",
+    "topic": "Natural resources",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Present use",
+        "marks": 1
+      },
+      {
+        "criterion": "Future availability",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-042",
+    "subject": "Geography",
+    "question": "State one economic benefit of tourism.",
+    "reference_answer": "income and employment",
+    "reference_explanation": "Tourism can generate foreign currency, jobs and income for local businesses.",
+    "topic": "Natural resources",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-043",
+    "subject": "Geography",
+    "question": "A map has a scale of 1:50,000. Two points are 6 cm apart on the map. Find the real distance in kilometres.",
+    "reference_answer": "3",
+    "reference_explanation": "6 × 50,000 = 300,000 cm = 3 km.",
+    "topic": "Map skills",
+    "difficulty": "medium",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-044",
+    "subject": "Geography",
+    "question": "What do contour lines that are close together indicate?",
+    "reference_answer": "a steep slope",
+    "reference_explanation": "Closely spaced contours show a rapid change in height.",
+    "topic": "Map skills",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "GEO-045",
+    "subject": "Geography",
+    "question": "What does a blue line on a topographic map usually represent?",
+    "reference_answer": "a river or other water feature",
+    "reference_explanation": "Blue conventionally shows rivers, streams, lakes and other water bodies.",
+    "topic": "Map skills",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-046",
+    "subject": "Geography",
+    "question": "What is the bearing of east?",
+    "reference_answer": "090",
+    "reference_explanation": "Bearings are measured clockwise from north; east is 090°.",
+    "topic": "Map skills",
+    "difficulty": "easy",
+    "question_type": "calculation",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "numeric",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-047",
+    "subject": "Geography",
+    "question": "A map scale is 1:25,000. State what 1 cm represents on the ground.",
+    "reference_answer": "250 metres",
+    "reference_explanation": "1 cm × 25,000 = 25,000 cm = 250 m.",
+    "topic": "Map skills",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-048",
+    "subject": "Geography",
+    "question": "What is magnetic declination?",
+    "reference_answer": "the angle between magnetic north and true north",
+    "reference_explanation": "Magnetic declination is the difference between the direction of magnetic north and true north.",
+    "topic": "Map skills",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Angle or difference",
+        "marks": 1
+      },
+      {
+        "criterion": "Magnetic versus true north",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 2,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "GEO-049",
+    "subject": "Geography",
+    "question": "What does a trigonometrical station show on a map?",
+    "reference_answer": "a surveyed point with a known height",
+    "reference_explanation": "A trigonometrical station marks a precisely surveyed point, often a hilltop, with its height.",
+    "topic": "Map skills",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "reference_tokens",
+      "max_score": 1,
+      "min_f1": 0.4
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "GEO-050",
+    "subject": "Geography",
+    "question": "A slope rises 100 m over a horizontal distance of 2 km. Express the gradient as a ratio in the form 1:n.",
+    "reference_answer": "1:20",
+    "reference_explanation": "2 km = 2,000 m; gradient = 100:2,000 = 1:20.",
+    "topic": "Map skills",
+    "difficulty": "medium",
+    "question_type": "calculation",
+    "max_marks": 2,
+    "rubric": [
+      {
+        "criterion": "Same units",
+        "marks": 1
+      },
+      {
+        "criterion": "Ratio simplified",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 2
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  }
+]

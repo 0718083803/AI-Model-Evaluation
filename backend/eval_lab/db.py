@@ -285,12 +285,20 @@ def _m5_debrand(conn) -> None:  # noqa: ANN001
     conn.execute(text("UPDATE experiments SET mode = 'education_integrated' WHERE mode = 'nexora_integrated'"))
 
 
+def _m6_response_input_tokens(conn) -> None:  # noqa: ANN001
+    """Additive column for the prompt/input token count reported by remote runtimes."""
+    have = {r[1] for r in conn.execute(text("PRAGMA table_info(generic_responses)"))}
+    if have and "input_tokens" not in have:
+        conn.execute(text("ALTER TABLE generic_responses ADD COLUMN input_tokens INTEGER"))
+
+
 MIGRATIONS: list[Migration] = [
     (1, "initial schema", _m1_initial),
     (2, "free local model dataset generation", _m2_free_model_generation),
     (3, "per-response acceptance evidence and human review status", _m3_acceptance_evidence),
     (4, "workspaces, universal datasets and generic experiment evidence", _m4_platform),
     (5, "neutral workspace, template and mode names", _m5_debrand),
+    (6, "generic response input token count", _m6_response_input_tokens),
 ]
 
 

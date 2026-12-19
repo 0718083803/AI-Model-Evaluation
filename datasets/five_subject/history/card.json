@@ -1,0 +1,42 @@
+{
+  "subject": "History",
+  "subject_code": "HIST",
+  "dataset_version": "1.0.0",
+  "question_count": 50,
+  "split_seed": 20261213,
+  "split_counts": {
+    "test": 10,
+    "train": 30,
+    "dev": 10
+  },
+  "difficulty_counts": {
+    "easy": 13,
+    "medium": 37
+  },
+  "topic_counts": {
+    "Historical knowledge": 8,
+    "Chronology": 5,
+    "Causes and consequences": 7,
+    "Change and continuity": 5,
+    "Historical interpretation": 5,
+    "Source analysis": 8,
+    "Structured explanations": 6,
+    "Evidence-based answers": 6
+  },
+  "method_counts": {
+    "normalized_match": 7,
+    "reference_tokens": 23,
+    "numeric": 1,
+    "human": 19
+  },
+  "verification_status_counts": {
+    "automatically_checked": 50
+  },
+  "review_status_counts": {
+    "pending_human_review": 50
+  },
+  "source_rows_sha256": "d92ee1b41ea461c401f26a91c248b909a581dad2d53c93d86f62e393ca43e8ee",
+  "canonical_dataset_sha256": "edf247abf1fd72f11c731b503d82c74e766101d4c689c6fc67b6609c3b2c4be8",
+  "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+  "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+}

@@ -207,6 +207,9 @@ def start_experiment(session: Session, exp_id: str) -> str:
     exp = session.get(Experiment, exp_id)
     if exp is None or not exp.dataset_version_id:
         raise GenericExperimentError("Not a dataset experiment")
+    if exp.mode == "remote_cloud":
+        raise GenericExperimentError("Remote cloud experiments are completed by importing notebook results; "
+                                     "they never run inference on this computer.")
     if exp.status == "running" or exp.status == "queued":
         raise GenericExperimentError("Experiment is already running")
     if exp.status in ("completed", "completed_with_failures"):
@@ -239,6 +242,9 @@ def _evaluate(session: Session, resp: GenericResponse, exp: Experiment, record: 
         old.is_current = False
     schema = dict((exp.config.get("dataset") or {}).get("schema") or {})
     schema["evaluation"] = {**(schema.get("evaluation") or {}), **(exp.evaluation_config or {})}
+    record_eval = (record.metadata_json or {}).get("evaluation")
+    if isinstance(record_eval, dict):
+        schema["evaluation"] = {**schema["evaluation"], **record_eval}
     jcfg = session.get(ProviderConfig, exp.judge_provider_id) if exp.judge_provider_id else None
     independent = _judge_is_independent(jcfg, model)
     judge_provider = None
@@ -534,6 +540,9 @@ def rejudge_experiment(session: Session, exp: Experiment, outcomes: list[str] | 
 def duplicate_experiment(session: Session, exp: Experiment, name: str | None = None) -> Experiment:
     if not exp.dataset_version_id:
         raise GenericExperimentError("Not a dataset experiment")
+    if exp.mode == "remote_cloud":
+        raise GenericExperimentError("Remote cloud runs cannot be duplicated locally; prepare a new remote run "
+                                     "from the frozen dataset version instead.")
     data = {
         "name": name or f"{exp.name} (copy)", "description": exp.description, "workspace_id": exp.workspace_id,
         "dataset_version_id": exp.dataset_version_id, "split": exp.split, "repeats": exp.repeats,

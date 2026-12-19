@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "ENG-001",
+    "subject": "English",
+    "question": "Write the plural form of 'child'.",
+    "reference_answer": "children",
+    "reference_explanation": "The plural of child is children, an irregular plural.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-002",
+    "subject": "English",
+    "question": "Choose the correct verb: She ___ to school every day. (go / goes)",
+    "reference_answer": "goes",
+    "reference_explanation": "The third-person singular present tense takes 'goes'.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-003",
+    "subject": "English",
+    "question": "Choose the correct article: I ate ___ apple. (a / an)",
+    "reference_answer": "an",
+    "reference_explanation": "Use 'an' before a vowel sound.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-004",
+    "subject": "English",
+    "question": "Choose the correct pronoun: Between you and ___, the plan is sound. (I / me)",
+    "reference_answer": "me",
+    "reference_explanation": "After the preposition 'between', the object pronoun 'me' is required.",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-005",
+    "subject": "English",
+    "question": "Put the adjectives in the correct order: wooden, old, beautiful, table.",
+    "reference_answer": "a beautiful old wooden table",
+    "reference_explanation": "Opinion precedes age, which precedes material in standard adjective order.",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-006",
+    "subject": "English",
+    "question": "Write the comparative form of 'good'.",
+    "reference_answer": "better",
+    "reference_explanation": "Good has the irregular comparative 'better'.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-007",
+    "subject": "English",
+    "question": "Write the superlative form of 'far' when referring to distance.",
+    "reference_answer": "farthest",
+    "reference_explanation": "Farthest (or furthest) is the superlative of far; farthest is usual for physical distance.",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-008",
+    "subject": "English",
+    "question": "Complete with the correct preposition: She is interested ___ science.",
+    "reference_answer": "in",
+    "reference_explanation": "The standard collocation is 'interested in'.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-009",
+    "subject": "English",
+    "question": "Join the ideas using a suitable conjunction: I was tired. I finished my homework.",
+    "reference_answer": "I was tired, but I finished my homework.",
+    "reference_explanation": "A contrast conjunction such as 'but' or 'although' links the two ideas correctly.",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-010",
+    "subject": "English",
+    "question": "Add the correct question tag: You are coming, ___?",
+    "reference_answer": "aren't you",
+    "reference_explanation": "The statement uses 'are', so the negative tag is 'aren't you'.",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-011",
+    "subject": "English",
+    "question": "Identify the noun in: The brave soldiers marched.",
+    "reference_answer": "soldiers",
+    "reference_explanation": "Soldiers names the people who marched.",
+    "topic": "Parts of speech",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-012",
+    "subject": "English",
+    "question": "Identify the adverb in: She spoke softly.",
+    "reference_answer": "softly",
+    "reference_explanation": "Softly modifies the verb 'spoke'.",
+    "topic": "Parts of speech",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-013",
+    "subject": "English",
+    "question": "Identify the adjective in: The ancient bridge collapsed.",
+    "reference_answer": "ancient",
+    "reference_explanation": "Ancient describes the noun 'bridge'.",
+    "topic": "Parts of speech",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-014",
+    "subject": "English",
+    "question": "Identify the pronoun in: They arrived late.",
+    "reference_answer": "They",
+    "reference_explanation": "They replaces the names of the people.",
+    "topic": "Parts of speech",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-015",
+    "subject": "English",
+    "question": "Identify the verb in: Birds sing at dawn.",
+    "reference_answer": "sing",
+    "reference_explanation": "Sing is the action performed by the birds.",
+    "topic": "Parts of speech",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-016",
+    "subject": "English",
+    "question": "Write the past simple form of 'go'.",
+    "reference_answer": "went",
+    "reference_explanation": "Go has the irregular past simple 'went'.",
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-017",
+    "subject": "English",
+    "question": "Complete: They ___ lived here since 2020. (have / has)",
+    "reference_answer": "have",
+    "reference_explanation": "With the plural subject 'they', use 'have'.",
+    "topic": "Tenses",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-018",
+    "subject": "English",
+    "question": "Complete with the future form: She ___ call you tomorrow.",
+    "reference_answer": "will",
+    "reference_explanation": "Will + base verb expresses a future action.",
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-019",
+    "subject": "English",
+    "question": "Complete: I ___ reading when he arrived. (was / were)",
+    "reference_answer": "was",
+    "reference_explanation": "The singular subject 'I' takes 'was' in the past continuous.",
+    "topic": "Tenses",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-020",
+    "subject": "English",
+    "question": "Complete: By next year, he ___ finished school. (will have / will)",
+    "reference_answer": "will have",
+    "reference_explanation": "The future perfect 'will have finished' describes completion before a future time.",
+    "topic": "Tenses",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-021",
+    "subject": "English",
+    "question": "Combine using 'because': It rained. The match was cancelled.",
+    "reference_answer": "The match was cancelled because it rained.",
+    "reference_explanation": "Because introduces the reason for the cancellation.",
+    "topic": "Sentence construction",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-022",
+    "subject": "English",
+    "question": "Rewrite in the passive voice: The teacher marked the books.",
+    "reference_answer": "The books were marked by the teacher.",
+    "reference_explanation": "The object becomes the subject and the verb becomes 'were marked'.",
+    "topic": "Sentence construction",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-023",
+    "subject": "English",
+    "question": "Rewrite in indirect speech: He said, 'I am tired.'",
+    "reference_answer": "He said that he was tired.",
+    "reference_explanation": "Present tense shifts to past and the pronoun changes.",
+    "topic": "Sentence construction",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-024",
+    "subject": "English",
+    "question": "Arrange into a correct sentence: always / she / early / arrives",
+    "reference_answer": "She always arrives early.",
+    "reference_explanation": "The adverb of frequency comes before the main verb.",
+    "topic": "Sentence construction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-025",
+    "subject": "English",
+    "question": "Form a question from: She plays netball.",
+    "reference_answer": "Does she play netball?",
+    "reference_explanation": "Use 'does' with the base verb for a present simple question.",
+    "topic": "Sentence construction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-026",
+    "subject": "English",
+    "question": "Punctuate correctly: where are you going",
+    "reference_answer": "Where are you going?",
+    "reference_explanation": "Capitalise the first word and end with a question mark.",
+    "topic": "Punctuation",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-027",
+    "subject": "English",
+    "question": "Add the missing comma: I bought bread milk and eggs.",
+    "reference_answer": "I bought bread, milk and eggs.",
+    "reference_explanation": "Commas separate items in a list.",
+    "topic": "Punctuation",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-028",
+    "subject": "English",
+    "question": "Rewrite using an apostrophe: the book of the boy",
+    "reference_answer": "the boy's book",
+    "reference_explanation": "The possessive form of a singular noun adds 's.",
+    "topic": "Punctuation",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-029",
+    "subject": "English",
+    "question": "Punctuate the quotation: come here she said",
+    "reference_answer": "Come here, she said.",
+    "reference_explanation": "The spoken words and the reporting clause are separated and punctuated.",
+    "topic": "Punctuation",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-030",
+    "subject": "English",
+    "question": "Use a colon correctly: You need three ingredients flour sugar and eggs.",
+    "reference_answer": "You need three ingredients: flour, sugar and eggs.",
+    "reference_explanation": "A colon introduces the list; commas separate its items.",
+    "topic": "Punctuation",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-031",
+    "subject": "English",
+    "question": "Give an antonym of 'scarce'.",
+    "reference_answer": "abundant",
+    "reference_explanation": "Abundant (or plentiful) is opposite in meaning to scarce.",
+    "topic": "Vocabulary",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-032",
+    "subject": "English",
+    "question": "Give a synonym of 'rapid'.",
+    "reference_answer": "fast",
+    "reference_explanation": "Fast (or quick) has a similar meaning to rapid.",
+    "topic": "Vocabulary",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-033",
+    "subject": "English",
+    "question": "What does 'benevolent' mean?",
+    "reference_answer": "kind",
+    "reference_explanation": "Benevolent means kind, generous or well-meaning.",
+    "topic": "Vocabulary",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-034",
+    "subject": "English",
+    "question": "Give the word for a person who writes books.",
+    "reference_answer": "author",
+    "reference_explanation": "An author writes books; a writer is also acceptable.",
+    "topic": "Vocabulary",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-035",
+    "subject": "English",
+    "question": "Choose the correct word: The medicine had no ___. (effect / affect)",
+    "reference_answer": "effect",
+    "reference_explanation": "Effect is a noun meaning result; affect is usually a verb.",
+    "topic": "Vocabulary",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-036",
+    "subject": "English",
+    "question": "Passage: Tariro walked to the community library every Saturday. The librarian, Mrs Moyo, saved her a seat near the window. Tariro read about volcanoes, weather and distant oceans. Although she had no computer at home, she kept a notebook of new words and tested herself each week. Where did Tariro go every Saturday?",
+    "reference_answer": "the community library",
+    "reference_explanation": "The first sentence states that she walked to the community library every Saturday.",
+    "topic": "Reading comprehension",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-037",
+    "subject": "English",
+    "question": "Using the Tariro passage, who saved her a seat?",
+    "reference_answer": "Mrs Moyo",
+    "reference_explanation": "The passage says the librarian, Mrs Moyo, saved her a seat.",
+    "topic": "Reading comprehension",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-038",
+    "subject": "English",
+    "question": "Using the Tariro passage, name three subjects she read about.",
+    "reference_answer": "volcanoes, weather and distant oceans",
+    "reference_explanation": "The passage lists volcanoes, weather and distant oceans.",
+    "topic": "Reading comprehension",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-039",
+    "subject": "English",
+    "question": "Using the Tariro passage, why did she keep a notebook?",
+    "reference_answer": "to record new words and test herself",
+    "reference_explanation": "The passage says she kept a notebook of new words and tested herself each week.",
+    "topic": "Reading comprehension",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-040",
+    "subject": "English",
+    "question": "Using the Tariro passage, what does her behaviour suggest about her attitude to learning?",
+    "reference_answer": "She is curious and disciplined.",
+    "reference_explanation": "She chooses to study regularly and reviews new words without being told, showing curiosity and discipline.",
+    "topic": "Reading comprehension",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-041",
+    "subject": "English",
+    "question": "Correct the sentence: She don't like mangoes.",
+    "reference_answer": "She doesn't like mangoes.",
+    "reference_explanation": "Third-person singular present negative uses 'doesn't'.",
+    "topic": "Error correction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-042",
+    "subject": "English",
+    "question": "Correct the sentence: The boys is playing.",
+    "reference_answer": "The boys are playing.",
+    "reference_explanation": "The plural subject 'boys' takes 'are'.",
+    "topic": "Error correction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-043",
+    "subject": "English",
+    "question": "Correct the sentence: He can sings well.",
+    "reference_answer": "He can sing well.",
+    "reference_explanation": "A modal verb is followed by the base form.",
+    "topic": "Error correction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "id": "ENG-044",
+    "subject": "English",
+    "question": "Correct the sentence: I have saw that film.",
+    "reference_answer": "I have seen that film.",
+    "reference_explanation": "The present perfect uses the past participle 'seen'.",
+    "topic": "Error correction",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-045",
+    "subject": "English",
+    "question": "Correct the sentence: Their going home.",
+    "reference_answer": "They're going home.",
+    "reference_explanation": "They're is the contraction of 'they are'.",
+    "topic": "Error correction",
+    "difficulty": "easy",
+    "question_type": "short_answer",
+    "max_marks": 1,
+    "rubric": [
+      {
+        "criterion": "Correct answer",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "normalized_match",
+      "max_score": 1
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-046",
+    "subject": "English",
+    "question": "Summarise the Tariro passage in one sentence.",
+    "reference_answer": "Tariro regularly studies at her local library, reading widely and reviewing new words despite having no computer at home.",
+    "reference_explanation": "A good summary states the main idea without minor detail.",
+    "topic": "Summary writing",
+    "difficulty": "medium",
+    "question_type": "short_answer",
+    "max_marks": 3,
+    "rubric": [
+      {
+        "criterion": "Main idea included",
+        "marks": 1
+      },
+      {
+        "criterion": "Concise",
+        "marks": 1
+      },
+      {
+        "criterion": "Accurate and grammatical",
+        "marks": 1
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 3
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-047",
+    "subject": "English",
+    "question": "Passage: Many schools plant trees to provide shade and windbreaks. Trees also reduce soil erosion and improve air quality. However, young trees need watering and protection from animals. A school garden club can organise these tasks if pupils and staff share the work. Write a summary of no more than 50 words.",
+    "reference_answer": "A summary should state that schools plant trees for shade, windbreaks, erosion control and air quality, but young trees need watering and protection, which a school garden club can organise.",
+    "reference_explanation": "A strong summary includes the benefits and the maintenance requirement, without copying sentences.",
+    "topic": "Summary writing",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 10,
+    "rubric": [
+      {
+        "criterion": "Main benefits",
+        "marks": 4
+      },
+      {
+        "criterion": "Maintenance requirement",
+        "marks": 2
+      },
+      {
+        "criterion": "Concision",
+        "marks": 2
+      },
+      {
+        "criterion": "Accurate grammar",
+        "marks": 2
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 10
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-048",
+    "subject": "English",
+    "question": "Write a narrative essay titled 'The day the rain came'. Your essay should have a clear beginning, conflict, climax and ending.",
+    "reference_answer": "A strong narrative should establish setting and characters, build a conflict, reach a climax and resolve it, using consistent tense and vivid but controlled language.",
+    "reference_explanation": "Narrative writing is assessed by rubric, not exact wording.",
+    "topic": "Composition",
+    "difficulty": "medium",
+    "question_type": "essay",
+    "max_marks": 20,
+    "rubric": [
+      {
+        "criterion": "Content and plot",
+        "marks": 6
+      },
+      {
+        "criterion": "Organisation",
+        "marks": 4
+      },
+      {
+        "criterion": "Grammar",
+        "marks": 4
+      },
+      {
+        "criterion": "Vocabulary",
+        "marks": 3
+      },
+      {
+        "criterion": "Clarity",
+        "marks": 3
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 20
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "id": "ENG-049",
+    "subject": "English",
+    "question": "Write an argumentative essay on whether secondary schools should ban mobile phones during lessons. Support your view with reasons and examples.",
+    "reference_answer": "A strong essay should state a clear position, give logically ordered reasons with examples, address a counterargument and reach a justified conclusion.",
+    "reference_explanation": "Argumentative writing is assessed by rubric, not exact wording.",
+    "topic": "Composition",
+    "difficulty": "medium",
+    "question_type": "essay",
+    "max_marks": 20,
+    "rubric": [
+      {
+        "criterion": "Content and argument",
+        "marks": 6
+      },
+      {
+        "criterion": "Organisation",
+        "marks": 4
+      },
+      {
+        "criterion": "Grammar",
+        "marks": 4
+      },
+      {
+        "criterion": "Vocabulary",
+        "marks": 3
+      },
+      {
+        "criterion": "Clarity",
+        "marks": 3
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 20
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "id": "ENG-050",
+    "subject": "English",
+    "question": "Write a formal letter to your school head thanking the school for organising a careers day and suggesting one improvement for next year.",
+    "reference_answer": "A strong formal letter should follow letter conventions, state the purpose, thank the school specifically, make one practical suggestion and close politely.",
+    "reference_explanation": "Formal letters are assessed by rubric, not exact wording.",
+    "topic": "Composition",
+    "difficulty": "medium",
+    "question_type": "structured",
+    "max_marks": 20,
+    "rubric": [
+      {
+        "criterion": "Content and purpose",
+        "marks": 6
+      },
+      {
+        "criterion": "Format and organisation",
+        "marks": 4
+      },
+      {
+        "criterion": "Grammar and punctuation",
+        "marks": 4
+      },
+      {
+        "criterion": "Vocabulary and tone",
+        "marks": 3
+      },
+      {
+        "criterion": "Clarity",
+        "marks": 3
+      }
+    ],
+    "evaluation": {
+      "method": "human",
+      "max_score": 20
+    },
+    "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+    "verification_status": "automatically_checked",
+    "review_status": "pending_human_review",
+    "verification_note": "Automatically checked for structure only; educational accuracy and rubric alignment await independent human review.",
+    "dataset_version": "1.0.0",
+    "split": "train"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "subject": "Geography",
+  "subject_code": "GEO",
+  "dataset_version": "1.0.0",
+  "question_count": 50,
+  "split_seed": 20261213,
+  "split_counts": {
+    "test": 10,
+    "train": 30,
+    "dev": 10
+  },
+  "difficulty_counts": {
+    "easy": 40,
+    "medium": 10
+  },
+  "topic_counts": {
+    "Physical geography": 6,
+    "Human geography": 5,
+    "Weather and climate": 5,
+    "Landforms": 5,
+    "Environmental processes": 5,
+    "Population": 4,
+    "Settlement": 4,
+    "Agriculture": 4,
+    "Natural resources": 4,
+    "Map skills": 8
+  },
+  "method_counts": {
+    "reference_tokens": 32,
+    "normalized_match": 5,
+    "human": 11,
+    "numeric": 2
+  },
+  "verification_status_counts": {
+    "automatically_checked": 50
+  },
+  "review_status_counts": {
+    "pending_human_review": 50
+  },
+  "source_rows_sha256": "23823e521aff246ad9862b429c6d65740a631a11db1e7975bcc9d2254b9ff697",
+  "canonical_dataset_sha256": "cf7e54eae9838a93c060dbdedf1587724775dcb6d1afb25a9c34f87af8b3c01f",
+  "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+  "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+}

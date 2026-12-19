@@ -18,6 +18,8 @@ import DocumentLibrary from "./pages/DocumentLibrary";
 import DatasetStudio from "./pages/DatasetStudio";
 import BenchmarkStudio from "./pages/BenchmarkStudio";
 import EvaluationCentre from "./pages/EvaluationCentre";
+import SubjectBenchmarks from "./pages/SubjectBenchmarks";
+import RemoteCloud from "./pages/RemoteCloud";
 import Results from "./pages/Results";
 import History from "./pages/History";
 import DeviceTesting from "./pages/DeviceTesting";
@@ -32,6 +34,8 @@ export const NAV: { group: string; items: [string, string][] }[] = [
       ["/datasets", "Datasets"],
       ["/models", "Models"],
       ["/experiments", "Dataset experiments"],
+      ["/subject-benchmarks", "Subject benchmarks"],
+      ["/remote-cloud", "Remote cloud"],
       ["/comparisons", "Comparisons"],
       ["/evaluate", "Benchmark evaluation"],
       ["/human-review", "Human Review"],
@@ -148,6 +152,8 @@ export default function App() {
             <Route path="/models" element={<ModelLab />} />
             <Route path="/experiments" element={<Experiments />} />
             <Route path="/experiments/:id" element={<ExperimentDetail />} />
+            <Route path="/subject-benchmarks" element={<SubjectBenchmarks />} />
+            <Route path="/remote-cloud" element={<RemoteCloud />} />
             <Route path="/comparisons" element={<Comparisons />} />
             <Route path="/human-review" element={<HumanReview />} />
             <Route path="/analytics" element={<Analytics />} />

@@ -1,0 +1,226 @@
+{
+  "dataset_version": "1.0.0",
+  "subjects": [
+    {
+      "subject": "Mathematics",
+      "subject_code": "MATH",
+      "dataset_version": "1.0.0",
+      "question_count": 50,
+      "split_seed": 20261213,
+      "split_counts": {
+        "dev": 10,
+        "train": 30,
+        "test": 10
+      },
+      "difficulty_counts": {
+        "easy": 31,
+        "medium": 19
+      },
+      "topic_counts": {
+        "Arithmetic": 5,
+        "Fractions": 3,
+        "Percentages": 1,
+        "Decimals": 1,
+        "Ratio": 4,
+        "Proportion": 1,
+        "Algebra": 5,
+        "Equations": 3,
+        "Inequalities": 2,
+        "Geometry": 5,
+        "Mensuration": 5,
+        "Statistics": 5,
+        "Probability": 5,
+        "Word problems": 5
+      },
+      "method_counts": {
+        "numeric": 33,
+        "normalized_match": 17
+      },
+      "verification_status_counts": {
+        "automatically_checked": 50
+      },
+      "review_status_counts": {
+        "pending_human_review": 50
+      },
+      "source_rows_sha256": "1ab685b0e317298c7eb2565c8f541ea8585232596210e3800a42c2d5b94cb583",
+      "canonical_dataset_sha256": "9bb60ed82f5a6de3a23eba4d86d3eb7e8b9e7335062f9506cc32fb7c77a1d5cb",
+      "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+      "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+    },
+    {
+      "subject": "English",
+      "subject_code": "ENG",
+      "dataset_version": "1.0.0",
+      "question_count": 50,
+      "split_seed": 20261213,
+      "split_counts": {
+        "train": 30,
+        "dev": 10,
+        "test": 10
+      },
+      "difficulty_counts": {
+        "easy": 28,
+        "medium": 22
+      },
+      "topic_counts": {
+        "Grammar": 10,
+        "Parts of speech": 5,
+        "Tenses": 5,
+        "Sentence construction": 5,
+        "Punctuation": 5,
+        "Vocabulary": 5,
+        "Reading comprehension": 5,
+        "Error correction": 5,
+        "Summary writing": 2,
+        "Composition": 3
+      },
+      "method_counts": {
+        "normalized_match": 45,
+        "human": 5
+      },
+      "verification_status_counts": {
+        "automatically_checked": 50
+      },
+      "review_status_counts": {
+        "pending_human_review": 50
+      },
+      "source_rows_sha256": "84c00831f5a2abfce0d61895155ba65ef18de74051888627bfc03f4f5283635f",
+      "canonical_dataset_sha256": "5b633b1cd79a501e0b184f64bbb2dd1f9b1a0433e1c988ae8622b7eb51ecc2fc",
+      "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+      "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+    },
+    {
+      "subject": "Geography",
+      "subject_code": "GEO",
+      "dataset_version": "1.0.0",
+      "question_count": 50,
+      "split_seed": 20261213,
+      "split_counts": {
+        "test": 10,
+        "train": 30,
+        "dev": 10
+      },
+      "difficulty_counts": {
+        "easy": 40,
+        "medium": 10
+      },
+      "topic_counts": {
+        "Physical geography": 6,
+        "Human geography": 5,
+        "Weather and climate": 5,
+        "Landforms": 5,
+        "Environmental processes": 5,
+        "Population": 4,
+        "Settlement": 4,
+        "Agriculture": 4,
+        "Natural resources": 4,
+        "Map skills": 8
+      },
+      "method_counts": {
+        "reference_tokens": 32,
+        "normalized_match": 5,
+        "human": 11,
+        "numeric": 2
+      },
+      "verification_status_counts": {
+        "automatically_checked": 50
+      },
+      "review_status_counts": {
+        "pending_human_review": 50
+      },
+      "source_rows_sha256": "23823e521aff246ad9862b429c6d65740a631a11db1e7975bcc9d2254b9ff697",
+      "canonical_dataset_sha256": "cf7e54eae9838a93c060dbdedf1587724775dcb6d1afb25a9c34f87af8b3c01f",
+      "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+      "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+    },
+    {
+      "subject": "History",
+      "subject_code": "HIST",
+      "dataset_version": "1.0.0",
+      "question_count": 50,
+      "split_seed": 20261213,
+      "split_counts": {
+        "test": 10,
+        "train": 30,
+        "dev": 10
+      },
+      "difficulty_counts": {
+        "easy": 13,
+        "medium": 37
+      },
+      "topic_counts": {
+        "Historical knowledge": 8,
+        "Chronology": 5,
+        "Causes and consequences": 7,
+        "Change and continuity": 5,
+        "Historical interpretation": 5,
+        "Source analysis": 8,
+        "Structured explanations": 6,
+        "Evidence-based answers": 6
+      },
+      "method_counts": {
+        "normalized_match": 7,
+        "reference_tokens": 23,
+        "numeric": 1,
+        "human": 19
+      },
+      "verification_status_counts": {
+        "automatically_checked": 50
+      },
+      "review_status_counts": {
+        "pending_human_review": 50
+      },
+      "source_rows_sha256": "d92ee1b41ea461c401f26a91c248b909a581dad2d53c93d86f62e393ca43e8ee",
+      "canonical_dataset_sha256": "edf247abf1fd72f11c731b503d82c74e766101d4c689c6fc67b6609c3b2c4be8",
+      "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+      "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+    },
+    {
+      "subject": "Chemistry",
+      "subject_code": "CHEM",
+      "dataset_version": "1.0.0",
+      "question_count": 50,
+      "split_seed": 20261213,
+      "split_counts": {
+        "train": 30,
+        "dev": 10,
+        "test": 10
+      },
+      "difficulty_counts": {
+        "easy": 34,
+        "medium": 16
+      },
+      "topic_counts": {
+        "Atomic structure": 5,
+        "Elements and compounds": 4,
+        "Periodic table": 5,
+        "Chemical bonding": 5,
+        "Formulae": 5,
+        "Chemical equations": 6,
+        "Acids, bases and salts": 5,
+        "Chemical reactions": 5,
+        "Separation techniques": 5,
+        "Quantitative chemistry": 5
+      },
+      "method_counts": {
+        "reference_tokens": 13,
+        "normalized_match": 25,
+        "numeric": 5,
+        "human": 7
+      },
+      "verification_status_counts": {
+        "automatically_checked": 50
+      },
+      "review_status_counts": {
+        "pending_human_review": 50
+      },
+      "source_rows_sha256": "2f3961427ba789cad0958c6ddb35f90cd3ec25e1db0086ee9720c250c7e72283",
+      "canonical_dataset_sha256": "2d688efd922bfe424e0544a28b2485d61656f65e7535848501a9ee3738e0626f",
+      "provenance": "Original question written for the Nexora five-subject evaluation, 2026-12-13. No ZIMSEC paper, textbook or third-party question bank was copied.",
+      "approval_policy": "Freeze is blocked while any record has verification_status other than 'approved'."
+    }
+  ],
+  "total_questions": 250,
+  "status": "PENDING HUMAN REVIEW - not approved for benchmarking",
+  "note": "Structural checks only. No claim of independent educational verification is made."
+}
